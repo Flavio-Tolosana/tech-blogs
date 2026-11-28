@@ -9,6 +9,48 @@
  {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
+  "title": "X Adds Its First Parental Controls for Teen Users",
+  "link": "https://slashdot.org/story/26/11/28/1917221/x-adds-its-first-parental-controls-for-teen-users?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-11-28T19:45:00"
+ },
+ {
+  "blog_name": "Simon Willison",
+  "blog_url": "http://simonwillison.net/",
+  "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+  "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "published": "2026-11-28T17:45:40"
+ },
+ {
+  "blog_name": "Kyle Kingsbury",
+  "blog_url": "https://aphyr.com/",
+  "title": "Cumulative Measurement Error",
+  "link": "https://aphyr.com/posts/431-cumulative-measurement-error",
+  "published": "2026-11-28T16:54:29"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Artists Are Quitting Facebook and Instagram Over Fears AI Will Steal Their Work",
+  "link": "https://tech.slashdot.org/story/26/11/28/073256/artists-are-quitting-facebook-and-instagram-over-fears-ai-will-steal-their-work?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-11-28T16:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Geospatial Data Visualization: How to Combine Charts and Maps for Better Analytics",
+  "link": "https://www.sitepoint.com/geospatial-data-visualization-how-to-combine-charts-and-maps-for-better-analytics/?utm_source=rss",
+  "published": "2026-11-28T15:58:12"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "How to Architect Scalable Data-Driven React Applications with TypeScript",
+  "link": "https://www.sitepoint.com/how-to-architect-scalable-data-driven-react-applications-with-typescript/?utm_source=rss",
+  "published": "2026-11-28T15:12:04"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
   "title": "Google Will Soon Share Android Developers' Addresses Publicly",
   "link": "https://yro.slashdot.org/story/26/11/28/0629213/google-will-soon-share-android-developers-addresses-publicly?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-11-28T12:15:00"
@@ -61,6 +103,13 @@
   "title": "Open, Edit, Spell Check and Present Word and PowerPoint Files Inside Your App",
   "link": "https://www.codenameone.com/blog/word-documents-and-presentations-in-your-app/",
   "published": "2026-11-28T00:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "What Agentic AI Does to a Fixed SaaS Budget",
+  "link": "https://www.sitepoint.com/what-agentic-ai-does-to-a-fixed-saas-budget/?utm_source=rss",
+  "published": "2026-11-27T23:26:30"
  },
  {
   "blog_name": "Slashdot",
