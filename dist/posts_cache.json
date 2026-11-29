@@ -9,6 +9,20 @@
  {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
+  "title": "Microsoft Deprecates Its Telnet App in Windows",
+  "link": "https://tech.slashdot.org/story/26/11/29/1231234/microsoft-deprecates-its-telnet-app-in-windows?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-11-29T22:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Long-Time Slashdot Reader Open Sources 'QuakeC Studio' IDE with Quick Edit-and-Play Loop",
+  "link": "https://games.slashdot.org/story/26/11/29/0526245/long-time-slashdot-reader-open-sources-quakec-studio-ide-with-quick-edit-and-play-loop?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-11-29T18:15:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
   "title": "As AI Solves More Math Problems, Experts Wonder if AI Labs are Sitting on Cryptography-Related Findings",
   "link": "https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-11-29T14:30:00"
@@ -35,6 +49,13 @@
   "published": "2026-11-29T07:00:00"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Designing an Event-Driven Fraud Detection Pipeline for Web Applications",
+  "link": "https://www.sitepoint.com/designing-an-event-driven-fraud-detection-pipeline-for-web-applications/?utm_source=rss",
+  "published": "2026-11-29T06:54:47"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Trump-backed World Liberty Crypto Token Fell Around 50% Friday Night",
@@ -49,11 +70,39 @@
   "published": "2026-11-29T00:00:00"
  },
  {
+  "blog_name": "Amit Merchant",
+  "blog_url": "https://www.amitmerchant.com/",
+  "title": "APIs for Systems That Make Their Own Plans",
+  "link": "https://www.amitmerchant.com/apis-for-systems-that-make-their-own-plans/",
+  "published": "2026-11-29T00:00:00"
+ },
+ {
+  "blog_name": "Daniel Doubrovkine (dB.)",
+  "blog_url": "http://code.dblock.org/",
+  "title": "Starting Claude Code Sessions on My Mac from My Phone",
+  "link": "https://code.dblock.org/2026/11/29/starting-claude-code-sessions-on-my-mac-from-my-phone.html",
+  "published": "2026-11-29T00:00:00"
+ },
+ {
+  "blog_name": "Nicolas Fränkel",
+  "blog_url": "https://blog.frankel.ch/",
+  "title": "Trading maintenance branches for build complexity",
+  "link": "https://blog.frankel.ch/trading-maintenance-branches-build-complexity/",
+  "published": "2026-11-29T00:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "AI Enthusiast Replaces Linux With a Fast 24KB Assembly OS That Boots In 74 Milliseconds",
   "link": "https://tech.slashdot.org/story/26/11/28/2121225/ai-enthusiast-replaces-linux-with-a-fast-24kb-assembly-os-that-boots-in-74-milliseconds?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-11-28T23:30:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Why Your Isolation Forest Model Is Too Confident and How to Fix It",
+  "link": "https://www.sitepoint.com/why-your-isolation-forest-model-is-too-confident-and-how-to-fix-it/?utm_source=rss",
+  "published": "2026-11-28T22:13:04"
  },
  {
   "blog_name": "Slashdot",
@@ -158,6 +207,13 @@
   "blog_url": "http://www.codenameone.com/blog.html",
   "title": "Open, Edit, Spell Check and Present Word and PowerPoint Files Inside Your App",
   "link": "https://www.codenameone.com/blog/word-documents-and-presentations-in-your-app/",
+  "published": "2026-11-28T00:00:00"
+ },
+ {
+  "blog_name": "Armin Ronacher",
+  "blog_url": "http://lucumr.pocoo.org/",
+  "title": "Bob’s Company",
+  "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
   "published": "2026-11-28T00:00:00"
  },
  {
