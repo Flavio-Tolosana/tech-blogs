@@ -9,6 +9,34 @@
  {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
+  "title": "As AI Solves More Math Problems, Experts Wonder if AI Labs are Sitting on Cryptography-Related Findings",
+  "link": "https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-11-29T14:30:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: What Are Python Wheels and Why Should You Care?",
+  "link": "https://realpython.com/quizzes/python-wheels/",
+  "published": "2026-11-29T12:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Six Drones 'Swarmed' a US Army Base In the UK On November 13",
+  "link": "https://news.slashdot.org/story/26/11/29/0418237/six-drones-swarmed-a-us-army-base-in-the-uk-on-november-13?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-11-29T10:45:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "More Cyberattacks. But Will They Force Us To Better Secure Our Systems?",
+  "link": "https://it.slashdot.org/story/26/11/28/2321253/more-cyberattacks-but-will-they-force-us-to-better-secure-our-systems?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-11-29T07:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
   "title": "Trump-backed World Liberty Crypto Token Fell Around 50% Friday Night",
   "link": "https://news.slashdot.org/story/26/11/29/0313254/trump-backed-world-liberty-crypto-token-fell-around-50-friday-night?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-11-29T03:15:00"
@@ -103,6 +131,13 @@
   "title": "Sliding Tiles, a Sticky Note in the Wind and a Clock Full of Shapes: Building Loopsii",
   "link": "https://tympanus.net/codrops/2026/11/28/loopsii/",
   "published": "2026-11-28T07:12:30"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Sorting a Counter by key: Ordering a text histogram with sorted",
+  "link": "https://lernerpython.com/2026/11/28/sorting-a-counter-by-key-ordering-a-text-histogram-with-sorted/",
+  "published": "2026-11-28T07:00:00"
  },
  {
   "blog_name": "Slashdot",
