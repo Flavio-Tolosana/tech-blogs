@@ -7,11 +7,172 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "The PM’s second brain: How to cut through the AI noise and lead with context",
+  "link": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Apple's Improving Siri AI Responses Through Licensing Deals With Several News Publishers",
+  "link": "https://apple.slashdot.org/story/26/11/30/2050206/apples-improving-siri-ai-responses-through-licensing-deals-with-several-news-publishers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-11-30T23:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "State of Open Source on Hugging Face: Fall 2026",
+  "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "published": "2026-11-30T22:15:02"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Google Announces Expansion of SMS Verification To Unlock Suspended Accounts",
+  "link": "https://it.slashdot.org/story/26/11/30/2042257/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-11-30T22:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Wine 11.23 Introduces ARM64 macOS Support, Improves x86 Emulation",
+  "link": "https://tech.slashdot.org/story/26/11/30/2028244/wine-1123-introduces-arm64-macos-support-improves-x86-emulation?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-11-30T21:00:00"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+  "link": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+  "published": "2026-11-30T21:00:00"
+ },
+ {
+  "blog_name": "Amazon Science",
+  "blog_url": "https://www.amazon.science/",
+  "title": "Toward sample-efficient agentic post-training",
+  "link": "https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training",
+  "published": "2026-11-30T20:27:35"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens",
+  "link": "https://mobile.slashdot.org/story/26/11/30/1959241/apple-now-aims-to-repair-rather-than-replace-iphone-duos-with-cracked-screens?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-11-30T20:01:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "OpenAI Says Apple Is Trying To Crush Its Hardware Ambitions",
+  "link": "https://yro.slashdot.org/story/26/11/30/1756231/openai-says-apple-is-trying-to-crush-its-hardware-ambitions?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-11-30T19:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+  "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+  "published": "2026-11-30T18:55:54"
+ },
+ {
+  "blog_name": "RoseHosting",
+  "blog_url": "https://www.rosehosting.com/blog/",
+  "title": "How to Install Ollama on Ubuntu 26.04 and Run Local LLMs with Open WebUI",
+  "link": "https://www.rosehosting.com/blog/how-to-install-ollama-on-ubuntu-26-04/",
+  "published": "2026-11-30T18:30:00"
+ },
+ {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+  "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+  "published": "2026-11-30T17:30:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "AdTech Trends 2027: The Technologies and Innovations Shaping the Future of Digital Advertising",
+  "link": "https://www.sitepoint.com/adtech-trends/?utm_source=rss",
+  "published": "2026-11-30T17:19:05"
+ },
+ {
+  "blog_name": "Netflix",
+  "blog_url": "https://medium.com/netflix-techblog",
+  "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+  "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+  "published": "2026-11-30T17:01:05"
+ },
+ {
+  "blog_name": "Jeremy Kun",
+  "blog_url": "https://jeremykun.com/",
+  "title": "Homomorphically Encrypted Llama3-8B at 2 tokens/sec",
+  "link": "https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/",
+  "published": "2026-11-30T17:00:00"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+  "link": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+  "published": "2026-11-30T17:00:00"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "School of Product 2026 - Rester un artisan du produit dans un monde « AI first »",
+  "link": "https://blog.octo.com/school-of-product-2026-rester-un-artisan-du-produit-dans-un-monde-ai-first",
+  "published": "2026-11-30T16:37:02"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Databricks Ventures invests in Empirical Security to bring exploitation prediction to the security lakehouse",
+  "link": "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security",
+  "published": "2026-11-30T16:30:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "link": "https://huggingface.co/blog/allenai/olmicro",
+  "published": "2026-11-30T16:17:39"
+ },
+ {
+  "blog_name": "Kotlin",
+  "blog_url": "https://blog.jetbrains.com/kotlin/",
+  "title": "Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn",
+  "link": "https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/",
+  "published": "2026-11-30T16:05:02"
+ },
+ {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+  "link": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+  "published": "2026-11-30T16:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "published": "2026-11-30T15:10:01"
+ },
+ {
   "blog_name": "Hugging Face",
   "blog_url": "https://huggingface.co/blog",
   "title": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search",
   "link": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
   "published": "2026-11-30T15:00:45"
+ },
+ {
+  "blog_name": "Raymond Chen",
+  "blog_url": "https://blogs.msdn.microsoft.com/oldnewthing/",
+  "title": "Version control is not the same as version numbers",
+  "link": "https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/",
+  "published": "2026-11-30T15:00:05"
  },
  {
   "blog_name": "ML@CMU",
@@ -42,6 +203,13 @@
   "published": "2026-11-30T14:00:00"
  },
  {
+  "blog_name": "Latacora",
+  "blog_url": "https://latacora.singles/",
+  "title": "Hack the Latacora blog: a primer on database encryption",
+  "link": "https://www.latacora.com/blog/2026/11/30/database-encryption-primer/",
+  "published": "2026-11-30T14:00:00"
+ },
+ {
   "blog_name": "Hugging Face",
   "blog_url": "https://huggingface.co/blog",
   "title": "AutoFA: Towards Targeted AI Improvement",
@@ -54,6 +222,13 @@
   "title": "Hostinger weekly product updates: Week 48, 2026",
   "link": "https://www.hostinger.com/blog/product-updates-week-48-2026/",
   "published": "2026-11-30T13:55:45"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Cutting Laravel News' Laravel Cloud Bill Nearly in Half",
+  "link": "https://laravel-news.com/laravel-cloud-bill-savings?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-11-30T13:44:16"
  },
  {
   "blog_name": "Freek Van der Herten",
@@ -91,6 +266,13 @@
   "published": "2026-11-30T12:24:20"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "How to Implement Schema for Answer Engine Optimization",
+  "link": "https://www.sitepoint.com/how-to-implement-schema-for-answer-engine-optimization/?utm_source=rss",
+  "published": "2026-11-30T12:14:17"
+ },
+ {
   "blog_name": "Real Python",
   "blog_url": "https://realpython.com/blog/",
   "title": "Quiz: Generating Python Tests With AI: A Suite You Can Trust",
@@ -119,6 +301,13 @@
   "published": "2026-11-30T11:05:46"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "How to Build API Health Checks That Don't Lie",
+  "link": "https://www.sitepoint.com/how-to-build-api-health-checks-that-don-t-lie/?utm_source=rss",
+  "published": "2026-11-30T10:27:40"
+ },
+ {
   "blog_name": "OCTO Technology",
   "blog_url": "https://blog.octo.com/en/",
   "title": "School of Product 2026 - Comment l'État révolutionne le quotidien des agents publics",
@@ -138,6 +327,13 @@
   "title": "How North Korea Built the World's Best Army of Hackers",
   "link": "https://it.slashdot.org/story/26/11/30/0757227/how-north-korea-built-the-worlds-best-army-of-hackers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-11-30T08:45:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "link": "https://openai.com/business/customer-stories/netomi-2026",
+  "published": "2026-11-30T08:00:00"
  },
  {
   "blog_name": "SitePoint",
@@ -179,6 +375,27 @@
   "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
   "title": "A new model helps AI and humans team up effectively",
   "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+  "published": "2026-11-30T05:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+  "link": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+  "published": "2026-11-30T05:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Stream a Vercel Sandbox desktop to your browser",
+  "link": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+  "published": "2026-11-30T05:00:00"
+ },
+ {
+  "blog_name": "Elastic",
+  "blog_url": "https://www.elastic.co/blog/category/engineering",
+  "title": "Understanding data mesh in public sector: Pillars, architecture, and examples",
+  "link": "https://www.elastic.co/blog/data-mesh-public-sector",
   "published": "2026-11-30T05:00:00"
  },
  {
@@ -252,11 +469,102 @@
   "published": "2026-11-30T00:00:00"
  },
  {
+  "blog_name": "Serverless",
+  "blog_url": "https://serverless.com/blog/",
+  "title": "Serverless Framework v4.47.0: 30-Minute Timeouts, JWT Authorizers, GPUs on Lambda and More",
+  "link": "https://www.serverless.com/blog/serverless-framework-v4-47-0",
+  "published": "2026-11-30T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel Connect adds a managed AWS connector",
+  "link": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+  "published": "2026-11-30T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel Sandbox adds session lifecycle webhooks",
+  "link": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+  "published": "2026-11-30T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Step 5 now available on AI Gateway",
+  "link": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+  "published": "2026-11-30T00:00:00"
+ },
+ {
+  "blog_name": "Elastic",
+  "blog_url": "https://www.elastic.co/blog/category/engineering",
+  "title": "Elastic achieves the new AWS Data Competency",
+  "link": "https://www.elastic.co/blog/elastic-aws-data-competency",
+  "published": "2026-11-30T00:00:00"
+ },
+ {
+  "blog_name": "Elastic",
+  "blog_url": "https://www.elastic.co/blog/category/engineering",
+  "title": "Powering partner growth with Elastic Security",
+  "link": "https://www.elastic.co/blog/security-partner-activation-for-revenue-kickstart",
+  "published": "2026-11-30T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "People must remain in control of the future",
+  "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "published": "2026-11-30T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+  "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "published": "2026-11-30T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Find and fix production issues autonomously with Bits AI",
+  "link": "https://www.datadoghq.com/blog/bits-ai-autonomous-ops/",
+  "published": "2026-11-30T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Use OpenTelemetry and Datadog semantics in the same queries",
+  "link": "https://www.datadoghq.com/blog/opentelemetry-semantic-equivalence/",
+  "published": "2026-11-30T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Fix Kubernetes workloads in Datadog with Kubernetes Actions",
+  "link": "https://www.datadoghq.com/blog/kubernetes-actions/",
+  "published": "2026-11-30T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Investigate network device issues with dependency maps",
+  "link": "https://www.datadoghq.com/blog/investigate-network-device-issues-with-dependency-maps/",
+  "published": "2026-11-30T00:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Microsoft Deprecates Its Telnet App in Windows",
   "link": "https://tech.slashdot.org/story/26/11/29/1231234/microsoft-deprecates-its-telnet-app-in-windows?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-11-29T22:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Inertia UI Notifications: Toasts and a Laravel Inbox",
+  "link": "https://laravel-news.com/inertia-ui-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-11-29T19:49:12"
  },
  {
   "blog_name": "SitePoint",
@@ -1134,6 +1442,13 @@
   "published": "2026-11-25T18:52:55"
  },
  {
+  "blog_name": "RoseHosting",
+  "blog_url": "https://www.rosehosting.com/blog/",
+  "title": "How to Set Up Authelia on Debian 13: Forward Auth with Nginx and Redis",
+  "link": "https://www.rosehosting.com/blog/set-up-authelia-on-debian-13/",
+  "published": "2026-11-25T18:30:00"
+ },
+ {
   "blog_name": "SitePoint",
   "blog_url": "https://sitepoint.com",
   "title": "How AI-Powered Cameras Are Changing Content Creation: What Developers Should Know",
@@ -1195,6 +1510,13 @@
   "title": "When AI Writes the Code, What Counts as Evidence?",
   "link": "https://stackoverflow.blog/2026/11/25/when-ai-writes-the-code-what-counts-as-evidence/",
   "published": "2026-11-25T15:59:41"
+ },
+ {
+  "blog_name": "Squarespace",
+  "blog_url": "https://engineering.squarespace.com/",
+  "title": "Did Your AI Harness Change Actually Help? Cases From Squarespace",
+  "link": "https://engineering.squarespace.com/blog/2026/did-your-ai-harness-change-actually-help-cases-from-squarespace",
+  "published": "2026-11-25T15:35:03"
  },
  {
   "blog_name": "Arkency",
@@ -2224,6 +2546,13 @@
   "title": "Push notifications for browsers",
   "link": "https://engineering.tumblr.com/post/834100458918412288",
   "published": "2026-11-23T18:56:24"
+ },
+ {
+  "blog_name": "RoseHosting",
+  "blog_url": "https://www.rosehosting.com/blog/",
+  "title": "How to Set Up Caddy on AlmaLinux 10 as a Reverse Proxy with Automatic HTTPS",
+  "link": "https://www.rosehosting.com/blog/how-to-set-up-caddy-on-almalinux-10-as-a-reverse-proxy-with-automatic-https/",
+  "published": "2026-11-23T18:30:00"
  },
  {
   "blog_name": "Nubank",
