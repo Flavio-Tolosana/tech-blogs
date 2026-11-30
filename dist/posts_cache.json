@@ -9,6 +9,41 @@
  {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
+  "title": "America's Demand for EVs Increases, as Dealerships Run Low on EV Models",
+  "link": "https://tech.slashdot.org/story/26/11/30/0312228/americas-demand-for-evs-increases-as-dealerships-run-low-on-ev-models?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-11-30T05:00:00"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "A new model helps AI and humans team up effectively",
+  "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+  "published": "2026-11-30T05:00:00"
+ },
+ {
+  "blog_name": "Canva",
+  "blog_url": "https://engineering.canva.com",
+  "title": "Training and Serving Multimodal LLMs in Production",
+  "link": "https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/",
+  "published": "2026-11-30T03:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Nvidia CEO Jensen Huang Faces New Criticism from US Congressmen",
+  "link": "https://news.slashdot.org/story/26/11/30/022228/nvidia-ceo-jensen-huang-faces-new-criticism-from-us-congressmen?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-11-30T02:04:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Sixteen New Components, and Charts You Can Touch",
+  "link": "https://www.codenameone.com/blog/sixteen-components-and-charts-you-can-touch/",
+  "published": "2026-11-30T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
   "title": "Microsoft Deprecates Its Telnet App in Windows",
   "link": "https://tech.slashdot.org/story/26/11/29/1231234/microsoft-deprecates-its-telnet-app-in-windows?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-11-29T22:00:00"
@@ -88,6 +123,13 @@
   "blog_url": "https://blog.frankel.ch/",
   "title": "Trading maintenance branches for build complexity",
   "link": "https://blog.frankel.ch/trading-maintenance-branches-build-complexity/",
+  "published": "2026-11-29T00:00:00"
+ },
+ {
+  "blog_name": "Josh Sherman",
+  "blog_url": "https://joshtronic.com/",
+  "title": "Lobotomizing My Agent",
+  "link": "https://joshtronic.com/2026/11/29/lobotomizing-my-agent/",
   "published": "2026-11-29T00:00:00"
  },
  {
@@ -43293,6 +43335,13 @@
   "title": "Code generation that just works",
   "link": "https://maryrosecook.com/blog/post/code-generation-that-just-works",
   "published": "2026-03-27T07:00:00"
+ },
+ {
+  "blog_name": "Marcelo Rinesi",
+  "blog_url": "https://blog.rinesi.com/",
+  "title": "The Quiet Choir",
+  "link": "https://blog.rinesi.com/2026/03/choir",
+  "published": "2026-03-27T03:00:00"
  },
  {
   "blog_name": "Trivago",
