@@ -7,11 +7,193 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "My first hire wasn’t human: How small businesses are outsourcing work to AI",
+  "link": "https://www.hostinger.com/blog/small-business-ai-hiring-survey/",
+  "published": "2026-12-01T14:30:05"
+ },
+ {
+  "blog_name": "Docker",
+  "blog_url": "https://blog.docker.com/",
+  "title": "Announcing Docker VMM GA",
+  "link": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
+  "published": "2026-12-01T14:07:23"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "OpenShell: Enforceable boundaries for AI agents",
+  "link": "https://developers.redhat.com/articles/2026/12/01/openshell-enforceable-boundaries-ai-agents",
+  "published": "2026-12-01T14:01:39"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Step 5 Draws a Python Reading a Book",
+  "link": "https://realpython.com/ai-benchmark-step-5/",
+  "published": "2026-12-01T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Plotting Declarative Charts With Altair",
+  "link": "https://realpython.com/courses/plotting-declarative-charts-with-altair/",
+  "published": "2026-12-01T14:00:00"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "School of product 2026 : Faire, c'est décider : le craft à l'ère de l'IA, quel rôle pour le designer ?",
+  "link": "https://blog.octo.com/cr-sopo-2026--faire-cest-decider--le-craft-a-lere-de-lia-quel-role-pour-le-designer",
+  "published": "2026-12-01T13:52:46"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "Fate Likes Repetitions: Turning Borges into Short Archive Films with an AI Agent",
+  "link": "https://tympanus.net/codrops/2026/12/01/borges-archive-films-ai-agent/",
+  "published": "2026-12-01T13:46:17"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "Back to Living: How the Brick App Blocker Gave Me My Nights Back",
+  "link": "https://spin.atomicobject.com/brick-app-blocker/",
+  "published": "2026-12-01T13:00:41"
+ },
+ {
+  "blog_name": "Duolingo Engineering",
+  "blog_url": "https://blog.duolingo.com/",
+  "title": "The surprising origin of the word “checkmate” (and other fun language facts about chess)",
+  "link": "https://blog.duolingo.com/language-history-of-chess-checkmate/",
+  "published": "2026-12-01T13:00:00"
+ },
+ {
+  "blog_name": "Freek Van der Herten",
+  "blog_url": "https://murze.be/",
+  "title": "Welcome to My Office, in 3D",
+  "link": "https://freek.dev/3239-welcome-to-my-office-in-3d",
+  "published": "2026-12-01T12:31:07"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Securing Coding Agents with OpenShell and Databricks Lakewatch",
+  "link": "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
+  "published": "2026-12-01T12:30:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Using Python for Data Analysis",
+  "link": "https://realpython.com/quizzes/using-python-for-data-analysis/",
+  "published": "2026-12-01T12:00:00"
+ },
+ {
+  "blog_name": "Vlad Mihalcea",
+  "blog_url": "https://vladmihalcea.com/",
+  "title": "The best way to adopt AI in your organization",
+  "link": "https://vladmihalcea.com/best-way-to-adopt-ai/",
+  "published": "2026-12-01T11:47:26"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "How small business owners stay in charge when building with AI",
+  "link": "https://www.hostinger.com/blog/stay-in-charge-building-with-ai/",
+  "published": "2026-12-01T11:08:57"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Perplexity Hit With Class Action Lawsuit Over Comet Browser's Privacy Lapse",
+  "link": "https://yro.slashdot.org/story/26/12/01/0657240/perplexity-hit-with-class-action-lawsuit-over-comet-browsers-privacy-lapse?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-01T11:00:00"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "School of product 2026 : Building Frontier AI : des modèles aux produits d’entreprise",
+  "link": "https://blog.octo.com/la-school-of-product-2026--building-frontier-ai--des-modeles-aux-produits-dentreprise",
+  "published": "2026-12-01T10:41:10"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "School of Product 2026 - L'IA au service de l'intelligence collective",
+  "link": "https://blog.octo.com/school-of-product-2026-lia-au-service-de-lintelligence-collective",
+  "published": "2026-12-01T10:40:10"
+ },
+ {
   "blog_name": "Kyle Kingsbury",
   "blog_url": "https://aphyr.com/",
   "title": "RIP, Kovacs",
   "link": "https://aphyr.com/posts/432-rip-kovacs",
   "published": "2026-12-01T10:26:04"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+  "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+  "published": "2026-12-01T10:00:52"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+  "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+  "published": "2026-12-01T10:00:47"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+  "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+  "published": "2026-12-01T10:00:31"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+  "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+  "published": "2026-12-01T10:00:26"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+  "link": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+  "published": "2026-12-01T10:00:08"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "Just a Designer: Marijana Pavlinić on Brand, Code and the Things She Collects",
+  "link": "https://tympanus.net/codrops/2026/12/01/marijana-pavlinic-just-a-designer/",
+  "published": "2026-12-01T09:53:25"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "La School of Product 2026 : L'IA : l'humain peut-il encore décider sans elle ?",
+  "link": "https://blog.octo.com/la-school-of-product-2026--lia--lhumain-peut-il-encore-decider-sans-elle",
+  "published": "2026-12-01T09:21:10"
+ },
+ {
+  "blog_name": "Wix Engineering",
+  "blog_url": "https://www.wix.engineering/",
+  "title": "When the Black Friday Surge Hits, Can Checkout Keep Up? Real Traffic, Real Load, Zero Guesswork",
+  "link": "https://www.wix.engineering/post/when-the-black-friday-surge-hits-can-checkout-keep-up-real-traffic-real-load-zero-guesswork",
+  "published": "2026-12-01T09:00:04"
+ },
+ {
+  "blog_name": "Arkency",
+  "blog_url": "http://blog.arkency.com/",
+  "title": "Closer to the business, further from the Rails way",
+  "link": "https://blog.arkency.com/closer-to-the-business-further-from-the-rails-way/",
+  "published": "2026-12-01T08:49:26"
  },
  {
   "blog_name": "Stack Overflow",
@@ -21,6 +203,27 @@
   "published": "2026-12-01T08:40:00"
  },
  {
+  "blog_name": "Nordic APIs",
+  "blog_url": "https://nordicapis.com/blog/",
+  "title": "From API Catalogs to Agent Marketplaces: What MCP Changes About Discovery, Trust, and Monetization",
+  "link": "https://nordicapis.com/from-api-catalogs-to-agent-marketplaces-what-mcp-changes-about-discovery-trust-and-monetization/",
+  "published": "2026-12-01T08:00:00"
+ },
+ {
+  "blog_name": "Scrapinghub",
+  "blog_url": "https://blog.scrapinghub.com/",
+  "title": "BeautifulSoup tutorial: scrape a website with Python",
+  "link": "https://www.zyte.com/blog/beautifulsoup-tutorial/",
+  "published": "2026-12-01T08:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Same Prompt, Different Web: How AI Search Citations Change Between the US, UK, Germany and France",
+  "link": "https://www.sitepoint.com/same-prompt-different-web-ai-search-citations-by-market/?utm_source=rss",
+  "published": "2026-12-01T07:30:10"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "US Forest Service Publishes Supposed Sightings of Bigfoot over 62 Years",
@@ -28,11 +231,25 @@
   "published": "2026-12-01T07:00:00"
  },
  {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "What the Font?",
+  "link": "https://thedailywtf.com/articles/what-the-font",
+  "published": "2026-12-01T06:30:00"
+ },
+ {
   "blog_name": "APNIC",
   "blog_url": "https://blog.apnic.net/",
   "title": "Towards scalable and trusted time-sensitive networks",
   "link": "https://blog.apnic.net/2026/12/01/towards-scalable-and-trusted-time-sensitive-networks/",
   "published": "2026-12-01T04:20:23"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Test Tool Approval Flows in the Laravel AI SDK",
+  "link": "https://laravel-news.com/laravel-ai-test-tool-approvals?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-01T03:32:07"
  },
  {
   "blog_name": "AWS",
@@ -88,6 +305,48 @@
   "blog_url": "https://slashdot.org/",
   "title": "China Curbs Some Humanoid Robot Exports Over Security Concerns",
   "link": "https://hardware.slashdot.org/story/26/11/30/2240222/china-curbs-some-humanoid-robot-exports-over-security-concerns?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Elastic",
+  "blog_url": "https://www.elastic.co/blog/category/engineering",
+  "title": "NVIDIA Nemotron is now available in Elastic Inference Service (EIS)",
+  "link": "https://www.elastic.co/blog/nvidia-nemotron-elastic-inference-service",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Elastic",
+  "blog_url": "https://www.elastic.co/blog/category/engineering",
+  "title": "Elastic Security’s agentic AI for air-gapped SOCs with NVIDIA Nemotron",
+  "link": "https://www.elastic.co/blog/elastic-security-alertzero-nvidia-nemotron-3-ultra",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Open sourcing PG Proxy: How we proxy 4 trillion queries a month",
+  "link": "https://www.datadoghq.com/blog/open-source-pg-proxy/",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Move to OpenTelemetry at your own pace with Datadog OpenTelemetry (DDOT)",
+  "link": "https://www.datadoghq.com/blog/datadog-opentelemetry/",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Catch stale AWS Glue data before it impacts your business",
+  "link": "https://www.datadoghq.com/blog/aws-glue-data-observability/",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Fix infrastructure issues automatically with Bits Autonomous Operations",
+  "link": "https://www.datadoghq.com/blog/bits-autonomous-operations-infrastructure/",
   "published": "2026-12-01T00:00:00"
  },
  {
@@ -378,6 +637,13 @@
   "published": "2026-11-30T12:34:00"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Social Features in Web Development: Building, Testing, and Measuring What Users Actually Use",
+  "link": "https://www.sitepoint.com/social-features-in-web-development-building-testing-and-measuring-what-users-actually-use/?utm_source=rss",
+  "published": "2026-11-30T12:26:26"
+ },
+ {
   "blog_name": "Daniel Lemire",
   "blog_url": "https://lemire.me/blog/",
   "title": "Writing a paper is no longer a signal",
@@ -460,6 +726,13 @@
   "title": "Dynamics 365 Finance and Operations: When Security Roles Become a Licensing Problem",
   "link": "https://www.sitepoint.com/dynamics-365-finance-and-operations-when-security-roles-become-a-licensing-problem/?utm_source=rss",
   "published": "2026-11-30T07:51:04"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Diagnosing serverless job performance: A practitioner's guide to query performance insights",
+  "link": "https://www.databricks.com/blog/diagnosing-serverless-job-performance-practitioners-guide-query-performance-insights",
+  "published": "2026-11-30T07:22:16"
  },
  {
   "blog_name": "SitePoint",
