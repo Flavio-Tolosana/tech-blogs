@@ -7,6 +7,307 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+  "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+  "published": "2026-12-01T22:23:50"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+  "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+  "published": "2026-12-01T22:12:59"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Xerox Printers' QR Codes Send UK Users To Chinese Adult Sites",
+  "link": "https://hardware.slashdot.org/story/26/12/01/2149200/xerox-printers-qr-codes-send-uk-users-to-chinese-adult-sites?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-01T22:00:00"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "Children, AI, and chatbots",
+  "link": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+  "published": "2026-12-01T22:00:00"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "A new form of memory helps robots learn complex skills",
+  "link": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+  "published": "2026-12-01T21:35:00"
+ },
+ {
+  "blog_name": "Heroku",
+  "blog_url": "https://www.heroku.com/blog/",
+  "title": "Introducing Managed Logical Replication Support for Heroku Postgres Advanced",
+  "link": "https://www.heroku.com/blog/managed-logical-replication-support-for-postgres-advanced/",
+  "published": "2026-12-01T21:27:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "'We Are Living In a Golden Era of Stupid Tech Advertisements'",
+  "link": "https://tech.slashdot.org/story/26/12/01/2055242/we-are-living-in-a-golden-era-of-stupid-tech-advertisements?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-01T21:00:00"
+ },
+ {
+  "blog_name": "Pinterest",
+  "blog_url": "https://medium.com/@Pinterest_Engineering",
+  "title": "Shared Pools, Individual Limits: How Pinterest Budgets AI Tools",
+  "link": "https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss-ef81ef829bcb------2",
+  "published": "2026-12-01T20:31:01"
+ },
+ {
+  "blog_name": "Pinterest Engineering",
+  "blog_url": "https://medium.com/pinterest-engineering",
+  "title": "Shared Pools, Individual Limits: How Pinterest Budgets AI Tools",
+  "link": "https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4",
+  "published": "2026-12-01T20:31:01"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Laravel Rust: A New Rust Web Framework From Laravel",
+  "link": "https://laravel-news.com/laravel-rust?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-01T20:20:28"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Laravel Converse and Agent Kit for Chat Bots and AI Agents",
+  "link": "https://laravel-news.com/laravel-converse-agent-kit?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-01T20:18:52"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel CI now supports public GitHub repositories",
+  "link": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+  "published": "2026-12-01T20:13:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "cellcentric gets more teams building dashboards with Databricks AI/BI",
+  "link": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
+  "published": "2026-12-01T20:05:44"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Canada Joins UK, European Commission In Reporting AI-Assisted Cyberattack",
+  "link": "https://news.slashdot.org/story/26/12/01/1850252/canada-joins-uk-european-commission-in-reporting-ai-assisted-cyberattack?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-01T20:00:00"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+  "link": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+  "published": "2026-12-01T19:58:05"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+  "link": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+  "published": "2026-12-01T19:40:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Streamlined domain setup and overview page",
+  "link": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+  "published": "2026-12-01T19:24:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Laravel, reimagined",
+  "link": "https://laravel-news.com/laravel-reimagined?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-01T19:04:59"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Amazon Releases Its First Open-Weight Model 'Ergo'",
+  "link": "https://slashdot.org/story/26/12/01/1839240/amazon-releases-its-first-open-weight-model-ergo?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-01T19:00:00"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+  "link": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+  "published": "2026-12-01T19:00:00"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+  "link": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+  "published": "2026-12-01T19:00:00"
+ },
+ {
+  "blog_name": "Shopify",
+  "blog_url": "https://shopify.engineering/",
+  "title": "Shipping WebMCP tools in storefronts and Checkout",
+  "link": "https://shopify.engineering/webmcp",
+  "published": "2026-12-01T18:39:38"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Nvidia RTX Spark Laptops Can Now Run Ubuntu Linux Natively",
+  "link": "https://news.slashdot.org/story/26/12/01/181224/nvidia-rtx-spark-laptops-can-now-run-ubuntu-linux-natively?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-01T18:03:00"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+  "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+  "published": "2026-12-01T18:00:22"
+ },
+ {
+  "blog_name": ".NET",
+  "blog_url": "https://blogs.msdn.microsoft.com/dotnet/",
+  "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
+  "link": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/",
+  "published": "2026-12-01T18:00:00"
+ },
+ {
+  "blog_name": "DigitalOcean",
+  "blog_url": "https://blog.digitalocean.com/tag/engineering/",
+  "title": "Memory as Prediction",
+  "link": "https://www.digitalocean.com/blog/memory-as-prediction",
+  "published": "2026-12-01T18:00:00"
+ },
+ {
+  "blog_name": "Freek Van der Herten",
+  "blog_url": "https://murze.be/",
+  "title": "★ This blog now runs on Laravel Rust",
+  "link": "https://freek.dev/3244-this-blog-now-runs-on-laravel-rust",
+  "published": "2026-12-01T17:57:12"
+ },
+ {
+  "blog_name": "AWS",
+  "blog_url": "https://aws.amazon.com/blogs/aws/",
+  "title": "AWS builds for more ambitious agents",
+  "link": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+  "published": "2026-12-01T17:52:24"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "La School of product 2026 : De l’outil à l’usage, faire adopter l’IA agentique à des product managers",
+  "link": "https://blog.octo.com/la-school-of-product-2026--de-loutil-a-lusage-faire-adopter-lia-agentique-a-des-product-managers",
+  "published": "2026-12-01T17:43:10"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "School of Product 2026 : IAffectivité : quand l'IA reconfigure nos émotions",
+  "link": "https://blog.octo.com/school-of-product-2026--iaffectivite--quand-lia-reconfigure-nos-emotions",
+  "published": "2026-12-01T17:15:10"
+ },
+ {
+  "blog_name": "Nubank",
+  "blog_url": "https://building.nubank.com/",
+  "title": "NuSpot: from finding information to getting things done with AI",
+  "link": "https://building.nu.com/nuspot-from-finding-information-to-getting-things-done-with-ai-2/",
+  "published": "2026-12-01T17:13:39"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Make your agents experts with Databricks Marketplace skills",
+  "link": "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills",
+  "published": "2026-12-01T17:06:00"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "L'IA au travail : sommes-nous encore aux commandes ?",
+  "link": "https://blog.octo.com/octo-sopo-lia-au-travail--sommes-nous-encore-aux-commandes",
+  "published": "2026-12-01T17:02:10"
+ },
+ {
+  "blog_name": "Google DeepMind",
+  "blog_url": "https://deepmind.google/discover/blog/",
+  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "published": "2026-12-01T17:01:46"
+ },
+ {
+  "blog_name": "Google DeepMind",
+  "blog_url": "https://deepmind.google/discover/blog/",
+  "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+  "published": "2026-12-01T16:58:29"
+ },
+ {
+  "blog_name": "Kotlin",
+  "blog_url": "https://blog.jetbrains.com/kotlin/",
+  "title": "Compose Multiplatform 1.13.0 Released",
+  "link": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/",
+  "published": "2026-12-01T16:35:53"
+ },
+ {
+  "blog_name": "Doximity",
+  "blog_url": "https://engineering.doximity.com",
+  "title": "Our Principles for Building with AI",
+  "link": "https://technology.doximity.com/articles/our-principles-for-building-with-ai",
+  "published": "2026-12-01T16:35:00"
+ },
+ {
+  "blog_name": "AWS",
+  "blog_url": "https://aws.amazon.com/blogs/aws/",
+  "title": "AWS is making a higher standard of security possible",
+  "link": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+  "published": "2026-12-01T16:32:44"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "OpenAI and AWS expand partnership at re:Invent",
+  "link": "https://openai.com/index/openai-aws-reinvent-2026",
+  "published": "2026-12-01T16:30:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Aurasell runs millisecond AI sales agents with Lakehouse//RT",
+  "link": "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
+  "published": "2026-12-01T16:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+  "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+  "published": "2026-12-01T15:56:55"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "published": "2026-12-01T15:50:26"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "ClickHouse release 26.11",
+  "link": "https://clickhouse.com/blog/clickhouse-release-26-11",
+  "published": "2026-12-01T15:03:06"
+ },
+ {
   "blog_name": "Hostinger",
   "blog_url": "https://www.hostinger.com/blog/engineering/",
   "title": "My first hire wasn’t human: How small businesses are outsourcing work to AI",
@@ -217,6 +518,13 @@
   "published": "2026-12-01T08:00:00"
  },
  {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+  "link": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+  "published": "2026-12-01T08:00:00"
+ },
+ {
   "blog_name": "SitePoint",
   "blog_url": "https://sitepoint.com",
   "title": "Same Prompt, Different Web: How AI Search Citations Change Between the US, UK, Germany and France",
@@ -243,6 +551,13 @@
   "title": "Towards scalable and trusted time-sensitive networks",
   "link": "https://blog.apnic.net/2026/12/01/towards-scalable-and-trusted-time-sensitive-networks/",
   "published": "2026-12-01T04:20:23"
+ },
+ {
+  "blog_name": "Snyk",
+  "blog_url": "https://snyk.io/blog",
+  "title": "Snyk Named a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing (AST)",
+  "link": "https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/",
+  "published": "2026-12-01T04:00:00"
  },
  {
   "blog_name": "Laravel",
@@ -347,6 +662,48 @@
   "blog_url": "https://www.datadoghq.com/blog/engineering/",
   "title": "Fix infrastructure issues automatically with Bits Autonomous Operations",
   "link": "https://www.datadoghq.com/blog/bits-autonomous-operations-infrastructure/",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Evil Martians",
+  "blog_url": "https://evilmartians.com/chronicles/",
+  "title": "What Laravel Cloud offers the Rails community, and notes from a real migration",
+  "link": "https://evilmartians.com/chronicles/what-laravel-cloud-offers-the-rails-community-and-notes-from-a-real-migration",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Daniel Doubrovkine (dB.)",
+  "blog_url": "http://code.dblock.org/",
+  "title": "Working Around Terminal Limitations with Karabiner",
+  "link": "https://code.dblock.org/2026/12/01/working-around-terminal-limitations-with-karabiner.html",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Security Review now supports Deep Scans",
+  "link": "https://vercel.com/changelog/vercel-security-deep-scans",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Ergo 1.0 now available on AI Gateway",
+  "link": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Add vertical rightsizing to HPA-scaled Kubernetes workloads",
+  "link": "https://www.datadoghq.com/blog/vertical-rightsizing/",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Bringing application context to full-host eBPF profiling",
+  "link": "https://www.datadoghq.com/blog/engineering/ebpf-profiling-application-context/",
   "published": "2026-12-01T00:00:00"
  },
  {
@@ -455,6 +812,13 @@
   "published": "2026-11-30T17:30:00"
  },
  {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+  "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+  "published": "2026-11-30T17:30:00"
+ },
+ {
   "blog_name": "SitePoint",
   "blog_url": "https://sitepoint.com",
   "title": "AdTech Trends 2027: The Technologies and Innovations Shaping the Future of Digital Advertising",
@@ -522,6 +886,13 @@
   "blog_url": "https://clickhouse.com/blog",
   "title": "ClickHouse announcements at AWS re:Invent 2026",
   "link": "https://clickhouse.com/blog/aws-reinvent-2026",
+  "published": "2026-11-30T16:00:00"
+ },
+ {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+  "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
   "published": "2026-11-30T16:00:00"
  },
  {
@@ -684,6 +1055,13 @@
   "title": "AI helps us do more. But what makes a great professional today?",
   "link": "https://www.hostinger.com/blog/what-makes-a-great-professional-today/",
   "published": "2026-11-30T11:05:46"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "AI Visibility Scores Explained: What Ecommerce Developers Can Measure and Fix",
+  "link": "https://www.sitepoint.com/ai-visibility-scores-explained-what-ecommerce-developers-can-measure-and-fix/?utm_source=rss",
+  "published": "2026-11-30T10:31:10"
  },
  {
   "blog_name": "SitePoint",
@@ -943,6 +1321,13 @@
   "title": "Investigate network device issues with dependency maps",
   "link": "https://www.datadoghq.com/blog/investigate-network-device-issues-with-dependency-maps/",
   "published": "2026-11-30T00:00:00"
+ },
+ {
+  "blog_name": "Simon Willison",
+  "blog_url": "http://simonwillison.net/",
+  "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+  "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "published": "2026-11-29T23:58:09"
  },
  {
   "blog_name": "Slashdot",
@@ -1897,6 +2282,13 @@
   "published": "2026-11-25T16:00:00"
  },
  {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "Art of play in the age of AI",
+  "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+  "published": "2026-11-25T16:00:00"
+ },
+ {
   "blog_name": "Stack Overflow",
   "blog_url": "https://stackoverflow.blog/engineering/",
   "title": "When AI Writes the Code, What Counts as Evidence?",
@@ -1929,6 +2321,13 @@
   "blog_url": "https://blogs.msdn.microsoft.com/oldnewthing/",
   "title": "Why did it seem that the entries in the CoreApplication Properties expired when the source application shut down?",
   "link": "https://devblogs.microsoft.com/oldnewthing/20261125-00/?p=112895/",
+  "published": "2026-11-25T15:00:00"
+ },
+ {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "How to choose the next safe step in application modernization",
+  "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
   "published": "2026-11-25T15:00:00"
  },
  {
@@ -2412,6 +2811,13 @@
   "blog_url": "https://github.com/blog/category/engineering",
   "title": "These are the gifts developers will actually want",
   "link": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+  "published": "2026-11-24T16:00:00"
+ },
+ {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "These are the gifts developers will actually want",
+  "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
   "published": "2026-11-24T16:00:00"
  },
  {
@@ -42929,6 +43335,13 @@
   "title": "Let Your AI Assistant Explore the Event Store with res-mcp",
   "link": "https://blog.arkency.com/res-mcp-server/",
   "published": "2026-06-11T10:00:00"
+ },
+ {
+  "blog_name": "Elastic",
+  "blog_url": "https://www.elastic.co/blog/category/engineering",
+  "title": "From M-21-31 to M-26-14: What US government agencies need to know now",
+  "link": "https://www.elastic.co/blog/m-26-14-memorandum",
+  "published": "2026-06-11T04:00:00"
  },
  {
   "blog_name": "Lyft",
