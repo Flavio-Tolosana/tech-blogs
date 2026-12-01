@@ -7,11 +7,109 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "Kyle Kingsbury",
+  "blog_url": "https://aphyr.com/",
+  "title": "RIP, Kovacs",
+  "link": "https://aphyr.com/posts/432-rip-kovacs",
+  "published": "2026-12-01T10:26:04"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "How can you trust your code when you didn’t write it?",
+  "link": "https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/",
+  "published": "2026-12-01T08:40:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "US Forest Service Publishes Supposed Sightings of Bigfoot over 62 Years",
+  "link": "https://entertainment.slashdot.org/story/26/12/01/0220220/us-forest-service-publishes-supposed-sightings-of-bigfoot-over-62-years?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-01T07:00:00"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "Towards scalable and trusted time-sensitive networks",
+  "link": "https://blog.apnic.net/2026/12/01/towards-scalable-and-trusted-time-sensitive-networks/",
+  "published": "2026-12-01T04:20:23"
+ },
+ {
+  "blog_name": "AWS",
+  "blog_url": "https://aws.amazon.com/blogs/aws/",
+  "title": "AWS builds new paths from idea to app for developers",
+  "link": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+  "published": "2026-12-01T03:30:48"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Anthropic's AI Finds Crack In Quantum-Proof Encryption Standards",
+  "link": "https://it.slashdot.org/story/26/12/01/024228/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-01T03:30:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Databricks wins five 2026 AWS Partner of the Year awards",
+  "link": "https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards",
+  "published": "2026-12-01T03:00:00"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Post-quantum cryptography is still safe",
+  "link": "https://blog.cloudflare.com/pq-is-still-safe/",
+  "published": "2026-12-01T01:04:14"
+ },
+ {
   "blog_name": "ThoughtWorks",
   "blog_url": "https://www.thoughtworks.com/insights",
   "title": "The PM’s second brain: How to cut through the AI noise and lead with context",
   "link": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context",
   "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Amit Merchant",
+  "blog_url": "https://www.amitmerchant.com/",
+  "title": "A JavaScript Runtime Is a Long-Term Bet",
+  "link": "https://www.amitmerchant.com/javascript-runtime-is-a-long-term-bet/",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Stop Debuggers, Hooking Tools and Keyloggers Before They Reach Your Users' Money",
+  "link": "https://www.codenameone.com/blog/stop-debuggers-hooks-and-keyloggers/",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "China Curbs Some Humanoid Robot Exports Over Security Concerns",
+  "link": "https://hardware.slashdot.org/story/26/11/30/2240222/china-curbs-some-humanoid-robot-exports-over-security-concerns?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Jeremy Kun",
+  "blog_url": "https://jeremykun.com/",
+  "title": "Anthropic publishes a (galactic) quasipolynomial time quantum attack on RLWE",
+  "link": "https://www.jeremykun.com/shortform/2026-11-30-1600/",
+  "published": "2026-11-30T23:08:38"
+ },
+ {
+  "blog_name": "Node.js",
+  "blog_url": "https://nodejs.org/en/blog/",
+  "title": "Node.js 24.23.0 (LTS)",
+  "link": "https://nodejs.org/en/blog/release/v24.23.0",
+  "published": "2026-11-30T23:08:34"
+ },
+ {
+  "blog_name": "Node.js",
+  "blog_url": "https://nodejs.org/en/blog/",
+  "title": "Node.js 26.14.0 (LTS)",
+  "link": "https://nodejs.org/en/blog/release/v26.14.0",
+  "published": "2026-11-30T23:08:18"
  },
  {
   "blog_name": "Slashdot",
@@ -33,6 +131,13 @@
   "title": "Google Announces Expansion of SMS Verification To Unlock Suspended Accounts",
   "link": "https://it.slashdot.org/story/26/11/30/2042257/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-11-30T22:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Bring your own backend for Vercel Board",
+  "link": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+  "published": "2026-11-30T21:03:00"
  },
  {
   "blog_name": "Slashdot",
@@ -154,6 +259,13 @@
   "published": "2026-11-30T16:00:00"
  },
  {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "ClickHouse announcements at AWS re:Invent 2026",
+  "link": "https://clickhouse.com/blog/aws-reinvent-2026",
+  "published": "2026-11-30T16:00:00"
+ },
+ {
   "blog_name": "Hugging Face",
   "blog_url": "https://huggingface.co/blog",
   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
@@ -173,6 +285,13 @@
   "title": "Version control is not the same as version numbers",
   "link": "https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/",
   "published": "2026-11-30T15:00:05"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "How we built an AI agent you can trust with your production tables",
+  "link": "https://clickhouse.com/blog/how-we-built-an-ai-agent-you-can-trust-with-your-production-tables",
+  "published": "2026-11-30T15:00:00"
  },
  {
   "blog_name": "ML@CMU",
