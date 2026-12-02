@@ -7,6 +7,90 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "Berkeley AI Research (BAIR)",
+  "blog_url": "https://bair.berkeley.edu/blog/",
+  "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+  "link": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+  "published": "2026-12-02T09:00:00"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "Changing responsibility for IoT and device security",
+  "link": "https://blog.apnic.net/2026/12/02/changing-responsibility-for-iot-and-device-security/",
+  "published": "2026-12-02T05:44:38"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation",
+  "link": "https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/",
+  "published": "2026-12-02T05:40:00"
+ },
+ {
+  "blog_name": "Gleb Bahmutov",
+  "blog_url": "https://glebbahmutov.com/blog/",
+  "title": "Use Merged Pull Requests To Guide AI Reviews",
+  "link": "https://glebbahmutov.com/blog/use-merged-pull-requests/",
+  "published": "2026-12-02T05:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "US Population Expected To Shrink For First Time In History",
+  "link": "https://news.slashdot.org/story/26/12/01/233222/us-population-expected-to-shrink-for-first-time-in-history?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-02T05:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies At 96",
+  "link": "https://slashdot.org/story/26/12/02/0145245/warren-buffett-billionaire-investor-of-berkshire-hathaway-dies-at-96?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-02T02:00:00"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+  "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+  "published": "2026-12-02T01:19:00"
+ },
+ {
+  "blog_name": "Thoughtbot",
+  "blog_url": "https://robots.thoughtbot.com/",
+  "title": "When the N+1 fix becomes the problem",
+  "link": "https://feed.thoughtbot.com/link/24077/17547101/when-the-n-1-fix-becomes-the-problem",
+  "published": "2026-12-02T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Oracle, SQL Server and Your Own Map Server, From One Java Backend",
+  "link": "https://www.codenameone.com/blog/oracle-sql-server-and-your-own-map-server/",
+  "published": "2026-12-02T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Cyber Monday 2026 Was the Biggest Online Shopping Day Ever",
+  "link": "https://news.slashdot.org/story/26/12/01/2256209/cyber-monday-2026-was-the-biggest-online-shopping-day-ever?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-02T00:00:00"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+  "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+  "published": "2026-12-01T23:13:57"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "FAA Links 'Bad' Router Installation, Faulty Cable to Nationwide Flight Halt Last Month",
+  "link": "https://slashdot.org/story/26/12/01/2247234/faa-links-bad-router-installation-faulty-cable-to-nationwide-flight-halt-last-month?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-01T23:00:00"
+ },
+ {
   "blog_name": "Nvidia",
   "blog_url": "https://blogs.nvidia.com/",
   "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
@@ -546,6 +630,13 @@
   "published": "2026-12-01T06:30:00"
  },
  {
+  "blog_name": "Snyk",
+  "blog_url": "https://snyk.io/blog",
+  "title": "Stop Malicious Dependencies Before they Execute: Evo Dependency Firewall is Launching to Open Preview",
+  "link": "https://snyk.io/blog/evo-dependency-firewall-open-preview/",
+  "published": "2026-12-01T05:00:00"
+ },
+ {
   "blog_name": "APNIC",
   "blog_url": "https://blog.apnic.net/",
   "title": "Towards scalable and trusted time-sensitive networks",
@@ -704,6 +795,13 @@
   "blog_url": "https://www.datadoghq.com/blog/engineering/",
   "title": "Bringing application context to full-host eBPF profiling",
   "link": "https://www.datadoghq.com/blog/engineering/ebpf-profiling-application-context/",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "GLM 5.4 now available on AI Gateway",
+  "link": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
   "published": "2026-12-01T00:00:00"
  },
  {
