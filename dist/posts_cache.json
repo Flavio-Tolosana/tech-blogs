@@ -7,11 +7,144 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "Confluent",
+  "blog_url": "https://www.confluent.io/blog",
+  "title": "Streamhouse: Built for Real Time. Engineered for Trust",
+  "link": "https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/",
+  "published": "2026-12-02T14:49:38"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Securing AI agent tool calls at the gateway with NeMo Guardrails",
+  "link": "https://developers.redhat.com/articles/2026/12/02/securing-ai-agent-tool-calls-at-the-gateway-with-nemo-guardrails",
+  "published": "2026-12-02T14:32:03"
+ },
+ {
+  "blog_name": "Shopify",
+  "blog_url": "https://shopify.engineering/",
+  "title": "TreeWalker: Avoiding redundant work across rows and trees",
+  "link": "https://shopify.engineering/treewalker",
+  "published": "2026-12-02T14:22:05"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Testing AI agents for malicious tool call generation with garak",
+  "link": "https://developers.redhat.com/articles/2026/12/02/testing-ai-agents-malicious-tool-call-generation-garak",
+  "published": "2026-12-02T14:19:50"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Varlock is joining Cloudflare",
+  "link": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+  "published": "2026-12-02T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Amazon Ergo Draws a Python Reading a Book",
+  "link": "https://realpython.com/ai-benchmark-amazon-ergo/",
+  "published": "2026-12-02T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "GLM 5.4 Draws a Python Reading a Book",
+  "link": "https://realpython.com/ai-benchmark-glm-5-4/",
+  "published": "2026-12-02T14:00:00"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "What the Rain Saw: A City Frozen in a Single Second, Painted Live in the Browser",
+  "link": "https://tympanus.net/codrops/2026/12/02/what-the-rain-saw/",
+  "published": "2026-12-02T13:47:58"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "Who killed the machine? A noir tale of AI agents, a wrong suspect, and 198 pull requests",
+  "link": "https://www.hostinger.com/blog/ai-coding-agents-parallel/",
+  "published": "2026-12-02T13:33:47"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "Take Your App Idea off the Shelf – A Free Tech Stack for Side Projects",
+  "link": "https://spin.atomicobject.com/free-tech-stack-side-projects/",
+  "published": "2026-12-02T13:00:15"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Nvidia Partners With SpaceX On 'Kyber Galaxy' Orbital AI System",
+  "link": "https://tech.slashdot.org/story/26/12/02/0454231/nvidia-partners-with-spacex-on-kyber-galaxy-orbital-ai-system?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-02T13:00:00"
+ },
+ {
+  "blog_name": "Myntra",
+  "blog_url": "https://medium.com/myntra-engineering",
+  "title": "Which Items Deserve a Shelf? Predicting Sell-Through for Quick-Commerce Dark Stores",
+  "link": "https://medium.com/myntra-engineering/which-items-deserve-a-shelf-predicting-sell-through-for-quick-commerce-dark-stores-46775ea0e044?source=rss----7484818e9f88---4",
+  "published": "2026-12-02T12:57:08"
+ },
+ {
+  "blog_name": "Kotlin",
+  "blog_url": "https://blog.jetbrains.com/kotlin/",
+  "title": "Kotlin 2.5.0 Released",
+  "link": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/",
+  "published": "2026-12-02T12:15:24"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Build an AI Agent From Scratch in Python: The Agentic Loop",
+  "link": "https://realpython.com/quizzes/agentic-loop/",
+  "published": "2026-12-02T12:00:00"
+ },
+ {
+  "blog_name": "Node.js",
+  "blog_url": "https://nodejs.org/en/blog/",
+  "title": "Wednesday, December 9, 2026 Security Releases",
+  "link": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+  "published": "2026-12-02T12:00:00"
+ },
+ {
+  "blog_name": "Kotlin",
+  "blog_url": "https://blog.jetbrains.com/kotlin/",
+  "title": "Value classes in Kotlin 2.5.0 and beyond",
+  "link": "https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/",
+  "published": "2026-12-02T11:35:32"
+ },
+ {
   "blog_name": "Berkeley AI Research (BAIR)",
   "blog_url": "https://bair.berkeley.edu/blog/",
   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
   "link": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
   "published": "2026-12-02T09:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Ford To End Car Production In Germany After Nearly a Century",
+  "link": "https://tech.slashdot.org/story/26/12/02/0214252/ford-to-end-car-production-in-germany-after-nearly-a-century?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-02T09:00:00"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "CodeSOD: Java Dot Cpp",
+  "link": "https://thedailywtf.com/articles/java-dot-cpp",
+  "published": "2026-12-02T06:30:00"
+ },
+ {
+  "blog_name": "Evan Hahn",
+  "blog_url": "http://evanhahn.com/",
+  "title": "Java and JavaScript are similar, actually",
+  "link": "https://evanhahn.com/java-and-javascript-are-similar-actually/",
+  "published": "2026-12-02T06:00:00"
  },
  {
   "blog_name": "APNIC",
@@ -74,6 +207,27 @@
   "blog_url": "https://slashdot.org/",
   "title": "Cyber Monday 2026 Was the Biggest Online Shopping Day Ever",
   "link": "https://news.slashdot.org/story/26/12/01/2256209/cyber-monday-2026-was-the-biggest-online-shopping-day-ever?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-02T00:00:00"
+ },
+ {
+  "blog_name": "Amit Merchant",
+  "blog_url": "https://www.amitmerchant.com/",
+  "title": "If AI can write Rust, why do we need Laravel Rust?",
+  "link": "https://www.amitmerchant.com/ai-can-write-rust-why-do-we-need-laravel-rust/",
+  "published": "2026-12-02T00:00:00"
+ },
+ {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "Human-in-the-loop is not enough: Securing AI-native systems",
+  "link": "https://www.thoughtworks.com/insights/blog/technology-strategy/human-in-the-loop-is-not-enough-securing-ai-native-systems",
+  "published": "2026-12-02T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Bringing dots to more people in ChatGPT",
+  "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
   "published": "2026-12-02T00:00:00"
  },
  {
@@ -350,6 +504,13 @@
   "published": "2026-12-01T16:35:00"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Building SignalRoot AI: What 200 Incident Tests Taught Me About Trusting AI in Cloud Operations",
+  "link": "https://www.sitepoint.com/building-signalroot-ai-what-200-incident-tests-taught-me-about-trusting-ai-in-cloud-operations/?utm_source=rss",
+  "published": "2026-12-01T16:33:33"
+ },
+ {
   "blog_name": "AWS",
   "blog_url": "https://aws.amazon.com/blogs/aws/",
   "title": "AWS is making a higher standard of security possible",
@@ -427,6 +588,13 @@
   "published": "2026-12-01T14:00:00"
  },
  {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python Microservices With gRPC",
+  "link": "https://realpython.com/python-microservices-grpc/",
+  "published": "2026-12-01T14:00:00"
+ },
+ {
   "blog_name": "OCTO Technology",
   "blog_url": "https://blog.octo.com/en/",
   "title": "School of product 2026 : Faire, c'est décider : le craft à l'ère de l'IA, quel rôle pour le designer ?",
@@ -439,6 +607,13 @@
   "title": "Fate Likes Repetitions: Turning Borges into Short Archive Films with an AI Agent",
   "link": "https://tympanus.net/codrops/2026/12/01/borges-archive-films-ai-agent/",
   "published": "2026-12-01T13:46:17"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Building a JavaScript Media Analytics Dashboard With HTML5 Audio and Video Events",
+  "link": "https://www.sitepoint.com/building-a-javascript-media-analytics-dashboard-with-html5-audio-and-video-events/?utm_source=rss",
+  "published": "2026-12-01T13:03:48"
  },
  {
   "blog_name": "Atomic Object",
@@ -623,6 +798,13 @@
   "published": "2026-12-01T07:00:00"
  },
  {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python list files in a directory: Use pathlib’s iterdir",
+  "link": "https://lernerpython.com/2026/12/01/python-list-files-in-a-directory-use-pathlibs-iterdir/",
+  "published": "2026-12-01T07:00:00"
+ },
+ {
   "blog_name": "The Daily WTF",
   "blog_url": "http://thedailywtf.com/",
   "title": "What the Font?",
@@ -802,6 +984,34 @@
   "blog_url": "https://vercel.com/blog",
   "title": "GLM 5.4 now available on AI Gateway",
   "link": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "Getting Started With Voice AI: Choosing Your Path on Twilio",
+  "link": "https://www.twilio.com/en-us/blog/developers/tutorials/building-blocks/getting-started-voice-ai",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "Push notifications vs. SMS texts: What’s the difference?",
+  "link": "https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "How to code video games: A beginner's guide",
+  "link": "https://www.twilio.com/en-us/blog/how-to-code-video-games",
+  "published": "2026-12-01T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "12+ SMS templates, examples & samples for your business",
+  "link": "https://www.twilio.com/en-us/blog/12-sms-templates-examples-to-get-you-started",
   "published": "2026-12-01T00:00:00"
  },
  {
