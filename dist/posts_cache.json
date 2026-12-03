@@ -7,6 +7,55 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "published": "2026-12-03T05:01:31"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "OpenAI's Nonprofit Becomes Largest US Charity, With $167 Billion",
+  "link": "https://news.slashdot.org/story/26/12/02/2355215/openais-nonprofit-becomes-largest-us-charity-with-167-billion?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-03T03:30:00"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "APNIC and NNIX launch RPKI repository mirror and local training environment in China",
+  "link": "https://blog.apnic.net/2026/12/03/apnic-and-nnix-launch-rpki-repository-mirror-and-local-training-environment-in-china/",
+  "published": "2026-12-03T01:46:40"
+ },
+ {
+  "blog_name": "Arkency",
+  "blog_url": "http://blog.arkency.com/",
+  "title": "I'm not convinced by Rust in 2026",
+  "link": "https://blog.arkency.com/im-not-convinced-by-rust-in-2026/",
+  "published": "2026-12-03T00:31:07"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Let Your Agent Freeze Time in the Simulator, and Run the Phone's Own AI Model",
+  "link": "https://www.codenameone.com/blog/agents-that-freeze-time-and-on-device-ai/",
+  "published": "2026-12-03T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Flock To Cut 28% of Workforce Amid AI 'Surveillance State' Backlash",
+  "link": "https://it.slashdot.org/story/26/12/02/2313220/flock-to-cut-28-of-workforce-amid-ai-surveillance-state-backlash?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-03T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Fortnite Finally Comes To Linux",
+  "link": "https://games.slashdot.org/story/26/12/02/2258223/fortnite-finally-comes-to-linux?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-02T23:00:00"
+ },
+ {
   "blog_name": "OCTO Technology",
   "blog_url": "https://blog.octo.com/en/",
   "title": "School of Product 2026 : Le pari AI de Zefir, ce qui a vraiment changé",
@@ -74,6 +123,13 @@
   "blog_url": "https://openai.com/news/",
   "title": "The demand for frontier intelligence",
   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "published": "2026-12-02T20:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+  "link": "https://openai.com/business/customer-stories/leave-a-nest",
   "published": "2026-12-02T20:00:00"
  },
  {
@@ -343,6 +399,13 @@
   "published": "2026-12-02T08:20:34"
  },
  {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "published": "2026-12-02T08:00:00"
+ },
+ {
   "blog_name": "The Daily WTF",
   "blog_url": "http://thedailywtf.com/",
   "title": "CodeSOD: Java Dot Cpp",
@@ -390,6 +453,13 @@
   "title": "How Genentech scales cancer target evaluation with AI agents and genomic data on ClickHouse Cloud",
   "link": "https://clickhouse.com/blog/genentech-ai-agents-clickhouse",
   "published": "2026-12-02T04:45:00"
+ },
+ {
+  "blog_name": "Snyk",
+  "blog_url": "https://snyk.io/blog",
+  "title": "Django4shell (CVE 2026 124827) Why GeoDjango Apps Patched In August Still Need An Update",
+  "link": "https://snyk.io/blog/django4shell-cve-2026-124827-geodjango-rasterfield/",
+  "published": "2026-12-02T04:00:00"
  },
  {
   "blog_name": "Auth0",
@@ -529,6 +599,20 @@
   "blog_url": "https://www.thoughtworks.com/insights",
   "title": "Anthropic's cryptography papers: Separating the breakthrough from the panic",
   "link": "https://www.thoughtworks.com/insights/blog/security/anthropic-cryptography-papers-breakthrough-panic",
+  "published": "2026-12-02T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Flint v1.1 now available on AI Gateway for free",
+  "link": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+  "published": "2026-12-02T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "link": "https://openai.com/business/customer-stories/godaddy",
   "published": "2026-12-02T00:00:00"
  },
  {
