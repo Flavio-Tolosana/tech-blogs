@@ -7,6 +7,209 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "In the era of vibe coding, what's the point of software?",
+  "link": "https://clickhouse.com/blog/vibe-coding-whats-the-point-of-software",
+  "published": "2026-12-04T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Critical 21-Year-Old Linux Flaw Lets Hackers Bypass IPv6 Firewall Rules",
+  "link": "https://it.slashdot.org/story/26/12/03/2213233/critical-21-year-old-linux-flaw-lets-hackers-bypass-ipv6-firewall-rules?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-03T23:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "China's DeepSeek Sets Limits On Open-Source Models",
+  "link": "https://news.slashdot.org/story/26/12/03/2057211/chinas-deepseek-sets-limits-on-open-source-models?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-03T22:00:00"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "Could AI be used to predict pregnancy complications?",
+  "link": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+  "published": "2026-12-03T22:00:00"
+ },
+ {
+  "blog_name": "Doximity",
+  "blog_url": "https://engineering.doximity.com",
+  "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+  "link": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+  "published": "2026-12-03T21:37:00"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "Seeing the future with enterprise AI",
+  "link": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+  "published": "2026-12-03T21:35:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "China Seeks To Regulate Relationships Between Humans and Robots",
+  "link": "https://hardware.slashdot.org/story/26/12/03/2052224/china-seeks-to-regulate-relationships-between-humans-and-robots?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-03T21:20:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Beyond the semantic model: composable metrics for AI agents",
+  "link": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
+  "published": "2026-12-03T21:17:56"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "How Petra Security built real-time M365 threat detection on ClickHouse Cloud",
+  "link": "https://clickhouse.com/blog/petra-security-real-time-threat-detection-clickhouse-cloud",
+  "published": "2026-12-03T21:10:30"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "Atlys accelerates travel-visa analytics by 28x with ClickHouse Cloud",
+  "link": "https://clickhouse.com/blog/atlys-rebuilds-data-stack-on-clickhouse-cloud",
+  "published": "2026-12-03T21:10:06"
+ },
+ {
+  "blog_name": "Hayden James",
+  "blog_url": "https://haydenjames.io/",
+  "title": "Choosing the Best Linux Server Distro (2027)",
+  "link": "https://linuxblog.io/best-linux-server-distro/",
+  "published": "2026-12-03T21:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Huang Says He Had Security Clearance But Did Not Report His Affair",
+  "link": "https://yro.slashdot.org/story/26/12/03/2038237/huang-says-he-had-security-clearance-but-did-not-report-his-affair?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-03T20:40:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Build end-to-end ML workflows with Genie Code",
+  "link": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
+  "published": "2026-12-03T19:20:07"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Apple Faces Shortage of iPhone Duo Screens After Displays Crack",
+  "link": "https://mobile.slashdot.org/story/26/12/03/1841242/apple-faces-shortage-of-iphone-duo-screens-after-displays-crack?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-03T19:00:00"
+ },
+ {
+  "blog_name": "DigitalOcean",
+  "blog_url": "https://blog.digitalocean.com/tag/engineering/",
+  "title": "How DigitalOcean is Preparing for Post-Quantum Cryptography",
+  "link": "https://www.digitalocean.com/blog/post-quantum-cryptography-at-digitalocean",
+  "published": "2026-12-03T18:56:32"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel CDN adds cache bypass rules for frameworks",
+  "link": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+  "published": "2026-12-03T18:08:00"
+ },
+ {
+  "blog_name": "Tailscale",
+  "blog_url": "https://tailscale.com/blog",
+  "title": "Post-quantum key exchange in Tailscale v1.106",
+  "link": "https://tailscale.com/blog/pqc-key-exchange",
+  "published": "2026-12-03T18:00:07"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+  "link": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+  "published": "2026-12-03T18:00:00"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+  "link": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+  "published": "2026-12-03T17:56:44"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+  "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+  "published": "2026-12-03T17:43:50"
+ },
+ {
+  "blog_name": "Capital One Tech",
+  "blog_url": "https://medium.com/capital-one-tech",
+  "title": "Capital One research accepted at NeurIPS 2026",
+  "link": "https://medium.com/capital-one-tech/capital-one-research-accepted-at-neurips-2026-6c343bfc3c8a?source=rss----3db3a67cb648---4",
+  "published": "2026-12-03T17:33:58"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "Follow the WAL: Postgres to analytics on ClickHouse, Snowflake and Databricks",
+  "link": "https://clickhouse.com/blog/follow-the-wal-postgres-to-analytics",
+  "published": "2026-12-03T17:24:32"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
+  "link": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
+  "published": "2026-12-03T17:00:00"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "Quand les agents réalisent de plus en plus, comment l'équipe doit-elle évoluer ?",
+  "link": "https://blog.octo.com/quand-les-agents-realisent-de-plus-en-plus-comment-lequipe-doit-elle-evoluer",
+  "published": "2026-12-03T16:56:25"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+  "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+  "published": "2026-12-03T16:00:33"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "link": "https://huggingface.co/blog/allenai/molmo3",
+  "published": "2026-12-03T15:55:32"
+ },
+ {
+  "blog_name": "Raymond Chen",
+  "blog_url": "https://blogs.msdn.microsoft.com/oldnewthing/",
+  "title": "What does Windows “posix-style delete” mean, and how do I get it?",
+  "link": "https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/",
+  "published": "2026-12-03T15:00:00"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+  "link": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+  "published": "2026-12-03T15:00:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Efficient column updates: add and update columns 10x faster",
+  "link": "https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster",
+  "published": "2026-12-03T14:54:50"
+ },
+ {
   "blog_name": "Semaphore Engineering",
   "blog_url": "http://semaphoreci.io/feed",
   "title": "Cut Your CI Bill: Let Your Agent Pick the Tests (Early Preview)",
@@ -63,6 +266,41 @@
   "published": "2026-12-03T14:00:00"
  },
  {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "What You Need to Know to Manage Users in Django Admin",
+  "link": "https://realpython.com/manage-users-in-django-admin/",
+  "published": "2026-12-03T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Iterators and Iterables in Python: Run Efficient Iterations",
+  "link": "https://realpython.com/python-iterators-iterables/",
+  "published": "2026-12-03T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Async Programming in Python: From Generators to asyncio",
+  "link": "https://realpython.com/python-async-features/",
+  "published": "2026-12-03T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Natural Language Processing With spaCy in Python",
+  "link": "https://realpython.com/natural-language-processing-spacy-python/",
+  "published": "2026-12-03T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python sleep(): How to Add Time Delays to Your Code",
+  "link": "https://realpython.com/python-sleep/",
+  "published": "2026-12-03T14:00:00"
+ },
+ {
   "blog_name": "OCTO Technology",
   "blog_url": "https://blog.octo.com/en/",
   "title": "School of Product 2026_L’intelligence de créer, le goût de choisir",
@@ -84,6 +322,13 @@
   "published": "2026-12-03T13:00:00"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Turning Web Pages into Clean Markdown for RAG: What Breaks and How to Fix It",
+  "link": "https://www.sitepoint.com/turning-web-pages-into-clean-markdown-for-rag-what-breaks-and-how-to-fix-it/?utm_source=rss",
+  "published": "2026-12-03T12:38:21"
+ },
+ {
   "blog_name": "Cloudflare",
   "blog_url": "https://blog.cloudflare.com/",
   "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
@@ -98,11 +343,25 @@
   "published": "2026-12-03T12:00:00"
  },
  {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "How we measure alignment",
+  "link": "https://openai.com/index/how-we-measure-alignment",
+  "published": "2026-12-03T12:00:00"
+ },
+ {
   "blog_name": "Vercel",
   "blog_url": "https://vercel.com/blog",
   "title": "Builds now initialize up to 14s faster",
   "link": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
   "published": "2026-12-03T11:52:44"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Best Online 3D File Viewer in 2026: Check Meshes in Your Browser Before They Ship",
+  "link": "https://www.sitepoint.com/best-online-3d-file-viewer-in-2026-check-meshes-in-your-browser-before-they-ship/?utm_source=rss",
+  "published": "2026-12-03T11:46:22"
  },
  {
   "blog_name": "OCTO Technology",
@@ -168,6 +427,13 @@
   "published": "2026-12-03T08:00:00"
  },
  {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "link": "https://openai.com/business/customer-stories/pillsbury",
+  "published": "2026-12-03T08:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "World's Largest Wildlife Crossing Opens In California",
@@ -187,6 +453,13 @@
   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
   "published": "2026-12-03T05:01:31"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+  "link": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+  "published": "2026-12-03T05:00:00"
  },
  {
   "blog_name": "Slashdot",
@@ -228,6 +501,41 @@
   "blog_url": "https://evilmartians.com/chronicles/",
   "title": "Redprints Advent: an open source advent calendar app built with Rails, Herb, and AnyCable",
   "link": "https://evilmartians.com/chronicles/redprints-advent-an-open-source-advent-calendar-app-built-with-rails-herb-and-anycable",
+  "published": "2026-12-03T00:00:00"
+ },
+ {
+  "blog_name": "Android",
+  "blog_url": "https://android-developers.blogspot.com/",
+  "title": "Android 17 QPR2 is live in AOSP",
+  "link": "https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp",
+  "published": "2026-12-03T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "AI SDK 7.1",
+  "link": "https://vercel.com/blog/ai-sdk-7-1",
+  "published": "2026-12-03T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "MAI-Transcribe-2.5 now available on AI Gateway",
+  "link": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
+  "published": "2026-12-03T00:00:00"
+ },
+ {
+  "blog_name": "Teleport",
+  "blog_url": "https://goteleport.com/blog/",
+  "title": "Update on Post-Quantum Cryptography Support in Teleport",
+  "link": "https://goteleport.com/blog/post-quantum-cryptography-support/",
+  "published": "2026-12-03T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "What we learned by watching Luna and Opus play RollerCoaster Tycoon",
+  "link": "https://www.datadoghq.com/blog/coding-agents-luna-and-opus-play-rollercoaster-tycoon/",
   "published": "2026-12-03T00:00:00"
  },
  {
@@ -284,6 +592,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "Binance Serves North Korean Hackers a Court Order Via 23,444 Tiny Bitcoin Payments",
   "link": "https://yro.slashdot.org/story/26/12/02/2041233/binance-serves-north-korean-hackers-a-court-order-via-23444-tiny-bitcoin-payments?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-02T21:00:00"
+ },
+ {
+  "blog_name": "Latacora",
+  "blog_url": "https://latacora.singles/",
+  "title": "The post-quantum right answers for December 2026",
+  "link": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
   "published": "2026-12-02T21:00:00"
  },
  {
@@ -348,6 +663,13 @@
   "title": "Closing the knowledge loop",
   "link": "https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/",
   "published": "2026-12-02T18:19:00"
+ },
+ {
+  "blog_name": "Facebook",
+  "blog_url": "https://code.facebook.com/posts/",
+  "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+  "link": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+  "published": "2026-12-02T18:00:15"
  },
  {
   "blog_name": "Slashdot",
@@ -823,6 +1145,13 @@
   "blog_url": "https://openai.com/news/",
   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
   "link": "https://openai.com/business/customer-stories/godaddy",
+  "published": "2026-12-02T00:00:00"
+ },
+ {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "Strategic capability ownership",
+  "link": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/strategic-capability-ownership",
   "published": "2026-12-02T00:00:00"
  },
  {
@@ -2280,6 +2609,13 @@
   "title": "Inertia UI Notifications: Toasts and a Laravel Inbox",
   "link": "https://laravel-news.com/inertia-ui-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
   "published": "2026-11-29T19:49:12"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Laravel FFmpeg 9: Encode Video and Stream HLS and DASH",
+  "link": "https://laravel-news.com/laravel-ffmpeg-9?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-11-29T19:41:30"
  },
  {
   "blog_name": "SitePoint",
