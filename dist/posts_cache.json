@@ -7,6 +7,181 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "Semaphore Engineering",
+  "blog_url": "http://semaphoreci.io/feed",
+  "title": "Cut Your CI Bill: Let Your Agent Pick the Tests (Early Preview)",
+  "link": "https://semaphore.io/blog/cut-your-ci-bill-let-your-agent-pick-the-tests-early-preview",
+  "published": "2026-12-03T14:47:14"
+ },
+ {
+  "blog_name": "Freek Van der Herten",
+  "blog_url": "https://murze.be/",
+  "title": "How we ported our packages to Go after the surprise Laravel Go release",
+  "link": "https://freek.dev/3254-how-we-ported-our-packages-to-go-after-the-surprise-laravel-go-release",
+  "published": "2026-12-03T14:14:47"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Deploying a sealed image mode system on AWS with secure boot",
+  "link": "https://developers.redhat.com/articles/2026/12/03/deploying-a-sealed-image-mode-system-on-aws-with-secure-boot",
+  "published": "2026-12-03T14:01:33"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Resource management and capacity management on Red Hat OpenShift Virtualization",
+  "link": "https://developers.redhat.com/articles/2026/12/04/resource-management-and-capacity-management-on-red-hat-openshift-virtualization",
+  "published": "2026-12-03T14:01:31"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Layered defense in Red Hat Enterprise Linux",
+  "link": "https://developers.redhat.com/articles/2026/12/03/layered-defense-in-red-hat-enterprise-linux",
+  "published": "2026-12-03T14:01:29"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "One attempt isn't enough: Letting coding agents try again changes the leaderboard",
+  "link": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+  "published": "2026-12-03T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Introducing RealJS: The Real Python Approach, Now for JavaScript",
+  "link": "https://realpython.com/introducing-realjs/",
+  "published": "2026-12-03T14:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "link": "https://openai.com/business/customer-stories/intuit",
+  "published": "2026-12-03T14:00:00"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "School of Product 2026_L’intelligence de créer, le goût de choisir",
+  "link": "https://blog.octo.com/school-of-product-2026_lintelligence-de-creer-le-gout-de-choisir",
+  "published": "2026-12-03T13:23:10"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "Talk Emoji to Me: How We Made Large AI-Generated Pull Requests Fun to Review",
+  "link": "https://spin.atomicobject.com/reviewing-large-pull-requests-emoji/",
+  "published": "2026-12-03T13:00:41"
+ },
+ {
+  "blog_name": "Duolingo Engineering",
+  "blog_url": "https://blog.duolingo.com/",
+  "title": "How to toast the new year in 20 languages",
+  "link": "https://blog.duolingo.com/happy-new-year-translations/",
+  "published": "2026-12-03T13:00:00"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+  "link": "https://blog.cloudflare.com/project-quantum-leap/",
+  "published": "2026-12-03T12:13:29"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Python itertools By Example",
+  "link": "https://realpython.com/quizzes/python-itertools/",
+  "published": "2026-12-03T12:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Builds now initialize up to 14s faster",
+  "link": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+  "published": "2026-12-03T11:52:44"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "School of Product 2026 : Parcoursup, CAF, France Travail... quand les algorithmes décident pour nous",
+  "link": "https://blog.octo.com/octo-article-de-blog-27",
+  "published": "2026-12-03T11:44:10"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "Building a Procedural & Organic Texture Shader with Three.js and TSL",
+  "link": "https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/",
+  "published": "2026-12-03T11:13:49"
+ },
+ {
+  "blog_name": "Freek Van der Herten",
+  "blog_url": "https://murze.be/",
+  "title": "★ Check your website's post-quantum support with our free Oh Dear tool",
+  "link": "https://freek.dev/3250-check-your-websites-post-quantum-support-with-our-free-oh-dear-tool",
+  "published": "2026-12-03T11:01:20"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Independent Scientists Find No Lead Contamination After Iowa Army Blast",
+  "link": "https://news.slashdot.org/story/26/12/03/0521246/independent-scientists-find-no-lead-contamination-after-iowa-army-blast?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-03T11:00:00"
+ },
+ {
+  "blog_name": "Skyscanner",
+  "blog_url": "http://codevoyagers.com/",
+  "title": "Making Skyscanner more accessible: every critical fix merged in three hours",
+  "link": "https://medium.com/@SkyscannerEng/making-skyscanner-more-accessible-every-critical-fix-merged-in-three-hours-ef4fe2f5e3ca?source=rss-401f3b3c958f------2",
+  "published": "2026-12-03T09:26:36"
+ },
+ {
+  "blog_name": "Kotlin",
+  "blog_url": "https://blog.jetbrains.com/kotlin/",
+  "title": "What Spring AI Agent Means for Koog Users",
+  "link": "https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/",
+  "published": "2026-12-03T09:15:39"
+ },
+ {
+  "blog_name": "Kotlin",
+  "blog_url": "https://blog.jetbrains.com/kotlin/",
+  "title": "Spring AI Agent for Java and Kotlin: The Next Step in the JetBrains–Spring Partnership",
+  "link": "https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/",
+  "published": "2026-12-03T09:15:32"
+ },
+ {
+  "blog_name": "Scrapinghub",
+  "blog_url": "https://blog.scrapinghub.com/",
+  "title": "I ran an OSINT investigation on myself. Here's what it found",
+  "link": "https://www.zyte.com/blog/i-ran-an-osint-investigation-on-myself/",
+  "published": "2026-12-03T09:00:04"
+ },
+ {
+  "blog_name": "Nordic APIs",
+  "blog_url": "https://nordicapis.com/blog/",
+  "title": "Agents Have an API Authorization Problem",
+  "link": "https://nordicapis.com/agents-have-an-api-authorization-problem/",
+  "published": "2026-12-03T08:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "World's Largest Wildlife Crossing Opens In California",
+  "link": "https://news.slashdot.org/story/26/12/03/059258/worlds-largest-wildlife-crossing-opens-in-california?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-03T07:00:00"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "Cleanup in the Breakroom",
+  "link": "https://thedailywtf.com/articles/cleanup-in-the-breakroom",
+  "published": "2026-12-03T06:30:00"
+ },
+ {
   "blog_name": "Hugging Face",
   "blog_url": "https://huggingface.co/blog",
   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -46,6 +221,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "Flock To Cut 28% of Workforce Amid AI 'Surveillance State' Backlash",
   "link": "https://it.slashdot.org/story/26/12/02/2313220/flock-to-cut-28-of-workforce-amid-ai-surveillance-state-backlash?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-03T00:00:00"
+ },
+ {
+  "blog_name": "Evil Martians",
+  "blog_url": "https://evilmartians.com/chronicles/",
+  "title": "Redprints Advent: an open source advent calendar app built with Rails, Herb, and AnyCable",
+  "link": "https://evilmartians.com/chronicles/redprints-advent-an-open-source-advent-calendar-app-built-with-rails-herb-and-anycable",
   "published": "2026-12-03T00:00:00"
  },
  {
@@ -301,6 +483,20 @@
   "published": "2026-12-02T14:00:00"
  },
  {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Getting Started With Python IDLE",
+  "link": "https://realpython.com/python-idle/",
+  "published": "2026-12-02T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Introduction to Git and GitHub for Python Developers",
+  "link": "https://realpython.com/python-git-github-intro/",
+  "published": "2026-12-02T14:00:00"
+ },
+ {
   "blog_name": "Codrops",
   "blog_url": "https://tympanus.net/codrops/",
   "title": "What the Rain Saw: A City Frozen in a Single Second, Painted Live in the Browser",
@@ -406,6 +602,13 @@
   "published": "2026-12-02T08:00:00"
  },
  {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python glob: Finding files that match a pattern with pathlib",
+  "link": "https://lernerpython.com/2026/12/02/python-glob-finding-files-that-match-a-pattern-with-pathlib/",
+  "published": "2026-12-02T07:00:00"
+ },
+ {
   "blog_name": "The Daily WTF",
   "blog_url": "http://thedailywtf.com/",
   "title": "CodeSOD: Java Dot Cpp",
@@ -445,6 +648,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "US Population Expected To Shrink For First Time In History",
   "link": "https://news.slashdot.org/story/26/12/01/233222/us-population-expected-to-shrink-for-first-time-in-history?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-02T05:00:00"
+ },
+ {
+  "blog_name": "Toptal",
+  "blog_url": "https://www.toptal.com/blog/",
+  "title": "MVVM Architecture: A Definitive Guide for Android",
+  "link": "https://www.toptal.com/developers/android/mvvm-architecture",
   "published": "2026-12-02T05:00:00"
  },
  {
@@ -971,6 +1181,13 @@
   "title": "My first hire wasn’t human: How small businesses are outsourcing work to AI",
   "link": "https://www.hostinger.com/blog/small-business-ai-hiring-survey/",
   "published": "2026-12-01T14:30:05"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "How Long Does It Take to Build an App? Timelines by App Type and Stage",
+  "link": "https://www.sitepoint.com/how-long-does-it-take-to-build-an-app-timelines-by-app-type-and-stage/?utm_source=rss",
+  "published": "2026-12-01T14:25:53"
  },
  {
   "blog_name": "Docker",
