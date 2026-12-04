@@ -14,6 +14,125 @@
   "published": "2026-12-05T00:00:00"
  },
  {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel CLI supports OIDC token exchange",
+  "link": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
+  "published": "2026-12-04T14:50:00"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "Quand le code n'est plus le goulot d'étranglement : l'amont et l'aval du SDLC sous pression",
+  "link": "https://blog.octo.com/quand-le-code-nest-plus-le-goulot-detranglement--lamont-et-laval-du-sdlc-sous-pression",
+  "published": "2026-12-04T14:16:10"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "How creative teams use AI to automate busywork at Hostinger",
+  "link": "https://www.hostinger.com/blog/ai-automation-creative-teams/",
+  "published": "2026-12-04T14:02:34"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Red Hat Ansible Certified Content Collection for AWS 12.0.0 delivers predictable enterprise operations",
+  "link": "https://developers.redhat.com/articles/2026/12/04/ansible-certified-content-collection-aws-12-0",
+  "published": "2026-12-04T14:01:53"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Amazon Releases a Giant Coding AI That Anyone Can Download",
+  "link": "https://realpython.com/ai-news-weekly-2026-12-04/",
+  "published": "2026-12-04T14:00:00"
+ },
+ {
+  "blog_name": "Shopify",
+  "blog_url": "https://shopify.engineering/",
+  "title": "Product option standardization: Making product choices clear to AI",
+  "link": "https://shopify.engineering/option-standardization",
+  "published": "2026-12-04T13:51:58"
+ },
+ {
+  "blog_name": "Nubank",
+  "blog_url": "https://building.nubank.com/",
+  "title": "Less switching, faster shipping: a Chrome extension that meets data developers where they are",
+  "link": "https://building.nu.com/less-switching-faster-shipping-a-chrome-extension-that-meets-data-developers-where-they-are/",
+  "published": "2026-12-04T13:36:21"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "How Proactive Acts of Service Build Client Trust on Software Projects",
+  "link": "https://spin.atomicobject.com/building-client-trust/",
+  "published": "2026-12-04T13:00:22"
+ },
+ {
+  "blog_name": "SeveralNines",
+  "blog_url": "https://severalnines.com/database-blog",
+  "title": "AI-assisted database incident response: evidence before action",
+  "link": "https://severalnines.com/blog/ai-assisted-database-incident-response-evidence-before-action/",
+  "published": "2026-12-04T13:00:00"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "Directing a Free Fall: A Glass Avatar, a Helix of Work and a Hidden Pixel Game for 6G Studio",
+  "link": "https://tympanus.net/codrops/2026/12/04/6g-studio-portfolio/",
+  "published": "2026-12-04T12:03:37"
+ },
+ {
+  "blog_name": "Hayden James",
+  "blog_url": "https://haydenjames.io/",
+  "title": "10 Best Linux Desktop Environments in 2027 (My Picks)",
+  "link": "https://linuxblog.io/10-best-linux-desktop-environments/",
+  "published": "2026-12-04T12:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "The Real Python Podcast – Episode #321: Exploring Positron: Data Science Focused IDE",
+  "link": "https://realpython.com/podcasts/rpp/321/",
+  "published": "2026-12-04T12:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Build a Command-Line To-Do App With Python and Typer",
+  "link": "https://realpython.com/quizzes/python-typer-cli/",
+  "published": "2026-12-04T12:00:00"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "The true cost of AI: How much are we paying for a reliable result?",
+  "link": "https://www.hostinger.com/blog/the-true-cost-of-ai/",
+  "published": "2026-12-04T11:28:02"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Amazon Breaks Its Own Record With Largest Launch Contract In History",
+  "link": "https://tech.slashdot.org/story/26/12/03/2310255/amazon-breaks-its-own-record-with-largest-launch-contract-in-history?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-04T11:00:00"
+ },
+ {
+  "blog_name": "Freek Van der Herten",
+  "blog_url": "https://murze.be/",
+  "title": "★ I built a shared pixel canvas with Laravel Rust",
+  "link": "https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust",
+  "published": "2026-12-04T10:49:02"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "How developers used Hostinger in 2026: 7 paths from code to live",
+  "link": "https://www.hostinger.com/blog/how-developers-used-hostinger-2026/",
+  "published": "2026-12-04T10:24:34"
+ },
+ {
   "blog_name": "Stack Overflow",
   "blog_url": "https://stackoverflow.blog/engineering/",
   "title": "Escaping the \"large language molasses\" of the agentic web",
@@ -21,11 +140,39 @@
   "published": "2026-12-04T08:40:00"
  },
  {
+  "blog_name": "Kotlin",
+  "blog_url": "https://blog.jetbrains.com/kotlin/",
+  "title": "Kotlin Ecosystem Security Digest #1",
+  "link": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/",
+  "published": "2026-12-04T08:31:16"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "EVs Outsell Gas Cars in the EU for the First Time",
   "link": "https://tech.slashdot.org/story/26/12/03/235246/evs-outsell-gas-cars-in-the-eu-for-the-first-time?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-04T07:00:00"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "Error'd: Order Up",
+  "link": "https://thedailywtf.com/articles/order-up",
+  "published": "2026-12-04T06:30:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Choosing the Right Browser Storage for JavaScript Applications: localStorage, sessionStorage, and IndexedDB",
+  "link": "https://www.sitepoint.com/choosing-the-right-browser-storage-for-javascript-applications-localstorage-sessionstorage-and-indexeddb/?utm_source=rss",
+  "published": "2026-12-04T06:15:39"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Building an MCP Server for SEO Data: Query Googlebot Logs From Claude or Another AI Client",
+  "link": "https://www.sitepoint.com/building-an-mcp-server-for-seo-data-query-googlebot-logs-from-claude-or-another-ai-client/?utm_source=rss",
+  "published": "2026-12-04T05:21:18"
  },
  {
   "blog_name": "Helpshift",
@@ -67,6 +214,20 @@
   "blog_url": "https://huggingface.co/blog",
   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
   "link": "https://huggingface.co/blog/qwen4",
+  "published": "2026-12-04T00:00:00"
+ },
+ {
+  "blog_name": "Drew DeVault",
+  "blog_url": "https://drewdevault.com/",
+  "title": "A weird little terminal emulator",
+  "link": "https://drewdevault.com/blog/A-weird-little-terminal/",
+  "published": "2026-12-04T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Server for $1 Per Month",
+  "link": "https://www.codenameone.com/blog/server-for-1-dollar-per-month/",
   "published": "2026-12-04T00:00:00"
  },
  {
@@ -280,6 +441,13 @@
   "published": "2026-12-03T15:55:32"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "7 Checks Developers Should Make Before Shipping Conditional Logic in Web Forms",
+  "link": "https://www.sitepoint.com/7-checks-developers-should-make-before-shipping-conditional-logic-in-web-forms/?utm_source=rss",
+  "published": "2026-12-03T15:31:31"
+ },
+ {
   "blog_name": "Raymond Chen",
   "blog_url": "https://blogs.msdn.microsoft.com/oldnewthing/",
   "title": "What does Windows “posix-style delete” mean, and how do I get it?",
@@ -389,6 +557,13 @@
   "blog_url": "https://realpython.com/blog/",
   "title": "Python sleep(): How to Add Time Delays to Your Code",
   "link": "https://realpython.com/python-sleep/",
+  "published": "2026-12-03T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python's min() and max(): Find Smallest and Largest Values",
+  "link": "https://realpython.com/python-min-and-max/",
   "published": "2026-12-03T14:00:00"
  },
  {
@@ -1264,6 +1439,27 @@
   "blog_url": "https://www.thoughtworks.com/insights",
   "title": "Strategic capability ownership",
   "link": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/strategic-capability-ownership",
+  "published": "2026-12-02T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "Introducing Voice Configurations: Define Recording, Transcription, and Intelligence Once, Apply Everywhere",
+  "link": "https://www.twilio.com/en-us/blog/products/launches/introducing-voice-configurations",
+  "published": "2026-12-02T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "What is business messaging? Channels, benefits & examples",
+  "link": "https://www.twilio.com/en-us/blog/insights/cloud-comms/what-is-business-messaging",
+  "published": "2026-12-02T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "Retention marketing in 2026: Strategy, channels & campaign examples",
+  "link": "https://www.twilio.com/en-us/blog/insights/retention-marketing",
   "published": "2026-12-02T00:00:00"
  },
  {
