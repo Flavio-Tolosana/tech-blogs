@@ -14,11 +14,179 @@
   "published": "2026-12-05T00:00:00"
  },
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Chinese-Linked Hackers Said to Have Used Artex AI Tool To Breach US Agencies",
+  "link": "https://it.slashdot.org/story/26/12/04/2157220/chinese-linked-hackers-said-to-have-used-artex-ai-tool-to-breach-us-agencies?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-04T22:00:00"
+ },
+ {
+  "blog_name": "Amazon Science",
+  "blog_url": "https://www.amazon.science/",
+  "title": "Introducing Chronos-3: Steering forecasts with natural language",
+  "link": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+  "published": "2026-12-04T21:43:06"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Fair and adaptive admission control for multi-tenant systems",
+  "link": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
+  "published": "2026-12-04T21:20:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Only US Teens Can Opt Out of the Instagram Algorithm",
+  "link": "https://tech.slashdot.org/story/26/12/04/1849226/only-us-teens-can-opt-out-of-the-instagram-algorithm?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-04T21:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Developer of AI Uncensoring Tool 'Heretic' Found Dead",
+  "link": "https://slashdot.org/story/26/12/04/1838200/developer-of-ai-uncensoring-tool-heretic-found-dead?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-04T20:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "DoorDash Says 'Automated AI Tools' Were Used to Hack Customers",
+  "link": "https://it.slashdot.org/story/26/12/04/1829229/doordash-says-automated-ai-tools-were-used-to-hack-customers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-04T19:00:00"
+ },
+ {
+  "blog_name": "Facebook",
+  "blog_url": "https://code.facebook.com/posts/",
+  "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+  "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+  "published": "2026-12-04T18:56:54"
+ },
+ {
+  "blog_name": "Microsoft TypeScript",
+  "blog_url": "https://devblogs.microsoft.com/typescript/",
+  "title": "Announcing TypeScript 7.1 RC",
+  "link": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+  "published": "2026-12-04T18:47:44"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Google Chrome To Stop Trusting Certain HTTPS Certificates In March 2027",
+  "link": "https://tech.slashdot.org/story/26/12/04/1814215/google-chrome-to-stop-trusting-certain-https-certificates-in-march-2027?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-04T18:15:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "How to read Unity Catalog Iceberg tables on GCP",
+  "link": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
+  "published": "2026-12-04T18:10:00"
+ },
+ {
+  "blog_name": "Docker",
+  "blog_url": "https://blog.docker.com/",
+  "title": "Docker and the move to post-quantum cryptography",
+  "link": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+  "published": "2026-12-04T18:07:50"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+  "link": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+  "published": "2026-12-04T18:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Elastic build machines can now select a 14 vCPU machine",
+  "link": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+  "published": "2026-12-04T18:00:00"
+ },
+ {
+  "blog_name": "Daniel Lemire",
+  "blog_url": "https://lemire.me/blog/",
+  "title": "Research is not being disrupted",
+  "link": "https://lemire.me/blog/2026/12/04/research-is-not-being-disrupted/",
+  "published": "2026-12-04T17:51:58"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+  "link": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+  "published": "2026-12-04T17:49:23"
+ },
+ {
+  "blog_name": "Shopify",
+  "blog_url": "https://shopify.engineering/",
+  "title": "Inside Shopify's BFCM war room",
+  "link": "https://shopify.engineering/bfcm-war-room",
+  "published": "2026-12-04T16:25:40"
+ },
+ {
+  "blog_name": "DigitalOcean",
+  "blog_url": "https://blog.digitalocean.com/tag/engineering/",
+  "title": "DigitalOcean Secrets Manager is now generally available: Manage credentials for your agents and applications in one place",
+  "link": "https://www.digitalocean.com/blog/secrets-manager-now-generally-available",
+  "published": "2026-12-04T16:11:04"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+  "link": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+  "published": "2026-12-04T16:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Expanding AI access for California’s public servants",
+  "link": "https://openai.com/index/expanding-ai-access-california-government",
+  "published": "2026-12-04T16:00:00"
+ },
+ {
+  "blog_name": "Steve Bellovin",
+  "blog_url": "https://www.cs.columbia.edu/~smb/blog/control/",
+  "title": "The NSA's New Advisory on Encryption Algorithms",
+  "link": "https://www.cs.columbia.edu/~smb/blog/2026-12/2026-12-03.html",
+  "published": "2026-12-04T15:51:42"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+  "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+  "published": "2026-12-04T15:47:36"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "published": "2026-12-04T15:30:06"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Red Hat Advanced Cluster Management 5 multicluster observability add-on guide",
+  "link": "https://developers.redhat.com/articles/2026/12/04/red-hat-advanced-cluster-management-5-multicluster-observability-add-guide",
+  "published": "2026-12-04T15:06:18"
+ },
+ {
   "blog_name": "Vercel",
   "blog_url": "https://vercel.com/blog",
   "title": "Vercel CLI supports OIDC token exchange",
   "link": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
   "published": "2026-12-04T14:50:00"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "Where Hostinger stands on post-quantum encryption",
+  "link": "https://www.hostinger.com/blog/post-quantum-encryption/",
+  "published": "2026-12-04T14:41:30"
  },
  {
   "blog_name": "OCTO Technology",
@@ -105,6 +273,13 @@
   "published": "2026-12-04T12:00:00"
  },
  {
+  "blog_name": "SurveyMonkey",
+  "blog_url": "https://engineering.surveymonkey.com/",
+  "title": "How to get more honest employee feedback",
+  "link": "https://www.surveymonkey.com/curiosity/how-to-get-more-honest-employee-feedback/?ut_source=rss",
+  "published": "2026-12-04T11:55:59"
+ },
+ {
   "blog_name": "Hostinger",
   "blog_url": "https://www.hostinger.com/blog/engineering/",
   "title": "The true cost of AI: How much are we paying for a reliable result?",
@@ -182,6 +357,13 @@
   "published": "2026-12-04T04:50:31"
  },
  {
+  "blog_name": "Snyk",
+  "blog_url": "https://snyk.io/blog",
+  "title": "NSA Advises Inventorying Your Cryptography First: Here's How to Start Today",
+  "link": "https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/",
+  "published": "2026-12-04T04:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time",
@@ -228,6 +410,55 @@
   "blog_url": "http://www.codenameone.com/blog.html",
   "title": "Server for $1 Per Month",
   "link": "https://www.codenameone.com/blog/server-for-1-dollar-per-month/",
+  "published": "2026-12-04T00:00:00"
+ },
+ {
+  "blog_name": "Android",
+  "blog_url": "https://android-developers.blogspot.com/",
+  "title": "The first beta of Android 18",
+  "link": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+  "published": "2026-12-04T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel Sandbox now supports Arm®",
+  "link": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm",
+  "published": "2026-12-04T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel Connect adds Jira webhook events",
+  "link": "https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events",
+  "published": "2026-12-04T00:00:00"
+ },
+ {
+  "blog_name": "Pulumi",
+  "blog_url": "https://www.pulumi.com/blog/",
+  "title": "New Pulumi infrastructure posture report",
+  "link": "https://www.pulumi.com/blog/infrastructure-posture-report/",
+  "published": "2026-12-04T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Datadog at NeurIPS 2026",
+  "link": "https://www.datadoghq.com/blog/ai/datadog-at-neurips-2026/",
+  "published": "2026-12-04T00:00:00"
+ },
+ {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "From Ecuador to India: Katherine's journey as a TWU trainer",
+  "link": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/from-ecuador-to-india-katherines-journey-as-a-twu-trainer",
+  "published": "2026-12-04T00:00:00"
+ },
+ {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "A career without a script",
+  "link": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/a-career-without-a-script",
   "published": "2026-12-04T00:00:00"
  },
  {
@@ -2910,6 +3141,13 @@
   "title": "Microsoft Deprecates Its Telnet App in Windows",
   "link": "https://tech.slashdot.org/story/26/11/29/1231234/microsoft-deprecates-its-telnet-app-in-windows?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-11-29T22:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Load Eloquent Models From Form Request Input in Laravel",
+  "link": "https://laravel-news.com/laravel-form-request-model-helpers?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-11-29T20:12:34"
  },
  {
   "blog_name": "Laravel",
@@ -45416,6 +45654,13 @@
   "published": "2026-05-20T00:00:00"
  },
  {
+  "blog_name": "Steve Bellovin",
+  "blog_url": "https://www.cs.columbia.edu/~smb/blog/control/",
+  "title": "In Memoriam: Peter G. Neumann",
+  "link": "https://www.cs.columbia.edu/~smb/blog/2026-05/2026-05-19.html",
+  "published": "2026-05-19T22:15:10"
+ },
+ {
   "blog_name": "Criteo",
   "blog_url": "https://medium.com/criteo-labs",
   "title": "Are tech speakers still relevant in the AI era?",
@@ -45603,6 +45848,13 @@
   "title": "Rails Security, AI, and IBB",
   "link": "https://tenderlovemaking.com/2026/05/06/rails-security-ai-and-ibb/",
   "published": "2026-05-06T17:31:54"
+ },
+ {
+  "blog_name": "Steve Bellovin",
+  "blog_url": "https://www.cs.columbia.edu/~smb/blog/control/",
+  "title": "A New Book: \"Don't Get Hacked!\"",
+  "link": "https://www.cs.columbia.edu/~smb/blog/2026-05/2026-05-06.html",
+  "published": "2026-05-06T14:23:32"
  },
  {
   "blog_name": "Chris Wellons",
@@ -47992,6 +48244,13 @@
   "published": "2025-10-16T09:45:59"
  },
  {
+  "blog_name": "Steve Bellovin",
+  "blog_url": "https://www.cs.columbia.edu/~smb/blog/control/",
+  "title": "Why Legislators Need Technologists",
+  "link": "https://www.cs.columbia.edu/~smb/blog/2025-10/2025-10-15.html",
+  "published": "2025-10-15T23:46:21"
+ },
+ {
   "blog_name": "Vlad Mihalcea",
   "blog_url": "https://vladmihalcea.com/",
   "title": "Book Review – Troubleshooting Java",
@@ -48816,6 +49075,13 @@
   "title": "What Is Vibe Coding? Meaning, Origin, and How to Vibe Code",
   "link": "https://replit.com/blog/what-is-vibe-coding",
   "published": "2025-03-26T19:11:36"
+ },
+ {
+  "blog_name": "Steve Bellovin",
+  "blog_url": "https://www.cs.columbia.edu/~smb/blog/control/",
+  "title": "Security Turtles All the Way Down",
+  "link": "https://www.cs.columbia.edu/~smb/blog/2025-03/2025-03-24.html",
+  "published": "2025-03-25T18:33:40"
  },
  {
   "blog_name": "V8 Team",
