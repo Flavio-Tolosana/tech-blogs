@@ -7,11 +7,102 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "Grab",
+  "blog_url": "http://engineering.grab.com/",
+  "title": "The art of sending less: reducing mobile API payloads without breaking clients",
+  "link": "https://engineering.grab.com/art-of-sending-less",
+  "published": "2026-12-05T00:00:00"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Escaping the \"large language molasses\" of the agentic web",
+  "link": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
+  "published": "2026-12-04T08:40:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "EVs Outsell Gas Cars in the EU for the First Time",
+  "link": "https://tech.slashdot.org/story/26/12/03/235246/evs-outsell-gas-cars-in-the-eu-for-the-first-time?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-04T07:00:00"
+ },
+ {
+  "blog_name": "Helpshift",
+  "blog_url": "https://medium.com/helpshift-engineering/",
+  "title": "PROMPTS: A Structured Approach to AI Prompt Quality",
+  "link": "https://medium.com/helpshift-engineering/prompts-a-structured-approach-to-ai-prompt-quality-08086a1da70b?source=rss----3229f31ca4f4---4",
+  "published": "2026-12-04T04:50:31"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time",
+  "link": "https://yro.slashdot.org/story/26/12/03/2254258/with-the-new-apple-watch-everyone-will-record-what-everyone-says-all-of-the-time?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-04T03:30:00"
+ },
+ {
+  "blog_name": "Amazon Science",
+  "blog_url": "https://www.amazon.science/",
+  "title": "AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted",
+  "link": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+  "published": "2026-12-04T00:13:54"
+ },
+ {
   "blog_name": "Clickhouse",
   "blog_url": "https://clickhouse.com/blog",
   "title": "In the era of vibe coding, what's the point of software?",
   "link": "https://clickhouse.com/blog/vibe-coding-whats-the-point-of-software",
   "published": "2026-12-04T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Britons Should Open Two Bank Accounts In Case of AI Cyberattacks, Says Minister",
+  "link": "https://news.slashdot.org/story/26/12/03/2218240/britons-should-open-two-bank-accounts-in-case-of-ai-cyberattacks-says-minister?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-04T00:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "link": "https://huggingface.co/blog/qwen4",
+  "published": "2026-12-04T00:00:00"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+  "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+  "published": "2026-12-03T23:53:06"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Reaching for the right tool: A practitioner's guide to ad-tech data collaboration",
+  "link": "https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration",
+  "published": "2026-12-03T23:47:00"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+  "link": "https://blogs.nvidia.com/blog/grid-data-centers/",
+  "published": "2026-12-03T23:41:53"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "Why SPF or DKIM can pass while DMARC fails",
+  "link": "https://blog.apnic.net/2026/12/04/why-spf-or-dkim-can-pass-while-dmarc-fails/",
+  "published": "2026-12-03T23:41:22"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Making an AI agent cite a source for every claim",
+  "link": "https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/",
+  "published": "2026-12-03T23:07:14"
  },
  {
   "blog_name": "Slashdot",
@@ -536,6 +627,27 @@
   "blog_url": "https://www.datadoghq.com/blog/engineering/",
   "title": "What we learned by watching Luna and Opus play RollerCoaster Tycoon",
   "link": "https://www.datadoghq.com/blog/coding-agents-luna-and-opus-play-rollercoaster-tycoon/",
+  "published": "2026-12-03T00:00:00"
+ },
+ {
+  "blog_name": "Stripe",
+  "blog_url": "https://stripe.com/blog",
+  "title": "Securing internet commerce with post-quantum cryptography (PQC)",
+  "link": "https://stripe.com/blog/pqc",
+  "published": "2026-12-03T00:00:00"
+ },
+ {
+  "blog_name": "Romes' Musings",
+  "blog_url": "https://alt-romes.github.io",
+  "title": "Using 4016017 threads and asynchronous exceptions to solve ADC1.1",
+  "link": "http://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html",
+  "published": "2026-12-03T00:00:00"
+ },
+ {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "Judgment checkpoints: Using AI feedback to turn tacit knowledge into explicit knowledge",
+  "link": "https://www.thoughtworks.com/insights/articles/judgment-checkpoints",
   "published": "2026-12-03T00:00:00"
  },
  {
@@ -45927,6 +46039,13 @@
   "published": "2026-03-30T06:50:46"
  },
  {
+  "blog_name": "Marcelo Rinesi",
+  "blog_url": "https://blog.rinesi.com/",
+  "title": "Already Disruptive: Journalism is a high-margin research technology, not a zero-margin content mill",
+  "link": "https://blog.rinesi.com/2026/03/already-disruptive",
+  "published": "2026-03-30T03:00:00"
+ },
+ {
   "blog_name": "Chris Wellons",
   "blog_url": "http://nullprogram.com/",
   "title": "2026 has been the most pivotal year in my career… and it's only March",
@@ -48816,6 +48935,13 @@
   "title": "Three Regimes for Resilience",
   "link": "http://jelv.is/blog/Three-Regimes-for-Resilience",
   "published": "2025-01-24T17:22:51"
+ },
+ {
+  "blog_name": "Steve Bellovin",
+  "blog_url": "https://www.cs.columbia.edu/~smb/blog/control/",
+  "title": "DHS Axes All Advisory Committee Members",
+  "link": "https://www.cs.columbia.edu/~smb/blog/2025-01/2025-01-22.html",
+  "published": "2025-01-22T20:57:12"
  },
  {
   "blog_name": "Hootsuite",
