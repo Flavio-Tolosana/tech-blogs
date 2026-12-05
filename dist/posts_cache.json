@@ -7,11 +7,67 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "ML@CMU",
+  "blog_url": "https://blog.ml.cmu.edu/",
+  "title": "Safety Nudges: Supporting User Judgment in the Age of AI Chatbots",
+  "link": "https://blog.ml.cmu.edu/2026/12/05/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+  "published": "2026-12-05T05:11:19"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "California To Chatbot-Weary Customers: Starting In 2027, You Can Demand a Human Agent",
+  "link": "https://yro.slashdot.org/story/26/12/04/2340251/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-05T03:30:00"
+ },
+ {
+  "blog_name": "Microsoft Edge",
+  "blog_url": "https://blogs.windows.com/msedgedev/",
+  "title": "Post-quantum certificate changes coming to Microsoft Edge",
+  "link": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+  "published": "2026-12-05T00:00:16"
+ },
+ {
   "blog_name": "Grab",
   "blog_url": "http://engineering.grab.com/",
   "title": "The art of sending less: reducing mobile API payloads without breaking clients",
   "link": "https://engineering.grab.com/art-of-sending-less",
   "published": "2026-12-05T00:00:00"
+ },
+ {
+  "blog_name": "Replit",
+  "blog_url": "https://blog.replit.com/",
+  "title": "Encryption just had its Y2K moment. And Replit is ready.",
+  "link": "https://replit.com/blog/encryption-y2k-moment",
+  "published": "2026-12-05T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Faster Reads the Build Won't Let You Break, and gRPC for Your Java Backend",
+  "link": "https://www.codenameone.com/blog/read-only-transactions-grpc-and-more/",
+  "published": "2026-12-05T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Nvidia Delays Quarterly Earnings Filing, Investigates Ex-Sales Chief For Relationship With Customer",
+  "link": "https://news.slashdot.org/story/26/12/04/2328221/nvidia-delays-quarterly-earnings-filing-investigates-ex-sales-chief-for-relationship-with-customer?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-05T00:00:00"
+ },
+ {
+  "blog_name": "Jeffrey Zeldman",
+  "blog_url": "https://zeldman.com/",
+  "title": "Long Ago & Blocks Away",
+  "link": "https://zeldman.com/2026/12/04/long-ago-blocks-away/",
+  "published": "2026-12-04T23:17:50"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Trump's AI Rebrand Has Created a New Domain-Name Gold Rush",
+  "link": "https://tech.slashdot.org/story/26/12/04/229201/trumps-ai-rebrand-has-created-a-new-domain-name-gold-rush?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-04T23:00:00"
  },
  {
   "blog_name": "Slashdot",
@@ -26,6 +82,13 @@
   "title": "Introducing Chronos-3: Steering forecasts with natural language",
   "link": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
   "published": "2026-12-04T21:43:06"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Amazon Ergo 1.0 is now available in Token Pass",
+  "link": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+  "published": "2026-12-04T21:22:00"
  },
  {
   "blog_name": "Databricks",
@@ -46,6 +109,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "Developer of AI Uncensoring Tool 'Heretic' Found Dead",
   "link": "https://slashdot.org/story/26/12/04/1838200/developer-of-ai-uncensoring-tool-heretic-found-dead?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-04T20:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel Drives now supports named snapshots",
+  "link": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
   "published": "2026-12-04T20:00:00"
  },
  {
@@ -173,6 +243,13 @@
   "title": "Red Hat Advanced Cluster Management 5 multicluster observability add-on guide",
   "link": "https://developers.redhat.com/articles/2026/12/04/red-hat-advanced-cluster-management-5-multicluster-observability-add-guide",
   "published": "2026-12-04T15:06:18"
+ },
+ {
+  "blog_name": "Raymond Chen",
+  "blog_url": "https://blogs.msdn.microsoft.com/oldnewthing/",
+  "title": "Fun fact: HTML DOM addEventListener discards duplicates",
+  "link": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
+  "published": "2026-12-04T15:00:32"
  },
  {
   "blog_name": "Vercel",
@@ -459,6 +536,20 @@
   "blog_url": "https://www.thoughtworks.com/insights",
   "title": "A career without a script",
   "link": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/a-career-without-a-script",
+  "published": "2026-12-04T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Tinsel Alpha is now available in stealth for free on AI Gateway",
+  "link": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+  "published": "2026-12-04T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
   "published": "2026-12-04T00:00:00"
  },
  {
