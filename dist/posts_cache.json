@@ -63,6 +63,13 @@
   "published": "2026-12-05T09:00:00"
  },
  {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "published": "2026-12-05T09:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "GameStop's Game Informer Vault Auction Hits eBay's $100 Million Limit",
@@ -116,6 +123,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "Nvidia Delays Quarterly Earnings Filing, Investigates Ex-Sales Chief For Relationship With Customer",
   "link": "https://news.slashdot.org/story/26/12/04/2328221/nvidia-delays-quarterly-earnings-filing-investigates-ex-sales-chief-for-relationship-with-customer?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-05T00:00:00"
+ },
+ {
+  "blog_name": "Bartlomiej Filipek",
+  "blog_url": "http://www.bfilipek.com/",
+  "title": "23 Common Filesystem Tasks in C++20",
+  "link": "https://www.cppstories.com/2024/common-filesystem-cpp20/",
   "published": "2026-12-05T00:00:00"
  },
  {
@@ -546,6 +560,20 @@
   "published": "2026-12-04T03:30:00"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Your Back Button Is Breaking Accessibility: Restoring Focus When Users Return to a Product Grid",
+  "link": "https://www.sitepoint.com/your-back-button-is-breaking-accessibility-restoring-focus-when-users-return-to-a-product-grid/?utm_source=rss",
+  "published": "2026-12-04T02:19:33"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "How to Validate AI Extracted Web Data Before It Reaches Your Database",
+  "link": "https://www.sitepoint.com/how-to-validate-ai-extracted-web-data-before-it-reaches-your-database/?utm_source=rss",
+  "published": "2026-12-04T01:19:45"
+ },
+ {
   "blog_name": "Amazon Science",
   "blog_url": "https://www.amazon.science/",
   "title": "AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted",
@@ -852,6 +880,13 @@
   "title": "Quand les agents réalisent de plus en plus, comment l'équipe doit-elle évoluer ?",
   "link": "https://blog.octo.com/quand-les-agents-realisent-de-plus-en-plus-comment-lequipe-doit-elle-evoluer",
   "published": "2026-12-03T16:56:25"
+ },
+ {
+  "blog_name": "Brandwatch",
+  "blog_url": "http://engineering.brandwatch.com/",
+  "title": "Why Creating More Content Won’t Win More Attention in 2027",
+  "link": "https://www.brandwatch.com/blog/why-creating-more-content-wont-win-more-attention-in-2027/",
+  "published": "2026-12-03T16:30:58"
  },
  {
   "blog_name": "Nvidia",
