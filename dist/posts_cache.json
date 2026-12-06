@@ -7,6 +7,76 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "The Ultimate List of Python YouTube Channels",
+  "link": "https://realpython.com/python-youtube-channels/",
+  "published": "2026-12-06T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Common Python Data Structures (Guide)",
+  "link": "https://realpython.com/python-data-structures/",
+  "published": "2026-12-06T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Using ggplot in Python: Visualizing Data With plotnine",
+  "link": "https://realpython.com/ggplot-python/",
+  "published": "2026-12-06T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Interacting With Python",
+  "link": "https://realpython.com/interacting-with-python/",
+  "published": "2026-12-06T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python Timer Functions: Three Ways to Monitor Your Code",
+  "link": "https://realpython.com/python-timer/",
+  "published": "2026-12-06T14:00:00"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "Open Office, Open Communication – What In-Person Days Do for Developers",
+  "link": "https://spin.atomicobject.com/open-office-developers/",
+  "published": "2026-12-06T13:00:28"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "The Last Human Release of SQLite",
+  "link": "https://developers.slashdot.org/story/26/12/06/0846243/the-last-human-release-of-sqlite?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-06T11:34:00"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "Look Harder: Anton Sokolov on Memory, Tokyo and the Worlds He Builds",
+  "link": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+  "published": "2026-12-06T08:51:41"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Five Die At Russian Nuclear Weapons Research Facility in a Gunpowder Explosion",
+  "link": "https://hardware.slashdot.org/story/26/12/06/0620204/five-die-at-russian-nuclear-weapons-research-facility-in-a-gunpowder-explosion?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-06T08:34:00"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "Au-delà du « livre bleu » : le défi des processus métier distribués",
+  "link": "https://blog.octo.com/au-dela-du-livre-bleu--le-defi-des-processus-metier-distribues",
+  "published": "2026-12-06T07:54:10"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "The Last Supported Kernels of the Linux 5.x Series Have Reached End of Life",
@@ -54,6 +124,20 @@
   "title": "Jensen Huang's Affair With Alice Continued After Nvidia Blacklisted Megaspeed",
   "link": "https://news.slashdot.org/story/26/12/05/1012252/jensen-huangs-affair-with-alice-continued-after-nvidia-blacklisted-megaspeed?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-05T21:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "From Figma to Production: Engineering WCAG-Compliant Design System Components at Scale",
+  "link": "https://www.sitepoint.com/from-figma-to-production-engineering-wcag-compliant-design-system-components-at-scale/?utm_source=rss",
+  "published": "2026-12-05T20:06:03"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Contact Center Metrics From Raw Call Logs: Service Level, Abandonment and Erlang C in SQL and Python",
+  "link": "https://www.sitepoint.com/contact-center-metrics-from-raw-call-logs-service-level-abandonment-and-erlang-c-in-sql-and-python/?utm_source=rss",
+  "published": "2026-12-05T16:02:01"
  },
  {
   "blog_name": "Martin Fowler",
