@@ -7,6 +7,48 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "America's Solar Power, Wind, and Renewables Beat Growth in Nuclear, Coal and Natural Gas Plants By 10X",
+  "link": "https://hardware.slashdot.org/story/26/12/06/2140257/americas-solar-power-wind-and-renewables-beat-growth-in-nuclear-coal-and-natural-gas-plants-by-10x?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-06T21:43:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Slop Snaps?  One Publisher Uploaded Over 100 Titles to Canonical's Snap Store in One Month",
+  "link": "https://news.slashdot.org/story/26/12/06/205218/slop-snaps-one-publisher-uploaded-over-100-titles-to-canonicals-snap-store-in-one-month?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-06T20:07:00"
+ },
+ {
+  "blog_name": "Jerry Gamblin",
+  "blog_url": "https://jerrygamblin.com/",
+  "title": "The Clock Starts Before Day Zero",
+  "link": "https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/",
+  "published": "2026-12-06T20:02:54"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Nvidia 'Core' Partner Is Part-owned By China, Has Links to Its Military",
+  "link": "https://hardware.slashdot.org/story/26/12/05/2118251/nvidia-core-partner-is-part-owned-by-china-has-links-to-its-military?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-06T17:34:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Cop Pulled Over a Mom And Two Teens At Gunpoint After Another Mistaken Flock Alert",
+  "link": "https://yro.slashdot.org/story/26/12/06/0424218/cop-pulled-over-a-mom-and-two-teens-at-gunpoint-after-another-mistaken-flock-alert?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-06T16:34:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Bitcoin Drops 26% For the Week. Was Warren Buffet Right?",
+  "link": "https://slashdot.org/story/26/12/06/0722227/bitcoin-drops-26-for-the-week-was-warren-buffet-right?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-06T15:24:00"
+ },
+ {
   "blog_name": "Real Python",
   "blog_url": "https://realpython.com/blog/",
   "title": "The Ultimate List of Python YouTube Channels",
@@ -109,6 +151,41 @@
   "blog_url": "http://www.codenameone.com/blog.html",
   "title": "Build a Side Scroller Your Server Can Replay Frame for Frame",
   "link": "https://www.codenameone.com/blog/build-a-side-scroller-your-server-can-verify/",
+  "published": "2026-12-06T00:00:00"
+ },
+ {
+  "blog_name": "Josh Sherman",
+  "blog_url": "https://joshtronic.com/",
+  "title": "Well that aged like milk",
+  "link": "https://joshtronic.com/2026/12/06/aged-like-milk/",
+  "published": "2026-12-06T00:00:00"
+ },
+ {
+  "blog_name": "Marco Pivetta",
+  "blog_url": "http://ocramius.github.io/",
+  "title": "An Identity Provider with Nixos and Nix Flakes",
+  "link": "https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/",
+  "published": "2026-12-06T00:00:00"
+ },
+ {
+  "blog_name": "Nicolas Fränkel",
+  "blog_url": "https://blog.frankel.ch/",
+  "title": "Mistral Vibe: my first steps",
+  "link": "https://blog.frankel.ch/mistral-vibe-first-steps/",
+  "published": "2026-12-06T00:00:00"
+ },
+ {
+  "blog_name": "Teleport",
+  "blog_url": "https://goteleport.com/blog/",
+  "title": "Fixing a Bug with Formal Methods and Property-Based Testing",
+  "link": "https://goteleport.com/blog/formal-methods-property-based-testing-p-language/",
+  "published": "2026-12-06T00:00:00"
+ },
+ {
+  "blog_name": "Susam Pal",
+  "blog_url": "https://susam.net/",
+  "title": "Six Years of Mathematics",
+  "link": "https://susam.net/msc-maths.html",
   "published": "2026-12-06T00:00:00"
  },
  {
