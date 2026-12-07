@@ -9,6 +9,69 @@
  {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
+  "title": "Open-Source Developer Threatens to Challenge Synaptics' Patents After Legal Threats Over DisplayLink Driver",
+  "link": "https://news.slashdot.org/story/26/12/07/0336256/open-source-developer-threatens-to-challenge-synaptics-patents-after-legal-threats-over-displaylink-driver?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-07T05:34:00"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "What would it really mean if RSA and ECC were ‘broken’",
+  "link": "https://blog.apnic.net/2026/12/07/what-would-it-really-mean-if-rsa-and-ecc-were-broken/",
+  "published": "2026-12-07T05:00:00"
+ },
+ {
+  "blog_name": "ML@CMU",
+  "blog_url": "https://blog.ml.cmu.edu/",
+  "title": "Carnegie Mellon at NeurIPS 2026",
+  "link": "https://blog.ml.cmu.edu/2026/12/06/carnegie-mellon-at-neurips-2026/",
+  "published": "2026-12-07T02:54:52"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "America's NSA Considers Requiring Security Clearances For AI-powered Cryptography Work",
+  "link": "https://it.slashdot.org/story/26/12/07/0221239/americas-nsa-considers-requiring-security-clearances-for-ai-powered-cryptography-work?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-07T02:23:00"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "APNIC EC appoints Bertrand Cherrier to NRO NC and Seluvaia Kauvaka to IANA RC",
+  "link": "https://blog.apnic.net/2026/12/07/apnic-ec-appoints-bertrand-cherrier-to-nro-nc-and-seluvaia-kauvaka-to-iana-rc/",
+  "published": "2026-12-07T01:44:17"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "How Will We Understand AI-Generated Math Proofs?",
+  "link": "https://science.slashdot.org/story/26/12/07/011201/how-will-we-understand-ai-generated-math-proofs?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-07T01:03:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Turn Your Figma, Sketch or HTML Design Into Working Forms",
+  "link": "https://www.codenameone.com/blog/turn-figma-sketch-and-html-into-forms/",
+  "published": "2026-12-07T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Bombardier Business Jet Breaks the Sound Barrier, Earns Two Guinness Records",
+  "link": "https://tech.slashdot.org/story/26/12/06/2338245/bombardier-business-jet-breaks-the-sound-barrier-earns-two-guinness-records?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-06T23:41:00"
+ },
+ {
+  "blog_name": "Dave Cheney",
+  "blog_url": "https://dave.cheney.net/",
+  "title": "Avent of TinyGo: //go:inline",
+  "link": "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
+  "published": "2026-12-06T22:35:40"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
   "title": "America's Solar Power, Wind, and Renewables Beat Growth in Nuclear, Coal and Natural Gas Plants By 10X",
   "link": "https://hardware.slashdot.org/story/26/12/06/2140257/americas-solar-power-wind-and-renewables-beat-growth-in-nuclear-coal-and-natural-gas-plants-by-10x?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-06T21:43:00"
@@ -186,6 +249,13 @@
   "blog_url": "https://susam.net/",
   "title": "Six Years of Mathematics",
   "link": "https://susam.net/msc-maths.html",
+  "published": "2026-12-06T00:00:00"
+ },
+ {
+  "blog_name": "Daniel Doubrovkine (dB.)",
+  "blog_url": "http://code.dblock.org/",
+  "title": "Run the Tests Most Likely to Fail",
+  "link": "https://code.dblock.org/2026/12/06/run-the-tests-most-likely-to-fail.html",
   "published": "2026-12-06T00:00:00"
  },
  {
@@ -719,6 +789,13 @@
   "title": "Kotlin Ecosystem Security Digest #1",
   "link": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/",
   "published": "2026-12-04T08:31:16"
+ },
+ {
+  "blog_name": "Scrapinghub",
+  "blog_url": "https://blog.scrapinghub.com/",
+  "title": "Web scraping with Playwright and Python",
+  "link": "https://www.zyte.com/blog/playwright-python-web-scraping/",
+  "published": "2026-12-04T08:00:00"
  },
  {
   "blog_name": "Slashdot",
@@ -46863,6 +46940,13 @@
   "title": "Google Workspace’s continuous approach to mitigating indirect prompt injections",
   "link": "http://security.googleblog.com/2026/04/google-workspaces-continuous-approach.html",
   "published": "2026-04-02T16:00:00"
+ },
+ {
+  "blog_name": "Marcelo Rinesi",
+  "blog_url": "https://blog.rinesi.com/",
+  "title": "The Patron Saint of Clues",
+  "link": "https://blog.rinesi.com/2026/04/saint",
+  "published": "2026-04-02T03:00:00"
  },
  {
   "blog_name": "Microsoft Python Engineering",
