@@ -7,11 +7,256 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Workflow SDK adds durable rate limits",
+  "link": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+  "published": "2026-12-08T01:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "AI-Referred Shoppers Had 72% Higher Conversion Rates On Cyber Monday",
+  "link": "https://tech.slashdot.org/story/26/12/07/2144254/ai-referred-shoppers-had-72-higher-conversion-rates-on-cyber-monday?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-07T23:00:00"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+  "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+  "published": "2026-12-07T22:09:17"
+ },
+ {
+  "blog_name": "Zendesk",
+  "blog_url": "https://medium.com/zendesk-engineering",
+  "title": "Using the Open Service Directory CLI to test a support connection",
+  "link": "https://zendesk.engineering/using-the-open-service-directory-cli-to-test-a-support-connection-aece74830a09?source=rss----a88376ea904a---4",
+  "published": "2026-12-07T22:01:42"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Max-Severity TeamViewer Bug Chain Gives Attackers RCE",
+  "link": "https://it.slashdot.org/story/26/12/07/2032210/max-severity-teamviewer-bug-chain-gives-attackers-rce?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-07T22:00:00"
+ },
+ {
+  "blog_name": "Simon Willison",
+  "blog_url": "http://simonwillison.net/",
+  "title": "A web app for running live transcription through Cohere Transcribe 2",
+  "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+  "published": "2026-12-07T21:46:56"
+ },
+ {
+  "blog_name": "Arkency",
+  "blog_url": "http://blog.arkency.com/",
+  "title": "What chess can tell programmers about AI",
+  "link": "https://blog.arkency.com/what-chess-can-tell-programmers-about-ai/",
+  "published": "2026-12-07T21:45:00"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Why git blame is not enough to trace a production bug",
+  "link": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/",
+  "published": "2026-12-07T21:39:08"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+  "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+  "published": "2026-12-07T21:20:42"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Letterboxd To Remain Free After New York Times' $330 Million Purchase",
+  "link": "https://slashdot.org/story/26/12/07/2011254/letterboxd-to-remain-free-after-new-york-times-330-million-purchase?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-07T21:00:00"
+ },
+ {
+  "blog_name": "Pinterest",
+  "blog_url": "https://medium.com/@Pinterest_Engineering",
+  "title": "How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments",
+  "link": "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2",
+  "published": "2026-12-07T20:01:01"
+ },
+ {
+  "blog_name": "Pinterest Engineering",
+  "blog_url": "https://medium.com/pinterest-engineering",
+  "title": "How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments",
+  "link": "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4",
+  "published": "2026-12-07T20:01:01"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Apple Is Embracing a 'Legacy Approach To Software'",
+  "link": "https://apple.slashdot.org/story/26/12/07/1958220/apple-is-embracing-a-legacy-approach-to-software?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-07T20:00:00"
+ },
+ {
+  "blog_name": "Tailscale",
+  "blog_url": "https://tailscale.com/blog",
+  "title": "Tailscale 1.106: A window into windows on Windows",
+  "link": "https://tailscale.com/blog/windows-gui-features-1106",
+  "published": "2026-12-07T19:30:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Accelerating Vector Search in the Lakehouse with Vector Optimization",
+  "link": "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
+  "published": "2026-12-07T19:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Microsoft CEO Pens Essay Arguing AI's Next Big Battle Isn't About Superintelligence",
+  "link": "https://slashdot.org/story/26/12/07/0652248/microsoft-ceo-pens-essay-arguing-ais-next-big-battle-isnt-about-superintelligence?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-07T19:00:00"
+ },
+ {
+  "blog_name": ".NET",
+  "blog_url": "https://blogs.msdn.microsoft.com/dotnet/",
+  "title": "Add semantic search to Jellyfin with the .NET AI stack",
+  "link": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/",
+  "published": "2026-12-07T18:05:00"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "AI won't replace project managers, but it is reshaping how work gets done",
+  "link": "https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/",
+  "published": "2026-12-07T17:57:41"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right",
+  "link": "https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/",
+  "published": "2026-12-07T17:47:39"
+ },
+ {
+  "blog_name": "Capital One Tech",
+  "blog_url": "https://medium.com/capital-one-tech",
+  "title": "Cell architecture for distributed compute",
+  "link": "https://medium.com/capital-one-tech/cell-architecture-for-distributed-compute-79ef14a94a33?source=rss----3db3a67cb648---4",
+  "published": "2026-12-07T17:10:31"
+ },
+ {
+  "blog_name": "Docker",
+  "blog_url": "https://blog.docker.com/",
+  "title": "How to use Docker Sandboxes with Zed and Claude Code",
+  "link": "https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/",
+  "published": "2026-12-07T17:09:52"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+  "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+  "published": "2026-12-07T17:08:31"
+ },
+ {
+  "blog_name": "Facebook",
+  "blog_url": "https://code.facebook.com/posts/",
+  "title": "Meta Is Contributing Velox to the Linux Foundation",
+  "link": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+  "published": "2026-12-07T17:06:43"
+ },
+ {
+  "blog_name": "Netflix",
+  "blog_url": "https://medium.com/netflix-techblog",
+  "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+  "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+  "published": "2026-12-07T17:01:02"
+ },
+ {
+  "blog_name": "Facebook",
+  "blog_url": "https://code.facebook.com/posts/",
+  "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+  "link": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+  "published": "2026-12-07T17:00:57"
+ },
+ {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+  "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+  "published": "2026-12-07T16:54:29"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+  "link": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+  "published": "2026-12-07T16:54:18"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "How Commonwealth Bank of Australia built agentic data lineage",
+  "link": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+  "published": "2026-12-07T16:45:13"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "How Verana Health accelerated clinical research and patient treatments with Databricks Genie",
+  "link": "https://www.databricks.com/blog/how-verana-health-accelerated-clinical-research-and-patient-treatments-databricks-genie",
+  "published": "2026-12-07T16:45:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+  "link": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+  "published": "2026-12-07T16:25:10"
+ },
+ {
+  "blog_name": "Freek Van der Herten",
+  "blog_url": "https://murze.be/",
+  "title": "★ Integers can have methods in Rust",
+  "link": "https://freek.dev/3258-integers-can-have-methods-in-rust",
+  "published": "2026-12-07T15:34:36"
+ },
+ {
+  "blog_name": "GoCardless",
+  "blog_url": "https://gocardless.com/blog/tagged/engineering/",
+  "title": "GoCardless Rewind 2026: Faster, safer and AI-first payments",
+  "link": "https://gocardless.com/blog/rewind-2026-enterprise",
+  "published": "2026-12-07T15:00:11"
+ },
+ {
+  "blog_name": "GoCardless",
+  "blog_url": "https://gocardless.com/blog/tagged/engineering/",
+  "title": "GoCardless Rewind 2026: Less chasing, more getting paid",
+  "link": "https://gocardless.com/blog/rewind-2026-smb",
+  "published": "2026-12-07T15:00:10"
+ },
+ {
+  "blog_name": "Raymond Chen",
+  "blog_url": "https://blogs.msdn.microsoft.com/oldnewthing/",
+  "title": "API design note: Avoiding the mutex trap",
+  "link": "https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/",
+  "published": "2026-12-07T15:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Project Gutenberg Suffers Two-Week Outage After Cyberattack Vandalized Book Pages with Porn Links",
   "link": "https://news.slashdot.org/story/26/12/07/0645234/project-gutenberg-suffers-two-week-outage-after-cyberattack-vandalized-book-pages-with-porn-links?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-07T14:34:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "LTAP in action: Lakebase Postgres now supports real-time analytics on live operational data",
+  "link": "https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data",
+  "published": "2026-12-07T14:26:29"
  },
  {
   "blog_name": "Red Hat",
@@ -47,6 +292,13 @@
   "title": "What does it mean to be a scientist in a world with AI?",
   "link": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
   "published": "2026-12-07T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Fuse for Laravel Rust and Laravel Go: Circuit Breakers for Queue Jobs",
+  "link": "https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-07T13:34:25"
  },
  {
   "blog_name": "Robin Wilson",
@@ -140,6 +392,13 @@
   "published": "2026-12-07T07:26:39"
  },
  {
+  "blog_name": "Robin Wieruch",
+  "blog_url": "https://www.robinwieruch.de/blog/",
+  "title": "Own the Project, Not the Ticket",
+  "link": "https://www.robinwieruch.de/own-the-project-not-the-ticket/",
+  "published": "2026-12-07T06:50:46"
+ },
+ {
   "blog_name": "The Daily WTF",
   "blog_url": "http://thedailywtf.com/",
   "title": "CodeSOD: Two Turns Around the Block",
@@ -168,6 +427,20 @@
   "published": "2026-12-07T05:00:00"
  },
  {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+  "link": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+  "published": "2026-12-07T05:00:00"
+ },
+ {
+  "blog_name": "Snyk",
+  "blog_url": "https://snyk.io/blog",
+  "title": "Secret Validation Can Leak the Secret It's Checking",
+  "link": "https://snyk.io/blog/secret-validation-credential-leak/",
+  "published": "2026-12-07T04:00:00"
+ },
+ {
   "blog_name": "ML@CMU",
   "blog_url": "https://blog.ml.cmu.edu/",
   "title": "Carnegie Mellon at NeurIPS 2026",
@@ -180,6 +453,20 @@
   "title": "America's NSA Considers Requiring Security Clearances For AI-powered Cryptography Work",
   "link": "https://it.slashdot.org/story/26/12/07/0221239/americas-nsa-considers-requiring-security-clearances-for-ai-powered-cryptography-work?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-07T02:23:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Laravel Cloud Adds Rails, Django, and Node Apps, Cloud MCP",
+  "link": "https://laravel-news.com/laravel-cloud-rails-django-go-node?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-07T01:59:31"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "PHP stdnum: Validate VAT Numbers, IBANs, and ISBNs",
+  "link": "https://laravel-news.com/php-stdnum?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-07T01:47:11"
  },
  {
   "blog_name": "APNIC",
@@ -207,6 +494,48 @@
   "blog_url": "http://tech.trivago.com/",
   "title": "The Web Performance Journey at trivago, Part 2: Third Parties and Tracking",
   "link": "https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/",
+  "published": "2026-12-07T00:00:00"
+ },
+ {
+  "blog_name": "Serverless",
+  "blog_url": "https://serverless.com/blog/",
+  "title": "Serverless Framework v4.48.0: Cloud Extensions, Kafka Queue Mode, 90-Minute Timeouts and More",
+  "link": "https://www.serverless.com/blog/serverless-framework-v4-48-0",
+  "published": "2026-12-07T00:00:00"
+ },
+ {
+  "blog_name": "Android",
+  "blog_url": "https://android-developers.blogspot.com/",
+  "title": "How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager",
+  "link": "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
+  "published": "2026-12-07T00:00:00"
+ },
+ {
+  "blog_name": "Elastic",
+  "blog_url": "https://www.elastic.co/blog/category/engineering",
+  "title": "How public sector leaders can control AI token costs and prevent budget overruns",
+  "link": "https://www.elastic.co/blog/public-sector-ai-token-cost-control",
+  "published": "2026-12-07T00:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Harness Adapters for All, Now!",
+  "link": "https://huggingface.co/blog/harness-adapters-for-all",
+  "published": "2026-12-07T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Is Parquet good enough for your logs? Benchmarking cold search on S3",
+  "link": "https://www.datadoghq.com/blog/log-search-engine-benchmark/",
+  "published": "2026-12-07T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "How Watermark Pod Autoscaler cut Kubernetes costs by 45%",
+  "link": "https://www.datadoghq.com/blog/how-watermark-pod-autoscaler-cut-kubernetes-costs-by-45/",
   "published": "2026-12-07T00:00:00"
  },
  {
@@ -1348,6 +1677,13 @@
   "blog_url": "http://engineering.brandwatch.com/",
   "title": "Why Creating More Content Won’t Win More Attention in 2027",
   "link": "https://www.brandwatch.com/blog/why-creating-more-content-wont-win-more-attention-in-2027/",
+  "published": "2026-12-03T16:30:58"
+ },
+ {
+  "blog_name": "Brandwatch",
+  "blog_url": "http://engineering.brandwatch.com/",
+  "title": "Why Creating More Content Won’t Win More Attention in 2027",
+  "link": "https://www.brandwatch.com/blog/content-quality-vs-quantity/",
   "published": "2026-12-03T16:30:58"
  },
  {
