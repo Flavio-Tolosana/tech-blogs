@@ -1,10 +1,248 @@
 [
  {
+  "blog_name": "HashiCorp",
+  "blog_url": "https://www.hashicorp.com/blog/",
+  "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
+  "link": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
+  "published": "2026-12-11T14:00:00"
+ },
+ {
   "blog_name": "Stanko Tadić",
   "blog_url": "https://muffinman.io",
   "title": "GB Pixel Art Jam 2026 - SpaceDeck Trio",
   "link": "https://muffinman.io/blog/gameboy-pixel-art-jam-2026-spacedeck-trio/",
   "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform",
+  "link": "https://clickhouse.com/blog/epilot-clickhouse-data-platform",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+  "link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+  "published": "2026-12-09T19:20:00"
+ },
+ {
+  "blog_name": ".NET",
+  "blog_url": "https://blogs.msdn.microsoft.com/dotnet/",
+  "title": ".NET and .NET Framework December 2026 servicing updates",
+  "link": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
+  "published": "2026-12-08T22:35:06"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Databricks Expands Middle East Presence with New Office in the UAE",
+  "link": "https://www.databricks.com/blog/databricks-expands-middle-east-presence-new-office-uae",
+  "published": "2026-12-08T22:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Frank Miller, Comic Book Titan, Dies At 69",
+  "link": "https://news.slashdot.org/story/26/12/08/2113239/frank-miller-comic-book-titan-dies-at-69?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-08T22:00:00"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+  "link": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+  "published": "2026-12-08T21:50:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+  "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+  "published": "2026-12-08T21:36:23"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Giving new grads tokens to build the future",
+  "link": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+  "published": "2026-12-08T21:34:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+  "link": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+  "published": "2026-12-08T21:31:51"
+ },
+ {
+  "blog_name": "Kyle Kingsbury",
+  "blog_url": "https://aphyr.com/",
+  "title": "Did Google Break Their Hardware Security Keys?",
+  "link": "https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys",
+  "published": "2026-12-08T21:29:05"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Nine-Year-Old Linux Kernel Bug Could Let Attackers Snoop, Hijack Network Traffic",
+  "link": "https://it.slashdot.org/story/26/12/08/206225/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-08T21:00:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "SQL: The Supply Chain Scanner Gets a Sequel",
+  "link": "https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel",
+  "published": "2026-12-08T20:34:10"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Google Unveils Nano Banana 3 Image Model Supporting Transparency and Layers",
+  "link": "https://tech.slashdot.org/story/26/12/08/1945204/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-08T20:10:00"
+ },
+ {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "Secure your repository in two minutes with gh secure",
+  "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+  "published": "2026-12-08T20:06:26"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "link": "https://huggingface.co/blog/allenai/specter3",
+  "published": "2026-12-08T20:06:21"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "How CentralSquare builds and tests software with AI-driven development",
+  "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+  "published": "2026-12-08T19:52:51"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "DOJ Charges Exec Tied To Megaspeed With Smuggling Nvidia Chips",
+  "link": "https://yro.slashdot.org/story/26/12/08/1925259/doj-charges-exec-tied-to-megaspeed-with-smuggling-nvidia-chips?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-08T19:30:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+  "link": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+  "published": "2026-12-08T19:17:05"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Why React setState with the Same Value Still Renders",
+  "link": "https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/?utm_source=rss",
+  "published": "2026-12-08T19:16:02"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Making sites using Cloudflare easier to find",
+  "link": "https://blog.cloudflare.com/ai-discovery/",
+  "published": "2026-12-08T19:06:08"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Your Next Growth Channel: Bring Your App to Databricks Marketplace",
+  "link": "https://www.databricks.com/blog/your-next-growth-channel-bring-your-app-databricks-marketplace",
+  "published": "2026-12-08T18:30:00"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+  "link": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+  "published": "2026-12-08T18:23:01"
+ },
+ {
+  "blog_name": "Capital One Tech",
+  "blog_url": "https://medium.com/capital-one-tech",
+  "title": "Centralized observability with OpenTelemetry",
+  "link": "https://medium.com/capital-one-tech/centralized-observability-with-opentelemetry-e2ac6ad5a998?source=rss----3db3a67cb648---4",
+  "published": "2026-12-08T18:15:44"
+ },
+ {
+  "blog_name": "Daniel Stenberg",
+  "blog_url": "https://daniel.haxx.se/blog/",
+  "title": "A fellow of the royal engineering academy",
+  "link": "https://daniel.haxx.se/blog/2026/12/08/a-fellow-of-the-royal-engineering-academy/",
+  "published": "2026-12-08T18:05:56"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Microsoft President Says AI Is 'Slipping Beyond Our Control,' Calls For Safety Regulation",
+  "link": "https://slashdot.org/story/26/12/08/1745235/microsoft-president-says-ai-is-slipping-beyond-our-control-calls-for-safety-regulation?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-08T18:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "link": "https://openai.com/index/vulnerability-response-with-ai",
+  "published": "2026-12-08T18:00:00"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+  "link": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
+  "published": "2026-12-08T17:24:54"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+  "link": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
+  "published": "2026-12-08T17:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel Toolbar now supports custom commands",
+  "link": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+  "published": "2026-12-08T16:25:00"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "Comptoir OCTO avec Mélanie DRUCY de Peaksys : Construire une organisation tech qui apprend en permanence",
+  "link": "https://blog.octo.com/comptoir-octo--construire-une-organisation-tech-qui-apprend-a-progresser-en-permanence",
+  "published": "2026-12-08T16:24:10"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+  "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+  "published": "2026-12-08T16:12:03"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+  "link": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+  "published": "2026-12-08T15:33:42"
+ },
+ {
+  "blog_name": "Google DeepMind",
+  "blog_url": "https://deepmind.google/discover/blog/",
+  "title": "Nano Banana 3 brings precise creative control to your images",
+  "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+  "published": "2026-12-08T14:20:38"
  },
  {
   "blog_name": "Nubank",
@@ -140,6 +378,13 @@
   "published": "2026-12-08T08:00:00"
  },
  {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "published": "2026-12-08T08:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
@@ -214,6 +459,90 @@
   "blog_url": "https://huggingface.co/blog",
   "title": "Post-quantum SSH on the Hub",
   "link": "https://huggingface.co/blog/ssh-post-quantum",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Discord",
+  "blog_url": "https://blog.discordapp.com/",
+  "title": "Discover the Checkpoint Lab: Discover Your 2026 Stats & Cook Up a Unique Character",
+  "link": "https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Stripe",
+  "blog_url": "https://stripe.com/blog",
+  "title": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
+  "link": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Alex Russell",
+  "blog_url": "https://infrequently.org/",
+  "title": "Contemporary Web Architecture Guidance",
+  "link": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance/",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Swizec Teller",
+  "blog_url": "https://swizec.com/blog/",
+  "title": "If you liked it you shoulda put a linter on it",
+  "link": "https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Android",
+  "blog_url": "https://android-developers.blogspot.com/",
+  "title": "Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API",
+  "link": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Bootstrap.com",
+  "blog_url": "https://blog.getbootstrap.com/",
+  "title": "Bootstrap 6: Expanded colors and revamped theming",
+  "link": "https://blog.getbootstrap.com/2026/12/08/bootstrap-6-colors/",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Gemini Nano Banana 3 now available on AI Gateway",
+  "link": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Muse Ember 1.1 now available on AI Gateway for free",
+  "link": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Looking back at a year of running on Datadog On-Call",
+  "link": "https://www.datadoghq.com/blog/looking-back-at-a-year-of-running-on-datadog-on-call/",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Highlights from AWS re:Invent 2026: Running AI agents in production",
+  "link": "https://www.datadoghq.com/blog/aws-reinvent-2026-recap/",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Evaluate voice and image agent quality with Datadog",
+  "link": "https://www.datadoghq.com/blog/audio-image-evaluators/",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Troubleshoot with AI-powered investigations and search in Datadog RUM",
+  "link": "https://www.datadoghq.com/blog/rum-bits-ai/",
   "published": "2026-12-08T00:00:00"
  },
  {
@@ -788,6 +1117,20 @@
   "blog_url": "https://www.pulumi.com/blog/",
   "title": "What the HashiCorp CI incident means for Pulumi users",
   "link": "https://www.pulumi.com/blog/hashicorp-ci-security-incident-pulumi/",
+  "published": "2026-12-07T00:00:00"
+ },
+ {
+  "blog_name": "MapTiler",
+  "blog_url": "https://www.maptiler.com/blog/",
+  "title": "MapSnippets.org: Map Code Examples for Leaflet, MapLibre, OpenLayers, and MapTiler SDK",
+  "link": "https://www.maptiler.com/news/2026/12/mapsnippets-org-map-code-examples-for-leaflet-maplibre-openlayers-and-maptiler-sdk",
+  "published": "2026-12-07T00:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "What’s new in ClickStack - November",
+  "link": "https://clickhouse.com/blog/whats-new-in-clickstack-november-2026",
   "published": "2026-12-07T00:00:00"
  },
  {
@@ -1547,6 +1890,20 @@
   "published": "2026-12-04T08:00:00"
  },
  {
+  "blog_name": "HashiCorp",
+  "blog_url": "https://www.hashicorp.com/blog/",
+  "title": "Why Is Consul Moving to Post-Quantum TLS? Part 1: The NSA PQC Advisory and Consul 2.1",
+  "link": "https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2",
+  "published": "2026-12-04T08:00:00"
+ },
+ {
+  "blog_name": "HashiCorp",
+  "blog_url": "https://www.hashicorp.com/blog/",
+  "title": "How Do You Turn On Post-Quantum TLS in Consul 2.1? Part 2: A Step-by-Step Guide",
+  "link": "https://www.hashicorp.com/blog/how-do-you-turn-on-post-quantum-tls-in-consul-21-part-2-a-step-by-step-guide",
+  "published": "2026-12-04T08:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "EVs Outsell Gas Cars in the EU for the First Time",
@@ -1922,6 +2279,13 @@
   "blog_url": "https://databricks.com/blog",
   "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
   "link": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
+  "published": "2026-12-03T17:00:00"
+ },
+ {
+  "blog_name": "HashiCorp",
+  "blog_url": "https://www.hashicorp.com/blog/",
+  "title": "From cryptographic risk to crypto-agility in five stages",
+  "link": "https://www.hashicorp.com/blog/from-cryptographic-risk-to-crypto-agility-in-five-stages",
   "published": "2026-12-03T17:00:00"
  },
  {
@@ -4204,6 +4568,13 @@
   "blog_url": "https://openai.com/news/",
   "title": "Netomi unlocks the agentic web for the enterprise",
   "link": "https://openai.com/business/customer-stories/netomi-2026",
+  "published": "2026-11-30T08:00:00"
+ },
+ {
+  "blog_name": "HashiCorp",
+  "blog_url": "https://www.hashicorp.com/blog/",
+  "title": "Boundary 1.2 secures and enforces guardrails for AI agent access",
+  "link": "https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access",
   "published": "2026-11-30T08:00:00"
  },
  {
