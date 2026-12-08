@@ -7,11 +7,158 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "Nubank",
+  "blog_url": "https://building.nubank.com/",
+  "title": "Being a product engineer: looking beyond the code",
+  "link": "https://building.nu.com/being-a-product-engineer-looking-beyond-the-code/",
+  "published": "2026-12-08T14:13:44"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "I built a tiny LLM from scratch with an AI tutor",
+  "link": "https://developers.redhat.com/articles/2026/12/08/i-built-tiny-llm-scratch-ai-tutor",
+  "published": "2026-12-08T14:01:45"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Make your CLI agent-ready with JSON input flags",
+  "link": "https://developers.redhat.com/articles/2026/12/08/make-your-cli-agent-ready-json-input-flags",
+  "published": "2026-12-08T14:01:43"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Batch gateway in Red Hat OpenShift AI 3.6",
+  "link": "https://developers.redhat.com/articles/2026/12/08/batch-gateway-red-hat-openshift-ai-3-6",
+  "published": "2026-12-08T14:01:40"
+ },
+ {
+  "blog_name": "Docker",
+  "blog_url": "https://blog.docker.com/",
+  "title": "How to Use Docker Sandboxes with Aider",
+  "link": "https://www.docker.com/blog/docker-sandboxes-aider/",
+  "published": "2026-12-08T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Interactive Data Visualization in Python With Bokeh",
+  "link": "https://realpython.com/python-data-visualization-bokeh/",
+  "published": "2026-12-08T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python import: Advanced Techniques and Tips",
+  "link": "https://realpython.com/python-import/",
+  "published": "2026-12-08T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Make a Location-Based Web App With Django and GeoDjango",
+  "link": "https://realpython.com/location-based-app-with-geodjango-tutorial/",
+  "published": "2026-12-08T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Top 10 Must-Watch PyCon Talks",
+  "link": "https://realpython.com/must-watch-pycon-talks/",
+  "published": "2026-12-08T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Split Your Dataset With scikit-learn's train_test_split()",
+  "link": "https://realpython.com/train-test-split-python-data/",
+  "published": "2026-12-08T14:00:00"
+ },
+ {
+  "blog_name": "Shopify",
+  "blog_url": "https://shopify.engineering/",
+  "title": "90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust",
+  "link": "https://shopify.engineering/rust",
+  "published": "2026-12-08T13:57:57"
+ },
+ {
+  "blog_name": "Daniel Lemire",
+  "blog_url": "https://lemire.me/blog/",
+  "title": "Same instructions, different speed: code placement",
+  "link": "https://lemire.me/blog/2026/12/08/same-instructions-different-speed-code-placement/",
+  "published": "2026-12-08T13:47:44"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "Getting Comfortable With Public Speaking, Part 1: Naming the Barriers",
+  "link": "https://spin.atomicobject.com/public-speaking-comfort-barriers/",
+  "published": "2026-12-08T13:00:17"
+ },
+ {
+  "blog_name": "Duolingo Engineering",
+  "blog_url": "https://blog.duolingo.com/",
+  "title": "Dear Duolingo: What does it mean for languages to be related?",
+  "link": "https://blog.duolingo.com/language-families-related-languages/",
+  "published": "2026-12-08T13:00:00"
+ },
+ {
+  "blog_name": "Expedia",
+  "blog_url": "https://medium.com/expedia-group-tech",
+  "title": "How Expedia Group Builds, Ships and Operates AI Agents with Sira",
+  "link": "https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4",
+  "published": "2026-12-08T12:01:04"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Allstate CEO Says Widespread Tech Outage Was 'Necessary' and Done 'Intentionally'",
+  "link": "https://yro.slashdot.org/story/26/12/08/0654258/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-08T11:00:00"
+ },
+ {
   "blog_name": "Stack Overflow",
   "blog_url": "https://stackoverflow.blog/engineering/",
   "title": "The real economics of AI inference",
   "link": "https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/",
   "published": "2026-12-08T08:40:00"
+ },
+ {
+  "blog_name": "Wix Engineering",
+  "blog_url": "https://www.wix.engineering/",
+  "title": "How a Small DBA Team Scaled Its Expertise Across Hundreds of Production Database Clusters",
+  "link": "https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters",
+  "published": "2026-12-08T08:07:07"
+ },
+ {
+  "blog_name": "Nordic APIs",
+  "blog_url": "https://nordicapis.com/blog/",
+  "title": "5 OpenAPI-to-SDK Generators to Try in 2027",
+  "link": "https://nordicapis.com/5-openapi-to-sdk-generators-to-try-in-2027/",
+  "published": "2026-12-08T08:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+  "link": "https://science.slashdot.org/story/26/12/08/0647216/nasa-releases-first-images-from-nancy-grace-roman-space-telescope?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-08T07:00:00"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "Monitoring the Colorful Situation",
+  "link": "https://thedailywtf.com/articles/monitoring-the-colorful-situation",
+  "published": "2026-12-08T06:30:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "link": "https://openai.com/index/millennium-expands-openai-access",
+  "published": "2026-12-08T05:00:00"
  },
  {
   "blog_name": "Srinivas Tamada",
@@ -46,6 +193,27 @@
   "blog_url": "https://slashdot.org/",
   "title": "Xbox Drops Microsoft-Only Sign-Ups",
   "link": "https://games.slashdot.org/story/26/12/07/2154241/xbox-drops-microsoft-only-sign-ups?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Evil Martians",
+  "blog_url": "https://evilmartians.com/chronicles/",
+  "title": "Agent Visibility Check: a free 10-point scan showing how ChatGPT and Claude Code read your site",
+  "link": "https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Ruby-lang",
+  "blog_url": "https://www.ruby-lang.org/en/news/",
+  "title": "Ruby 4.1.0-preview2 Released",
+  "link": "https://www.ruby-lang.org/en/news/2026/12/08/ruby-4-1-0-preview2-released/",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Post-quantum SSH on the Hub",
+  "link": "https://huggingface.co/blog/ssh-post-quantum",
   "published": "2026-12-08T00:00:00"
  },
  {
@@ -350,6 +518,13 @@
   "published": "2026-12-07T13:34:25"
  },
  {
+  "blog_name": "GoCardless",
+  "blog_url": "https://gocardless.com/blog/tagged/engineering/",
+  "title": "GoCardless brings agentic payments to UK household bills in partnership with AI startup helloBill",
+  "link": "https://gocardless.com/blog/gocardless-hellobill-agentic-payments-uk-bills",
+  "published": "2026-12-07T13:33:47"
+ },
+ {
   "blog_name": "Robin Wilson",
   "blog_url": "http://blog.rtwilson.com/",
   "title": "I’ve been selected as one of the GEO100 winners for 2026!",
@@ -441,6 +616,13 @@
   "published": "2026-12-07T07:26:39"
  },
  {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python datetime.datetime: Getting the current date and time",
+  "link": "https://lernerpython.com/2026/12/07/python-datetime-datetime-getting-the-current-date-and-time/",
+  "published": "2026-12-07T07:00:00"
+ },
+ {
   "blog_name": "Robin Wieruch",
   "blog_url": "https://www.robinwieruch.de/blog/",
   "title": "Own the Project, Not the Ticket",
@@ -509,6 +691,13 @@
   "title": "Laravel Cloud Adds Rails, Django, and Node Apps, Cloud MCP",
   "link": "https://laravel-news.com/laravel-cloud-rails-django-go-node?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
   "published": "2026-12-07T01:59:31"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Progress: Track Laravel Jobs and Item History",
+  "link": "https://laravel-news.com/progress-laravel-job-tracking?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-07T01:47:56"
  },
  {
   "blog_name": "Laravel",
@@ -1377,6 +1566,13 @@
   "title": "Choosing the Right Browser Storage for JavaScript Applications: localStorage, sessionStorage, and IndexedDB",
   "link": "https://www.sitepoint.com/choosing-the-right-browser-storage-for-javascript-applications-localstorage-sessionstorage-and-indexeddb/?utm_source=rss",
   "published": "2026-12-04T06:15:39"
+ },
+ {
+  "blog_name": "PubNub:",
+  "blog_url": "https://www.pubnub.com/blog/",
+  "title": "PubNub Statement on Post-Quantum Cryptography",
+  "link": "https://www.pubnub.com/blog/pub-nub-statement-on-post-quantum-cryptography/",
+  "published": "2026-12-04T06:00:00"
  },
  {
   "blog_name": "SitePoint",
