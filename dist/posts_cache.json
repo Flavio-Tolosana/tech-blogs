@@ -7,11 +7,60 @@
   "published": "2026-12-10T00:00:00"
  },
  {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "The real economics of AI inference",
+  "link": "https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/",
+  "published": "2026-12-08T08:40:00"
+ },
+ {
+  "blog_name": "Srinivas Tamada",
+  "blog_url": "https://www.9lessons.info/",
+  "title": "OpenCode Tutorial: Build an Angular Mini Project with a Free AI Model",
+  "link": "http://www.9lessons.info/2026/12/opencode-free-model.html",
+  "published": "2026-12-08T03:37:50"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Inside Nvidia's 'Secret Agreement' With Beijing, Hidden From the US Until Last Week",
+  "link": "https://news.slashdot.org/story/26/12/08/0120218/inside-nvidias-secret-agreement-with-beijing-hidden-from-the-us-until-last-week?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-08T03:30:00"
+ },
+ {
   "blog_name": "Vercel",
   "blog_url": "https://vercel.com/blog",
   "title": "Workflow SDK adds durable rate limits",
   "link": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
   "published": "2026-12-08T01:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Review the 30,000 Lines Your Agent Wrote Without Reading Them Top to Bottom",
+  "link": "https://www.codenameone.com/blog/review-ai-generated-code-visually/",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Xbox Drops Microsoft-Only Sign-Ups",
+  "link": "https://games.slashdot.org/story/26/12/07/2154241/xbox-drops-microsoft-only-sign-ups?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "Network Time at IETF 127",
+  "link": "https://blog.apnic.net/2026/12/08/network-time-at-ietf-127/",
+  "published": "2026-12-07T23:56:14"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+  "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+  "published": "2026-12-07T23:05:46"
  },
  {
   "blog_name": "Slashdot",
@@ -536,6 +585,20 @@
   "blog_url": "https://www.datadoghq.com/blog/engineering/",
   "title": "How Watermark Pod Autoscaler cut Kubernetes costs by 45%",
   "link": "https://www.datadoghq.com/blog/how-watermark-pod-autoscaler-cut-kubernetes-costs-by-45/",
+  "published": "2026-12-07T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "Send Microsoft Entra ID MFA Codes with Twilio Verify",
+  "link": "https://www.twilio.com/en-us/blog/developers/tutorials/integrations/send-microsoft-entra-id-codes-verify-byot",
+  "published": "2026-12-07T00:00:00"
+ },
+ {
+  "blog_name": "Pulumi",
+  "blog_url": "https://www.pulumi.com/blog/",
+  "title": "What the HashiCorp CI incident means for Pulumi users",
+  "link": "https://www.pulumi.com/blog/hashicorp-ci-security-incident-pulumi/",
   "published": "2026-12-07T00:00:00"
  },
  {
