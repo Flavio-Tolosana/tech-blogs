@@ -28,6 +28,69 @@
   "published": "2026-12-09T19:20:00"
  },
  {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "Designing deep-learning models that require less memory and power when deployed",
+  "link": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+  "published": "2026-12-09T05:00:00"
+ },
+ {
+  "blog_name": "Simon Willison",
+  "blog_url": "http://simonwillison.net/",
+  "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+  "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+  "published": "2026-12-09T04:01:29"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "What South Korea’s PQC pilots could teach Asia Pacific operators about QUIC",
+  "link": "https://blog.apnic.net/2026/12/09/what-south-koreas-pqc-pilots-could-teach-asia-pacific-operators-about-quic/",
+  "published": "2026-12-09T03:34:01"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Car Prices To Tick Up As AI Data Centers Gobble Up Chips Needed By Automakers",
+  "link": "https://tech.slashdot.org/story/26/12/08/239238/car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-by-automakers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-09T03:30:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Spark is now the best engine for batch and real-time processing",
+  "link": "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
+  "published": "2026-12-09T00:00:00"
+ },
+ {
+  "blog_name": "Grab",
+  "blog_url": "http://engineering.grab.com/",
+  "title": "Part 1: Grading an analytics agent like an exam",
+  "link": "https://engineering.grab.com/part-1-grading-an-analytics-agent",
+  "published": "2026-12-09T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Launch Your Own Language Tutoring App With AI and Human Teachers",
+  "link": "https://www.codenameone.com/blog/launch-a-language-tutoring-app/",
+  "published": "2026-12-09T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Anthropic, OpenAI Found Flaw In Weaker Version of Elliptic Curve Cryptography",
+  "link": "https://it.slashdot.org/story/26/12/08/2327220/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-09T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Reddit Is Now Using Age Prediction Globally",
+  "link": "https://tech.slashdot.org/story/26/12/08/2140210/reddit-is-now-using-age-prediction-globally?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-08T23:00:00"
+ },
+ {
   "blog_name": ".NET",
   "blog_url": "https://blogs.msdn.microsoft.com/dotnet/",
   "title": ".NET and .NET Framework December 2026 servicing updates",
@@ -238,6 +301,13 @@
   "published": "2026-12-08T15:33:42"
  },
  {
+  "blog_name": "Raymond Chen",
+  "blog_url": "https://blogs.msdn.microsoft.com/oldnewthing/",
+  "title": "Why did Steve Ballmer’s parody Windows 1.0 advertisement say “except in Nebraska” at the end?",
+  "link": "https://devblogs.microsoft.com/oldnewthing/20261208-00/?p=112938/",
+  "published": "2026-12-08T15:00:00"
+ },
+ {
   "blog_name": "Google DeepMind",
   "blog_url": "https://deepmind.google/discover/blog/",
   "title": "Nano Banana 3 brings precise creative control to your images",
@@ -397,6 +467,13 @@
   "title": "Monitoring the Colorful Situation",
   "link": "https://thedailywtf.com/articles/monitoring-the-colorful-situation",
   "published": "2026-12-08T06:30:00"
+ },
+ {
+  "blog_name": "Evan Hahn",
+  "blog_url": "http://evanhahn.com/",
+  "title": "Announcing Helmet v9",
+  "link": "https://evanhahn.com/helmet-9/",
+  "published": "2026-12-08T06:00:00"
  },
  {
   "blog_name": "OpenAI",
@@ -47941,6 +48018,13 @@
   "title": "Making Our Frontend Unit Tests Much Faster with @swc/jest",
   "link": "https://tech.small-improvements.com/making-our-frontend-unit-tests-much-faster-with-swc-jest/",
   "published": "2026-04-13T12:20:46"
+ },
+ {
+  "blog_name": "Marcelo Rinesi",
+  "blog_url": "https://blog.rinesi.com/",
+  "title": "Ablative",
+  "link": "https://blog.rinesi.com/2026/04/ablative",
+  "published": "2026-04-13T03:00:00"
  },
  {
   "blog_name": "Monica Dinculescu",
