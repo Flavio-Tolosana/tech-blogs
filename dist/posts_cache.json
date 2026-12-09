@@ -28,6 +28,188 @@
   "published": "2026-12-09T19:20:00"
  },
  {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "How Tractian runs 1.05 trillion sensor readings, and all the analytics around them, on ClickHouse Cloud",
+  "link": "https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud",
+  "published": "2026-12-09T14:29:44"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Layered defense in practice: How to reproduce kernel hardening and attack tests",
+  "link": "https://developers.redhat.com/articles/2026/12/09/reproduce-kernel-hardening-and-attack-tests",
+  "published": "2026-12-09T14:01:45"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "AI agent audit trails: 4 questions for Fullsend observability",
+  "link": "https://developers.redhat.com/articles/2026/12/09/ai-agent-audit-trails-4-questions-fullsend-observability",
+  "published": "2026-12-09T14:01:41"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+  "link": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+  "published": "2026-12-09T14:00:00"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+  "link": "https://blog.cloudflare.com/freedom-on-the-net/",
+  "published": "2026-12-09T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Nano Banana 3 Draws a Python Reading a Book",
+  "link": "https://realpython.com/ai-benchmark-nano-banana-3/",
+  "published": "2026-12-09T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Spec-Driven Development With AI: A Hands-on OpenSpec Guide",
+  "link": "https://realpython.com/sdd-openspec/",
+  "published": "2026-12-09T14:00:00"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "Getting Comfortable With Public Speaking, Part 2: Breaking Down the Barriers",
+  "link": "https://spin.atomicobject.com/public-speaking-barriers-part-2/",
+  "published": "2026-12-09T13:00:46"
+ },
+ {
+  "blog_name": "Duolingo Engineering",
+  "blog_url": "https://blog.duolingo.com/",
+  "title": "The learning trends and highlights of 2026",
+  "link": "https://blog.duolingo.com/2026-year-in-review/",
+  "published": "2026-12-09T13:00:00"
+ },
+ {
+  "blog_name": "Daniel Lemire",
+  "blog_url": "https://lemire.me/blog/",
+  "title": "The x86-64 levels do not match the hardware",
+  "link": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+  "published": "2026-12-09T12:58:29"
+ },
+ {
+  "blog_name": "Transferwise",
+  "blog_url": "http://tech.transferwise.com/",
+  "title": "Building Wise for iPhone Duo",
+  "link": "https://medium.com/wise-engineering/building-wise-for-iphone-duo-006664c3779f?source=rss----f2565bbe9c46---4",
+  "published": "2026-12-09T12:04:33"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Thonny: The Beginner-Friendly Python Editor",
+  "link": "https://realpython.com/quizzes/python-thonny/",
+  "published": "2026-12-09T12:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Spec-Driven Development With AI: A Hands-on OpenSpec Guide",
+  "link": "https://realpython.com/quizzes/sdd-openspec/",
+  "published": "2026-12-09T12:00:00"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+  "link": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+  "published": "2026-12-09T11:30:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Linux Reaches For the Stars With a New Operating System For Spacecraft",
+  "link": "https://linux.slashdot.org/story/26/12/09/0715229/linux-reaches-for-the-stars-with-a-new-operating-system-for-spacecraft?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-09T11:00:00"
+ },
+ {
+  "blog_name": "Scrapinghub",
+  "blog_url": "https://blog.scrapinghub.com/",
+  "title": "Introducing Zyte Agent: Automation for unbreakable web data",
+  "link": "https://www.zyte.com/blog/introducing-zyte-agent/",
+  "published": "2026-12-09T10:09:44"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "A better way to identify unknown molecules",
+  "link": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+  "published": "2026-12-09T10:00:00"
+ },
+ {
+  "blog_name": "Node.js",
+  "blog_url": "https://nodejs.org/en/blog/",
+  "title": "Node.js 26.15.0 (LTS)",
+  "link": "https://nodejs.org/en/blog/release/v26.15.0",
+  "published": "2026-12-09T08:57:36"
+ },
+ {
+  "blog_name": "Node.js",
+  "blog_url": "https://nodejs.org/en/blog/",
+  "title": "Node.js 24.24.0 (LTS)",
+  "link": "https://nodejs.org/en/blog/release/v24.24.0",
+  "published": "2026-12-09T08:57:26"
+ },
+ {
+  "blog_name": "Node.js",
+  "blog_url": "https://nodejs.org/en/blog/",
+  "title": "Node.js 22.24.0 (LTS)",
+  "link": "https://nodejs.org/en/blog/release/v22.24.0",
+  "published": "2026-12-09T08:57:22"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "What it takes to make your first sale, according to 234,781 new online stores",
+  "link": "https://www.hostinger.com/blog/what-it-takes-to-make-your-first-sale/",
+  "published": "2026-12-09T08:19:36"
+ },
+ {
+  "blog_name": "Nordic APIs",
+  "blog_url": "https://nordicapis.com/blog/",
+  "title": "What Is the Shared Signals Framework?",
+  "link": "https://nordicapis.com/what-is-the-shared-signals-framework/",
+  "published": "2026-12-09T08:00:35"
+ },
+ {
+  "blog_name": "Ebay",
+  "blog_url": "https://www.ebayinc.com/stories/blogs/tech/",
+  "title": "eBay and Bread Financial unveil new eBay World Elite Mastercard credit card designed to bring more rewards to enthusiasts",
+  "link": "https://www.ebayinc.com/stories/news/ebay-and-bread-financial-unveil-new-ebay-world-elite-mastercard-credit-card-designed-to-bring-more-rewards-to-enthusiasts/",
+  "published": "2026-12-09T08:00:00"
+ },
+ {
+  "blog_name": "Daniel Stenberg",
+  "blog_url": "https://daniel.haxx.se/blog/",
+  "title": "curl 8.24.0",
+  "link": "https://daniel.haxx.se/blog/2026/12/09/curl-8-24-0/",
+  "published": "2026-12-09T07:01:21"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Genetic Quirk Allows Horses To Harness Fart Chemical For Stamina, Study Finds",
+  "link": "https://science.slashdot.org/story/26/12/08/2358244/genetic-quirk-allows-horses-to-harness-fart-chemical-for-stamina-study-finds?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-09T07:00:00"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "Representative Line: If We Make It Through December",
+  "link": "https://thedailywtf.com/articles/if-we-make-it-through-december",
+  "published": "2026-12-09T06:30:00"
+ },
+ {
   "blog_name": "MIT AI News",
   "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
   "title": "Designing deep-learning models that require less memory and power when deployed",
@@ -40,6 +222,13 @@
   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
   "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
   "published": "2026-12-09T04:01:29"
+ },
+ {
+  "blog_name": "Snyk",
+  "blog_url": "https://snyk.io/blog",
+  "title": "Snyk builds a 180-run security benchmark with Cursor",
+  "link": "https://snyk.io/blog/180-run-security-benchmark-cursor/",
+  "published": "2026-12-09T04:00:00"
  },
  {
   "blog_name": "APNIC",
@@ -81,6 +270,20 @@
   "blog_url": "https://slashdot.org/",
   "title": "Anthropic, OpenAI Found Flaw In Weaker Version of Elliptic Curve Cryptography",
   "link": "https://it.slashdot.org/story/26/12/08/2327220/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-09T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Create custom monitors for Speed Insights and Web Analytics",
+  "link": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+  "published": "2026-12-09T00:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "link": "https://huggingface.co/blog/recall-eval",
   "published": "2026-12-09T00:00:00"
  },
  {
@@ -459,6 +662,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
   "link": "https://science.slashdot.org/story/26/12/08/0647216/nasa-releases-first-images-from-nancy-grace-roman-space-telescope?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-08T07:00:00"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python time zones: Creating an aware datetime with timezone.utc",
+  "link": "https://lernerpython.com/2026/12/08/python-time-zones-creating-an-aware-datetime-with-timezone-utc/",
   "published": "2026-12-08T07:00:00"
  },
  {
