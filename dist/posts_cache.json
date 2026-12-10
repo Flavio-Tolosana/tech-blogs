@@ -7,6 +7,132 @@
   "published": "2026-12-11T14:00:00"
  },
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "GitHub Sponsors Bug Mistook Donations For Processing Fees For Over Two Years",
+  "link": "https://news.slashdot.org/story/26/12/10/2138228/github-sponsors-bug-mistook-donations-for-processing-fees-for-over-two-years?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-10T23:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+  "link": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+  "published": "2026-12-10T22:29:27"
+ },
+ {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "Update on the May 2026 GitHub security incident",
+  "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+  "published": "2026-12-10T22:01:44"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Power Genie Agents with SNOMED CT and other industry ontologies",
+  "link": "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
+  "published": "2026-12-10T22:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+  "link": "https://it.slashdot.org/story/26/12/10/2039218/microsoft-patches-1300-flaws-warns-of-exchange-zero-day?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-10T22:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+  "link": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+  "published": "2026-12-10T21:29:28"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Amazon Plans 'Slew' of Mobile Devices for Alexa Agent Starting in 2027",
+  "link": "https://hardware.slashdot.org/story/26/12/10/2027259/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-10T21:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "Catching Postgres cliffs early with PostgresAI on ClickHouse Managed Postgres",
+  "link": "https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres",
+  "published": "2026-12-10T20:29:06"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+  "link": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+  "published": "2026-12-10T20:12:17"
+ },
+ {
+  "blog_name": "Heroku",
+  "blog_url": "https://www.heroku.com/blog/",
+  "title": "Full-Stack Monitoring for Heroku and Beyond Using the Hosted Graphite Add-On",
+  "link": "https://www.heroku.com/blog/full-stack-monitoring-using-the-hosted-graphite-add-on/",
+  "published": "2026-12-10T20:02:33"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Microsoft Solitaire Collection's Long Road to a $19.99 Ad-Free Subscription",
+  "link": "https://news.slashdot.org/story/26/12/10/1925234/microsoft-solitaire-collections-long-road-to-a-1999-ad-free-subscription?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-10T20:00:00"
+ },
+ {
+  "blog_name": "Amazon Science",
+  "blog_url": "https://www.amazon.science/",
+  "title": "Formally verifying authorization decisions with Verus",
+  "link": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
+  "published": "2026-12-10T19:36:37"
+ },
+ {
+  "blog_name": "Amazon Science",
+  "blog_url": "https://www.amazon.science/",
+  "title": "Shoring up the AutomationBench benchmark",
+  "link": "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark",
+  "published": "2026-12-10T19:34:56"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "The Open Data Behind Nemotron Models",
+  "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "published": "2026-12-10T19:15:09"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+  "link": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+  "published": "2026-12-10T19:11:01"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Anthropic CEO Dario Amodei Named Time's 2026 Person of the Year",
+  "link": "https://slashdot.org/story/26/12/10/1813209/anthropic-ceo-dario-amodei-named-times-2026-person-of-the-year?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-10T19:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+  "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+  "published": "2026-12-10T18:52:09"
+ },
+ {
+  "blog_name": "Facebook",
+  "blog_url": "https://code.facebook.com/posts/",
+  "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+  "link": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+  "published": "2026-12-10T18:00:32"
+ },
+ {
   "blog_name": "Stack Overflow",
   "blog_url": "https://stackoverflow.blog/",
   "title": "No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?",
@@ -14,11 +140,67 @@
   "published": "2026-12-10T18:00:00"
  },
  {
+  "blog_name": "Microsoft Edge",
+  "blog_url": "https://blogs.windows.com/msedgedev/",
+  "title": "Making the web a better place to discover and install apps",
+  "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+  "published": "2026-12-10T17:31:13"
+ },
+ {
+  "blog_name": "Google DeepMind",
+  "blog_url": "https://deepmind.google/discover/blog/",
+  "title": "Accurate, robust transcription for real-world audio",
+  "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+  "published": "2026-12-10T17:06:40"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+  "link": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+  "published": "2026-12-10T17:00:00"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+  "link": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
+  "published": "2026-12-10T17:00:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
+  "link": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
+  "published": "2026-12-10T16:50:00"
+ },
+ {
+  "blog_name": "Jeffrey Zeldman",
+  "blog_url": "https://zeldman.com/",
+  "title": "Creative Tip O’ The Week:",
+  "link": "https://zeldman.com/2026/12/10/creative-tip-o-the-week/",
+  "published": "2026-12-10T15:23:40"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Training the next Olmo with Google Cloud TPUs",
+  "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "published": "2026-12-10T15:05:52"
+ },
+ {
   "blog_name": "Databricks",
   "blog_url": "https://databricks.com/blog",
   "title": "Genie for Financial Services brings proven AI to banks, insurers and capital markets firms, grounded in their own governed data.",
   "link": "https://www.databricks.com/blog/genie-for-financial-services",
   "published": "2026-12-10T15:00:33"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Investing in San Francisco",
+  "link": "https://openai.com/index/investing-in-san-francisco-housing",
+  "published": "2026-12-10T15:00:00"
  },
  {
   "blog_name": "Timescale",
@@ -161,6 +343,13 @@
   "published": "2026-12-10T12:00:00"
  },
  {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Additional privacy information for Australian users",
+  "link": "https://openai.com/policies/au-privacy-information",
+  "published": "2026-12-10T12:00:00"
+ },
+ {
   "blog_name": "GoCardless",
   "blog_url": "https://gocardless.com/blog/tagged/engineering/",
   "title": "Recurring Pay by Bank: One approval, flexible payments",
@@ -214,6 +403,13 @@
   "blog_url": "https://nordicapis.com/blog/",
   "title": "When the API Says 200 but Means “No”",
   "link": "https://nordicapis.com/when-the-api-says-200-but-means-no/",
+  "published": "2026-12-10T08:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Reconstructing molecular structures with AI",
+  "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
   "published": "2026-12-10T08:00:00"
  },
  {
@@ -340,6 +536,97 @@
   "blog_url": "https://www.thoughtworks.com/insights",
   "title": "The death of natural selection in software: why saying no is your most important engineering skill",
   "link": "https://www.thoughtworks.com/insights/blog/generative-ai/the-death-of-natural-selection-in-software--why-saying-no-is-you",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Auth0",
+  "blog_url": "https://auth0.com/blog/",
+  "title": "Become Enterprise-Ready Without Rebuilding Your Identity Stack",
+  "link": "https://auth0.com/blog/become-enterprise-ready-without-rebuilding-your-identity-stack/",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Stripe",
+  "blog_url": "https://stripe.com/blog",
+  "title": "Launch and grow your business faster with Stripe in Claude Duet",
+  "link": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Stripe",
+  "blog_url": "https://stripe.com/blog",
+  "title": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
+  "link": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Android",
+  "blog_url": "https://android-developers.blogspot.com/",
+  "title": "Start building audio experiences for intelligent eyewear today",
+  "link": "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "HappyWan and HappyWan Prime now available on AI Gateway",
+  "link": "https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel Passport Python SDK is now available",
+  "link": "https://vercel.com/changelog/vercel-passport-python",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Elastic",
+  "blog_url": "https://www.elastic.co/blog/category/engineering",
+  "title": "DevRel newsletter — December 2026",
+  "link": "https://www.elastic.co/blog/devrel-newsletter-december-2026",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Elastic",
+  "blog_url": "https://www.elastic.co/blog/category/engineering",
+  "title": "Google Cloud Private Service Connect for Elastic Cloud Serverless is now generally available",
+  "link": "https://www.elastic.co/blog/google-cloud-private-service-connect-elastic-cloud-serverless",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Phonon TTS now speaks 15 languages",
+  "link": "https://huggingface.co/blog/phonon-15-languages",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Accelerating Color’s beta development with open models",
+  "link": "https://huggingface.co/blog/color-speech",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Monitor Google Cloud Run jobs end to end with Datadog",
+  "link": "https://www.datadoghq.com/blog/monitor-google-cloud-run-jobs/",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Introducing Dogbase: A high-performance analytical database for agents",
+  "link": "https://www.datadoghq.com/blog/introducing-dogbase/",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Managing your post-quantum cryptography transition",
+  "link": "https://www.datadoghq.com/blog/pqc-transition/",
   "published": "2026-12-10T00:00:00"
  },
  {
