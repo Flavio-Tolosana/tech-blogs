@@ -7,6 +7,237 @@
   "published": "2026-12-11T14:00:00"
  },
  {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/",
+  "title": "No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?",
+  "link": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/",
+  "published": "2026-12-10T18:00:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Genie for Financial Services brings proven AI to banks, insurers and capital markets firms, grounded in their own governed data.",
+  "link": "https://www.databricks.com/blog/genie-for-financial-services",
+  "published": "2026-12-10T15:00:33"
+ },
+ {
+  "blog_name": "Timescale",
+  "blog_url": "https://blog.timescale.com/",
+  "title": "Fluid Storage: The Architecture Behind Fluid Services",
+  "link": "https://www.tigerdata.com/blog/fluid-storage-architecture-part1",
+  "published": "2026-12-10T14:30:36"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "What we learned from scaling Git to 40 million repos in 3 months",
+  "link": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+  "published": "2026-12-10T14:02:57"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "MCP server trust badges in Red Hat OpenShift AI",
+  "link": "https://developers.redhat.com/articles/2026/12/10/mcp-server-trust-badges-red-hat-openshift-ai",
+  "published": "2026-12-10T14:02:18"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Multicluster operators: A distributed approach",
+  "link": "https://developers.redhat.com/articles/2026/10/multicluster-operators-a-distributed-approach",
+  "published": "2026-12-10T14:02:16"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Prevent batch latency degradation on Red Hat OpenShift AI GPUs",
+  "link": "https://developers.redhat.com/articles/2026/12/10/prevent-batch-latency-degradation-red-hat-openshift-ai-gpus",
+  "published": "2026-12-10T14:02:15"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Discover and register data assets with Red Hat OpenShift AI",
+  "link": "https://developers.redhat.com/articles/2026/12/10/discover-and-register-data-assets-red-hat-openshift-ai",
+  "published": "2026-12-10T14:02:12"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+  "link": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+  "published": "2026-12-10T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "NiceGUI: A Browser Frontend for Your Python Code",
+  "link": "https://realpython.com/nicegui/",
+  "published": "2026-12-10T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Laravel PHP's dimensions Rule Now Rejects SVG Uploads by Default",
+  "link": "https://laravel-news.com/laravel-dimensions-rule-svg?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-10T14:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Honoring human rights defenders",
+  "link": "https://openai.com/index/honoring-human-rights-defenders",
+  "published": "2026-12-10T14:00:00"
+ },
+ {
+  "blog_name": "Google DeepMind",
+  "blog_url": "https://deepmind.google/discover/blog/",
+  "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+  "published": "2026-12-10T13:59:25"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "Can Rewording Your Prompt Reduce LLM Token Usage? Caveman Say “Yes”",
+  "link": "https://spin.atomicobject.com/reduce-llm-token-usage/",
+  "published": "2026-12-10T13:00:31"
+ },
+ {
+  "blog_name": "Duolingo Engineering",
+  "blog_url": "https://blog.duolingo.com/",
+  "title": "The delicious German vocabulary you’ll need for the holidays",
+  "link": "https://blog.duolingo.com/christmas-traditions-in-germany-and-austria/",
+  "published": "2026-12-10T13:00:00"
+ },
+ {
+  "blog_name": "Booking.com Data Science",
+  "blog_url": "https://booking.ai/",
+  "title": "Robust best arm identification",
+  "link": "https://booking.ai/robust-best-arm-identification-c1ba4a33c0a0?source=rss----4d265f07defc---4",
+  "published": "2026-12-10T12:44:31"
+ },
+ {
+  "blog_name": "Hayden James",
+  "blog_url": "https://haydenjames.io/",
+  "title": "btop – the htop alternative",
+  "link": "https://linuxblog.io/btop-the-htop-alternative/",
+  "published": "2026-12-10T12:22:49"
+ },
+ {
+  "blog_name": "Hayden James",
+  "blog_url": "https://haydenjames.io/",
+  "title": "50 Top Observability and Monitoring Solutions – 2027",
+  "link": "https://linuxblog.io/50-top-server-monitoring-application-performance-monitoring-apm-solutions/",
+  "published": "2026-12-10T12:07:04"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "Less Noise, More Good Stuff: Introducing Codrops Discover",
+  "link": "https://tympanus.net/codrops/2026/12/10/introducing-discover/",
+  "published": "2026-12-10T12:00:48"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Unicode & Character Encodings in Python: A Painless Guide",
+  "link": "https://realpython.com/quizzes/python-encodings-guide/",
+  "published": "2026-12-10T12:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Python's enumerate()",
+  "link": "https://realpython.com/quizzes/python-enumerate/",
+  "published": "2026-12-10T12:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: NiceGUI: A Browser Frontend for Your Python Code",
+  "link": "https://realpython.com/quizzes/nicegui/",
+  "published": "2026-12-10T12:00:00"
+ },
+ {
+  "blog_name": "GoCardless",
+  "blog_url": "https://gocardless.com/blog/tagged/engineering/",
+  "title": "Recurring Pay by Bank: One approval, flexible payments",
+  "link": "https://gocardless.com/blog/one-approval-different-amounts",
+  "published": "2026-12-10T11:51:53"
+ },
+ {
+  "blog_name": "Scrapinghub",
+  "blog_url": "https://blog.scrapinghub.com/",
+  "title": "How I build and maintain web-scraping pipelines with Zyte Agent: Scrapy Spiders, Monitoring & Self-healing",
+  "link": "https://www.zyte.com/blog/build-maintain-web-scraping-pipelines-zyte-agent/",
+  "published": "2026-12-10T11:51:53"
+ },
+ {
+  "blog_name": "Kotlin",
+  "blog_url": "https://blog.jetbrains.com/kotlin/",
+  "title": "Messaging in Microservices: A Beginner’s Guide to Apache Kafka",
+  "link": "https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/",
+  "published": "2026-12-10T11:25:05"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Anthropic CEO 'Personally' Approved Book Torrenting, UMPG Says",
+  "link": "https://yro.slashdot.org/story/26/12/10/063216/anthropic-ceo-personally-approved-book-torrenting-umpg-says?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-10T11:00:00"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+  "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+  "published": "2026-12-10T10:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+  "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "published": "2026-12-10T09:18:08"
+ },
+ {
+  "blog_name": "Scrapinghub",
+  "blog_url": "https://blog.scrapinghub.com/",
+  "title": "How websites decide who you are: Sessions, trust and challenge ladders",
+  "link": "https://www.zyte.com/blog/websites-judge-your-session-not-your-request/",
+  "published": "2026-12-10T09:00:04"
+ },
+ {
+  "blog_name": "Nordic APIs",
+  "blog_url": "https://nordicapis.com/blog/",
+  "title": "When the API Says 200 but Means “No”",
+  "link": "https://nordicapis.com/when-the-api-says-200-but-means-no/",
+  "published": "2026-12-10T08:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "MiniCPM-OCR Ships a Parser and a Model That Checks Its Work",
+  "link": "https://www.sitepoint.com/minicpm-ocr-parser-and-verifier/?utm_source=rss",
+  "published": "2026-12-10T07:33:20"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "NASA's Mars Odyssey Orbiter Ends 25-Year Mission",
+  "link": "https://science.slashdot.org/story/26/12/10/0449202/nasas-mars-odyssey-orbiter-ends-25-year-mission?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-10T07:00:00"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "CodeSOD: Constant Static",
+  "link": "https://thedailywtf.com/articles/constant-static",
+  "published": "2026-12-10T06:30:00"
+ },
+ {
   "blog_name": "APNIC",
   "blog_url": "https://blog.apnic.net/",
   "title": "[Podcast] Rolling the root key: What happened",
@@ -19,6 +250,13 @@
   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
   "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
   "published": "2026-12-10T05:00:00"
+ },
+ {
+  "blog_name": "Snyk",
+  "blog_url": "https://snyk.io/blog",
+  "title": "Contained, and Visible: Bringing Agentic Development Security and Dependency Firewall Into Docker",
+  "link": "https://snyk.io/blog/contained-and-visible-bringing-agentic-development-security-and-dependency-firewall-into-docker/",
+  "published": "2026-12-10T04:00:00"
  },
  {
   "blog_name": "Slashdot",
@@ -67,6 +305,41 @@
   "blog_url": "https://slashdot.org/",
   "title": "Yogurt Returns In 'Spaceballs: The New One' Teaser Trailer",
   "link": "https://entertainment.slashdot.org/story/26/12/09/2238201/yogurt-returns-in-spaceballs-the-new-one-teaser-trailer?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "Cyber Week 2026: One Platform for Trusted Engagement",
+  "link": "https://www.twilio.com/en-us/blog/insights/trends/cyber-week-2026-trusted-engagement-record-scale",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Amit Merchant",
+  "blog_url": "https://www.amitmerchant.com/",
+  "title": "The Problem With Assuming a Timed-Out Process Is Dead",
+  "link": "https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Fly.io",
+  "blog_url": "https://fly.io/blog/",
+  "title": "Blue Collar Security in the Quantum Age",
+  "link": "https://fly.io/blog/post-quantum-blue-collar-security/",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+  "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "The death of natural selection in software: why saying no is your most important engineering skill",
+  "link": "https://www.thoughtworks.com/insights/blog/generative-ai/the-death-of-natural-selection-in-software--why-saying-no-is-you",
   "published": "2026-12-10T00:00:00"
  },
  {
@@ -392,6 +665,13 @@
   "published": "2026-12-09T14:00:00"
  },
  {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Supercharge Your Classes With Python super()",
+  "link": "https://realpython.com/python-super/",
+  "published": "2026-12-09T14:00:00"
+ },
+ {
   "blog_name": "Atomic Object",
   "blog_url": "https://spin.atomicobject.com/",
   "title": "Getting Comfortable With Public Speaking, Part 2: Breaking Down the Barriers",
@@ -539,6 +819,13 @@
   "published": "2026-12-09T07:00:00"
  },
  {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python time zones: Making a datetime aware with ZoneInfo",
+  "link": "https://lernerpython.com/2026/12/09/python-time-zones-making-a-datetime-aware-with-zoneinfo/",
+  "published": "2026-12-09T07:00:00"
+ },
+ {
   "blog_name": "The Daily WTF",
   "blog_url": "http://thedailywtf.com/",
   "title": "Representative Line: If We Make It Through December",
@@ -676,6 +963,20 @@
   "blog_url": "https://vercel.com/blog",
   "title": "Use your AI Gateway credits in Factory",
   "link": "https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory",
+  "published": "2026-12-09T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "5 steps of NLP: Natural language processing explained",
+  "link": "https://www.twilio.com/en-us/blog/insights/ai/nlp-steps",
+  "published": "2026-12-09T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "Max Pricing is coming to WhatsApp. What it means for your budget",
+  "link": "https://www.twilio.com/en-us/blog/products/launches/max-pricing-is-coming-to-whatsapp--what-it-means-for-your-budget",
   "published": "2026-12-09T00:00:00"
  },
  {
@@ -1222,6 +1523,13 @@
   "blog_url": "https://www.datadoghq.com/blog/engineering/",
   "title": "Troubleshoot with AI-powered investigations and search in Datadog RUM",
   "link": "https://www.datadoghq.com/blog/rum-bits-ai/",
+  "published": "2026-12-08T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "Apple Mail Privacy Protection (MPP): Guide for senders 2027",
+  "link": "https://www.twilio.com/en-us/blog/insights/apple-mail-privacy-protection",
   "published": "2026-12-08T00:00:00"
  },
  {
