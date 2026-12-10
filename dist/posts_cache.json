@@ -7,6 +7,41 @@
   "published": "2026-12-11T14:00:00"
  },
  {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "[Podcast] Rolling the root key: What happened",
+  "link": "https://blog.apnic.net/2026/12/10/podcast-rolling-the-root-key-what-happened/",
+  "published": "2026-12-10T05:36:24"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+  "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+  "published": "2026-12-10T05:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Italy Strikes Deal With NASA To Build First Home For Humans On the Moon",
+  "link": "https://science.slashdot.org/story/26/12/10/0049245/italy-strikes-deal-with-nasa-to-build-first-home-for-humans-on-the-moon?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-10T03:30:00"
+ },
+ {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "GitHub availability report: November 2026",
+  "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+  "published": "2026-12-10T01:36:41"
+ },
+ {
+  "blog_name": "ML@CMU",
+  "blog_url": "https://blog.ml.cmu.edu/",
+  "title": "Safety Nudges: Supporting User Judgment in the Age of AI Chatbots",
+  "link": "https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+  "published": "2026-12-10T00:07:59"
+ },
+ {
   "blog_name": "Stanko Tadić",
   "blog_url": "https://muffinman.io",
   "title": "GB Pixel Art Jam 2026 - SpaceDeck Trio",
@@ -19,6 +54,41 @@
   "title": "How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform",
   "link": "https://clickhouse.com/blog/epilot-clickhouse-data-platform",
   "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Twenty New Components You Won't Have to Write Yourself",
+  "link": "https://www.codenameone.com/blog/twenty-new-components-for-your-app/",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Yogurt Returns In 'Spaceballs: The New One' Teaser Trailer",
+  "link": "https://entertainment.slashdot.org/story/26/12/09/2238201/yogurt-returns-in-spaceballs-the-new-one-teaser-trailer?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Node.js",
+  "blog_url": "https://nodejs.org/en/blog/",
+  "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
+  "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
+  "published": "2026-12-09T23:46:58"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Running real-time analytics directly on Postgres storage",
+  "link": "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
+  "published": "2026-12-09T23:17:23"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Photographer Who Captured Windows XP's Iconic 'Bliss' Wallpaper Has Died",
+  "link": "https://tech.slashdot.org/story/26/12/09/2148242/photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-09T23:00:00"
  },
  {
   "blog_name": "MIT AI News",
@@ -67,6 +137,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "Rivian Unveils Hands-Free Driving System and Purpose-Built D2 Robotaxi",
   "link": "https://tech.slashdot.org/story/26/12/09/1946250/rivian-unveils-hands-free-driving-system-and-purpose-built-d2-robotaxi?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-09T20:00:00"
+ },
+ {
+  "blog_name": "Dropbox",
+  "blog_url": "https://blogs.dropbox.com/tech/",
+  "title": "How Nova helps Dropbox connect AI token spend to measurable engineering ROI",
+  "link": "https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi",
   "published": "2026-12-09T20:00:00"
  },
  {
@@ -585,6 +662,20 @@
   "blog_url": "https://www.datadoghq.com/blog/engineering/",
   "title": "Ship features faster with full product telemetry using Agentic Tracking Plans",
   "link": "https://www.datadoghq.com/blog/agentic-tracking-plans-product-analytics/",
+  "published": "2026-12-09T00:00:00"
+ },
+ {
+  "blog_name": "Jane Street",
+  "blog_url": "https://blogs.janestreet.com/category/ocaml/",
+  "title": "We're building a new ML compilers team at Jane Street, and we're hiring!",
+  "link": "https://blog.janestreet.com/ml-compilers-at-js/",
+  "published": "2026-12-09T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Use your AI Gateway credits in Factory",
+  "link": "https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory",
   "published": "2026-12-09T00:00:00"
  },
  {
