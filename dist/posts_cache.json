@@ -9,8 +9,64 @@
  {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
+  "title": "Putin Wants To Convert Arctic Coal Mines Into Underground Data Centers With US",
+  "link": "https://news.slashdot.org/story/26/12/10/2357232/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-11T07:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "NIH Director Says 'Havana Syndrome' Research Was Manipulated",
+  "link": "https://science.slashdot.org/story/26/12/10/2322243/nih-director-says-havana-syndrome-research-was-manipulated?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-11T03:30:00"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "Almost 30 years since Tonga’s first ping",
+  "link": "https://blog.apnic.net/2026/12/11/almost-30-years-since-tongas-first-ping/",
+  "published": "2026-12-11T03:15:13"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Prevent SQL Injection in Node.js with pg and mysql2",
+  "link": "https://www.sitepoint.com/prevent-sql-injection-node-js-playbook/?utm_source=rss",
+  "published": "2026-12-11T02:01:52"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "December 2026 Node.js Security Releases: LTS Upgrade Guide",
+  "link": "https://www.sitepoint.com/nodejs-26-15-0-security-release-cve-triage-rollout/?utm_source=rss",
+  "published": "2026-12-11T02:01:51"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Next.js 16.5: updateTag vs revalidateTag for Remote Caches",
+  "link": "https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/?utm_source=rss",
+  "published": "2026-12-11T02:01:50"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Jensen Huang Pledges to Remake Chip Business to Prevent Smuggling",
+  "link": "https://yro.slashdot.org/story/26/12/10/2333224/jensen-huang-pledges-to-remake-chip-business-to-prevent-smuggling?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-11T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
   "title": "GitHub Sponsors Bug Mistook Donations For Processing Fees For Over Two Years",
   "link": "https://news.slashdot.org/story/26/12/10/2138228/github-sponsors-bug-mistook-donations-for-processing-fees-for-over-two-years?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-10T23:00:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Turn usage signals into answers with Computer, by DevRev, in Genie One",
+  "link": "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
   "published": "2026-12-10T23:00:00"
  },
  {
@@ -364,6 +420,13 @@
   "published": "2026-12-10T11:51:53"
  },
  {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Surface and govern cloud secrets with Unity Catalog",
+  "link": "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog",
+  "published": "2026-12-10T11:44:31"
+ },
+ {
   "blog_name": "Kotlin",
   "blog_url": "https://blog.jetbrains.com/kotlin/",
   "title": "Messaging in Microservices: A Beginner’s Guide to Apache Kafka",
@@ -446,6 +509,13 @@
   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
   "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
   "published": "2026-12-10T05:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "GitHub SHA-256 repositories are now supported on Vercel",
+  "link": "https://vercel.com/changelog/github-sha-256-repositories-are-now-supported-on-vercel",
+  "published": "2026-12-10T04:48:00"
  },
  {
   "blog_name": "Snyk",
@@ -627,6 +697,13 @@
   "blog_url": "https://www.datadoghq.com/blog/engineering/",
   "title": "Managing your post-quantum cryptography transition",
   "link": "https://www.datadoghq.com/blog/pqc-transition/",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Pulumi",
+  "blog_url": "https://www.pulumi.com/blog/",
+  "title": "Pulumi statement on post-quantum cryptography guidance",
+  "link": "https://www.pulumi.com/blog/pulumi-statement-on-post-quantum-cryptography-guidance/",
   "published": "2026-12-10T00:00:00"
  },
  {
@@ -886,6 +963,13 @@
   "blog_url": "https://blog.docker.com/",
   "title": "Ito.ai is Joining Docker",
   "link": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
+  "published": "2026-12-09T15:00:00"
+ },
+ {
+  "blog_name": "Raymond Chen",
+  "blog_url": "https://blogs.msdn.microsoft.com/oldnewthing/",
+  "title": "Why was the undefined opcode fault defined as a fault rather than a trap?",
+  "link": "https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/",
   "published": "2026-12-09T15:00:00"
  },
  {
@@ -49138,6 +49222,13 @@
   "title": "Prioritizing What Matters: Bringing CVE Intelligence to Splunk",
   "link": "https://jerrygamblin.com/2026/04/18/prioritizing-what-matters-bringing-cve-intelligence-to-splunk/",
   "published": "2026-04-18T23:50:46"
+ },
+ {
+  "blog_name": "Marcelo Rinesi",
+  "blog_url": "https://blog.rinesi.com/",
+  "title": "Industrial Secrets",
+  "link": "https://blog.rinesi.com/2026/04/industrial-secrets",
+  "published": "2026-04-18T03:00:00"
  },
  {
   "blog_name": "Matthew Green",
