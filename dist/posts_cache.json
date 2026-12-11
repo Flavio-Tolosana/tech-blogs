@@ -1,5 +1,33 @@
 [
  {
+  "blog_name": "Google DeepMind",
+  "blog_url": "https://deepmind.google/discover/blog/",
+  "title": "Easing power grid congestion",
+  "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "published": "2026-12-11T14:59:34"
+ },
+ {
+  "blog_name": "Hayden James",
+  "blog_url": "https://haydenjames.io/",
+  "title": "Linux Troubleshooting: These 4 Steps Will Fix 99% of Errors",
+  "link": "https://linuxblog.io/linux-troubleshooting-4-steps/",
+  "published": "2026-12-11T14:15:58"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "Derek Henry: Connecting the Physical and Digital Through Design",
+  "link": "https://tympanus.net/codrops/2026/12/11/derek-henry/",
+  "published": "2026-12-11T14:02:20"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Build JBoss EAP 8 in disconnected environments",
+  "link": "https://developers.redhat.com/articles/2026/12/11/build-jboss-eap-8-disconnected-environments",
+  "published": "2026-12-11T14:01:39"
+ },
+ {
   "blog_name": "HashiCorp",
   "blog_url": "https://www.hashicorp.com/blog/",
   "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
@@ -7,11 +35,116 @@
   "published": "2026-12-11T14:00:00"
  },
  {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+  "link": "https://blog.cloudflare.com/open-sourcing-infire/",
+  "published": "2026-12-11T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Google's New AI Image Tool Can Edit One Object at a Time",
+  "link": "https://realpython.com/ai-news-weekly-2026-12-11/",
+  "published": "2026-12-11T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Packagist Imports GitHub Security Advisories",
+  "link": "https://laravel-news.com/packagist-github-security-advisories?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-11T14:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "clickhousectl 1.0: rethinking how agents get cloud access",
+  "link": "https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation",
+  "published": "2026-12-11T13:30:27"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "ReedMe: What Vibe-Coding a Bagpipe Tuning App Taught Me About UX",
+  "link": "https://spin.atomicobject.com/vibe-coding-ux-bagpipe-app/",
+  "published": "2026-12-11T13:00:25"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "5 agentic workflow ideas from the people behind Hostinger products",
+  "link": "https://www.hostinger.com/blog/agentic-workflow-ideas-for-devs/",
+  "published": "2026-12-11T12:38:17"
+ },
+ {
+  "blog_name": "SeveralNines",
+  "blog_url": "https://severalnines.com/database-blog",
+  "title": "Introducing ClusterControl 2.5.1: more control across your database fleet",
+  "link": "https://severalnines.com/blog/clustercontrol-2-5-1-database-fleet-operations/",
+  "published": "2026-12-11T12:02:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "The Real Python Podcast – Episode #322: Setting Up Python Projects for Agentic Coding and Refactoring",
+  "link": "https://realpython.com/podcasts/rpp/322/",
+  "published": "2026-12-11T12:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: PyCharm for Productive Python Development (Guide)",
+  "link": "https://realpython.com/quizzes/pycharm-guide/",
+  "published": "2026-12-11T12:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Linear Regression in Python",
+  "link": "https://realpython.com/quizzes/linear-regression-in-python/",
+  "published": "2026-12-11T12:00:00"
+ },
+ {
+  "blog_name": "Blender",
+  "blog_url": "https://code.blender.org/",
+  "title": "Material Lighting Nodes: Taking Control of Light in EEVEE",
+  "link": "https://code.blender.org/2026/12/material-lighting-nodes-eevee/",
+  "published": "2026-12-11T11:24:41"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Cloudflare To Ditch Belgian DNS Service Rather Than Play Copyright Cop",
+  "link": "https://tech.slashdot.org/story/26/12/10/2346241/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-11T11:00:00"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Turning watts into tokens without melting the rack",
+  "link": "https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/",
+  "published": "2026-12-11T08:40:00"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "AI helps us work faster, but who is accountable for the results?",
+  "link": "https://www.hostinger.com/blog/ai-helps-us-work-faster/",
+  "published": "2026-12-11T07:31:32"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Putin Wants To Convert Arctic Coal Mines Into Underground Data Centers With US",
   "link": "https://news.slashdot.org/story/26/12/10/2357232/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-11T07:00:00"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "Error'd: It's Beginning to Look A Lot Like a WTF",
+  "link": "https://thedailywtf.com/articles/it-s-beginning-to-look-a-lot-like-a-wtf",
+  "published": "2026-12-11T06:30:00"
  },
  {
   "blog_name": "Slashdot",
@@ -53,6 +186,48 @@
   "blog_url": "https://slashdot.org/",
   "title": "Jensen Huang Pledges to Remake Chip Business to Prevent Smuggling",
   "link": "https://yro.slashdot.org/story/26/12/10/2333224/jensen-huang-pledges-to-remake-chip-business-to-prevent-smuggling?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-11T00:00:00"
+ },
+ {
+  "blog_name": "Trivago",
+  "blog_url": "http://tech.trivago.com/",
+  "title": "Your CI Pipeline Is the Speed Limit for AI Agents",
+  "link": "https://tech.trivago.com/post/2026-05-12-turning-build-time-into-flow-time/",
+  "published": "2026-12-11T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "I See Dead Apps",
+  "link": "https://www.codenameone.com/blog/i-see-dead-apps/",
+  "published": "2026-12-11T00:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "link": "https://huggingface.co/blog/training-swarms-part-2",
+  "published": "2026-12-11T00:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "link": "https://huggingface.co/blog/hf-s3ream",
+  "published": "2026-12-11T00:00:00"
+ },
+ {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "X-Act Relevant Search: A tool for understanding technical maturity",
+  "link": "https://www.thoughtworks.com/insights/blog/technology-strategy/x-act-relevant-search-a-tool-for-understanding-technical-maturity",
+  "published": "2026-12-11T00:00:00"
+ },
+ {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "From calling tools to writing scripts: MCP Code Mode over an SDK",
+  "link": "https://www.thoughtworks.com/insights/blog/generative-ai/from-calling-tools-to-writing-scripts--mcp-code-mode-over-an-sdk",
   "published": "2026-12-11T00:00:00"
  },
  {
@@ -326,6 +501,13 @@
   "blog_url": "https://openai.com/news/",
   "title": "Honoring human rights defenders",
   "link": "https://openai.com/index/honoring-human-rights-defenders",
+  "published": "2026-12-10T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Your Guide to the CPython Source Code",
+  "link": "https://realpython.com/cpython-source-code-guide/",
   "published": "2026-12-10T14:00:00"
  },
  {
