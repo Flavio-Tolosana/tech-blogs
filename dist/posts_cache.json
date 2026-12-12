@@ -1,5 +1,40 @@
 [
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "AI-powered Cyberattacks Can Be Disrupted with Tetris, Pong, and NetHack",
+  "link": "https://games.slashdot.org/story/26/12/12/2127227/ai-powered-cyberattacks-can-be-disrupted-with-tetris-pong-and-nethack?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-12T21:29:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "What are the Odds Jensen Huang Leaves Nvidia?",
+  "link": "https://yro.slashdot.org/story/26/12/12/206203/what-are-the-odds-jensen-huang-leaves-nvidia?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-12T20:07:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Since 'AI-First' Promise, Duolingo Stock Plummets 68%.  Investors Sue.",
+  "link": "https://tech.slashdot.org/story/26/12/12/0554208/since-ai-first-promise-duolingo-stock-plummets-68-investors-sue?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-12T19:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Amazon Begins Testing Four-legged Delivery Robots In Austin, Texas",
+  "link": "https://slashdot.org/story/26/12/12/0341211/amazon-begins-testing-four-legged-delivery-robots-in-austin-texas?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-12T18:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Trump Orders US Agencies to Use AI For Cyber Defense",
+  "link": "https://yro.slashdot.org/story/26/12/12/0248239/trump-orders-us-agencies-to-use-ai-for-cyber-defense?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-12T17:00:00"
+ },
+ {
   "blog_name": "Real Python",
   "blog_url": "https://realpython.com/blog/",
   "title": "Playing and Recording Sound in Python",
@@ -84,6 +119,20 @@
   "published": "2026-12-12T00:00:00"
  },
  {
+  "blog_name": "Armin Ronacher",
+  "blog_url": "http://lucumr.pocoo.org/",
+  "title": "Debugging Routers",
+  "link": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+  "published": "2026-12-12T00:00:00"
+ },
+ {
+  "blog_name": "Swizec Teller",
+  "blog_url": "https://swizec.com/blog/",
+  "title": "Vibe coding is the new spreadsheet",
+  "link": "https://swizec.com/blog/vibe-coding-is-the-new-spreadsheet",
+  "published": "2026-12-12T00:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Discord Rolls Out Rust-Based Client With Lower RAM and CPU Usage",
@@ -103,6 +152,13 @@
   "title": "Rise of US Delivery Drones Spurs Record Noise Complaints, DIY Flight Trackers",
   "link": "https://news.slashdot.org/story/26/12/11/2020214/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-11T22:00:00"
+ },
+ {
+  "blog_name": "DigitalOcean",
+  "blog_url": "https://blog.digitalocean.com/tag/engineering/",
+  "title": "Patching Kubernetes Without a Release: How DigitalOcean Closed CVE-2026-124275 Before Disclosure",
+  "link": "https://www.digitalocean.com/blog/patching-kubernetes-without-release",
+  "published": "2026-12-11T21:08:43"
  },
  {
   "blog_name": "Databricks",
@@ -550,6 +606,13 @@
   "blog_url": "https://www.datadoghq.com/blog/engineering/",
   "title": "Route relevant CrowdStrike FDR data to your SIEM with Datadog Observability Pipelines",
   "link": "https://www.datadoghq.com/blog/observability-pipelines-crowdstrike-fdr/",
+  "published": "2026-12-11T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "Your AI Agent Can Make the Call – Twilio Makes Sure it’s Picked Up",
+  "link": "https://www.twilio.com/en-us/blog/developers/ai-agents-that-call-businesses",
   "published": "2026-12-11T00:00:00"
  },
  {
