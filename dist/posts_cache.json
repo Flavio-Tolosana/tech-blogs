@@ -1,5 +1,68 @@
 [
  {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Playing and Recording Sound in Python",
+  "link": "https://realpython.com/playing-and-recording-sound-python/",
+  "published": "2026-12-12T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "np.linspace(): Create Evenly or Non-Evenly Spaced Arrays",
+  "link": "https://realpython.com/np-linspace-numpy/",
+  "published": "2026-12-12T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "A Beginner's Guide to the Python time Module",
+  "link": "https://realpython.com/python-time-module/",
+  "published": "2026-12-12T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "How to Get the Most Out of PyCon US",
+  "link": "https://realpython.com/pycon-guide/",
+  "published": "2026-12-12T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Unicode & Character Encodings in Python: A Painless Guide",
+  "link": "https://realpython.com/python-encodings-guide/",
+  "published": "2026-12-12T14:00:00"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "What Servant Leadership Is… and What It Isn’t",
+  "link": "https://spin.atomicobject.com/servant-leadership-software-teams/",
+  "published": "2026-12-12T13:00:10"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Fusion Reactor In China Sets Plasma Stability Record of 3 Hours",
+  "link": "https://hardware.slashdot.org/story/26/12/12/026219/fusion-reactor-in-china-sets-plasma-stability-record-of-3-hours?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-12T11:00:00"
+ },
+ {
+  "blog_name": "Hayden James",
+  "blog_url": "https://haydenjames.io/",
+  "title": "Linux Log Files: Guide to Reading, Searching, and Managing Logs",
+  "link": "https://linuxblog.io/linux-log-files-guide/",
+  "published": "2026-12-12T08:59:43"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Voyager 1 Is Sending Data Back to Earth Again",
+  "link": "https://science.slashdot.org/story/26/12/11/1729249/voyager-1-is-sending-data-back-to-earth-again?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-12T07:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Mosquitoes More Attracted To 'Less Responsible' People At Festivals",
