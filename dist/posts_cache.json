@@ -1,5 +1,33 @@
 [
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Mosquitoes More Attracted To 'Less Responsible' People At Festivals",
+  "link": "https://science.slashdot.org/story/26/12/12/0157228/mosquitoes-more-attracted-to-less-responsible-people-at-festivals?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-12T03:30:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Mail, Chat, an AI Assistant and a Whole Social Network for Your App",
+  "link": "https://www.codenameone.com/blog/mail-chat-and-ai-in-one-api/",
+  "published": "2026-12-12T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Maryland Declares Emergency Amid Cyberattack On Unemployment Systems",
+  "link": "https://yro.slashdot.org/story/26/12/11/2313208/maryland-declares-emergency-amid-cyberattack-on-unemployment-systems?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-12T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Discord Rolls Out Rust-Based Client With Lower RAM and CPU Usage",
+  "link": "https://games.slashdot.org/story/26/12/11/2258242/discord-rolls-out-rust-based-client-with-lower-ram-and-cpu-usage?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-11T23:00:00"
+ },
+ {
   "blog_name": "NVIDIA Developer",
   "blog_url": "https://developer.nvidia.com/blog/",
   "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
@@ -1124,6 +1152,13 @@
   "blog_url": "https://www.pulumi.com/blog/",
   "title": "Pulumi statement on post-quantum cryptography guidance",
   "link": "https://www.pulumi.com/blog/pulumi-statement-on-post-quantum-cryptography-guidance/",
+  "published": "2026-12-10T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "Using OpenClaw to Dial a Twilio Number",
+  "link": "https://www.twilio.com/en-us/blog/developers/tutorials/integrations/openclaw-agent-twilio-phone-number",
   "published": "2026-12-10T00:00:00"
  },
  {
