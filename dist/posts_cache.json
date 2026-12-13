@@ -1,5 +1,68 @@
 [
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Amid Encryption Fears, America Announces New Export Restrictions on Quantum-Related Tech",
+  "link": "https://it.slashdot.org/story/26/12/13/2239233/amid-encryption-fears-america-announces-new-export-restrictions-on-quantum-related-tech?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-13T22:42:00"
+ },
+ {
+  "blog_name": "Simon Willison",
+  "blog_url": "http://simonwillison.net/",
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "published": "2026-12-13T22:16:51"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "US Senator Says Google is Forcing AI Products On School, Urges Monopoly Investigation",
+  "link": "https://news.slashdot.org/story/26/12/13/2123219/us-senator-says-google-is-forcing-ai-products-on-school-urges-monopoly-investigation?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-13T21:26:00"
+ },
+ {
+  "blog_name": "Hayden James",
+  "blog_url": "https://haydenjames.io/",
+  "title": "Linux benchmark scripts and tools",
+  "link": "https://linuxblog.io/linux-benchmark-scripts-tools/",
+  "published": "2026-12-13T20:21:54"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Firefox 162 Is Out, Fulfills a 13-year-old Feature Request",
+  "link": "https://news.slashdot.org/story/26/12/13/1949217/firefox-162-is-out-fulfills-a-13-year-old-feature-request?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-13T19:52:00"
+ },
+ {
+  "blog_name": "Dereuromark",
+  "blog_url": "http://www.dereuromark.de/",
+  "title": "Carve 0.2: The evolution in modern markup continues",
+  "link": "https://www.dereuromark.de/2026/12/13/carve-0-2-the-evolution-in-modern-markup-continues/",
+  "published": "2026-12-13T17:58:28"
+ },
+ {
+  "blog_name": "Jeffrey Zeldman",
+  "blog_url": "https://zeldman.com/",
+  "title": "The Tears of my Tracks",
+  "link": "https://zeldman.com/2026/12/13/the-tears-of-my-tracks/",
+  "published": "2026-12-13T16:59:02"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "France Plans to Build 14 New Nuclear Reactors",
+  "link": "https://hardware.slashdot.org/story/26/12/13/0340205/france-plans-to-build-14-new-nuclear-reactors?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-13T16:34:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Android Auto Begins Rolling Out New Look, Light Theme (with Toggle)",
+  "link": "https://tech.slashdot.org/story/26/12/13/0941227/android-auto-begins-rolling-out-new-look-light-theme-with-toggle?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-13T15:34:00"
+ },
+ {
   "blog_name": "Real Python",
   "blog_url": "https://realpython.com/blog/",
   "title": "NumPy arange(): How to Use np.arange()",
@@ -95,6 +158,41 @@
   "blog_url": "http://www.codenameone.com/blog.html",
   "title": "Your Settings Screen From One Annotated Class",
   "link": "https://www.codenameone.com/blog/settings-screen-from-one-class/",
+  "published": "2026-12-13T00:00:00"
+ },
+ {
+  "blog_name": "Armin Ronacher",
+  "blog_url": "http://lucumr.pocoo.org/",
+  "title": "A Language For Nobody",
+  "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+  "published": "2026-12-13T00:00:00"
+ },
+ {
+  "blog_name": "Daniel Doubrovkine (dB.)",
+  "blog_url": "http://code.dblock.org/",
+  "title": "Sharing a Database (or Two) Between GitHub Actions Job Runs",
+  "link": "https://code.dblock.org/2026/12/13/sharing-a-database-between-github-actions-job-runs.html",
+  "published": "2026-12-13T00:00:00"
+ },
+ {
+  "blog_name": "Josh Sherman",
+  "blog_url": "https://joshtronic.com/",
+  "title": "Pedantic on Purpose",
+  "link": "https://joshtronic.com/2026/12/13/pedantic-on-purpose/",
+  "published": "2026-12-13T00:00:00"
+ },
+ {
+  "blog_name": "Nicolas Fränkel",
+  "blog_url": "https://blog.frankel.ch/",
+  "title": "My AI-guardrails for JVM projects",
+  "link": "https://blog.frankel.ch/ai-guardrails-jvm-projects/",
+  "published": "2026-12-13T00:00:00"
+ },
+ {
+  "blog_name": "Teleport",
+  "blog_url": "https://goteleport.com/blog/",
+  "title": "Formal Methods in Practice: Catching a Concurrency Bug with P",
+  "link": "https://goteleport.com/blog/verifying-program-correctness/",
   "published": "2026-12-13T00:00:00"
  },
  {
@@ -725,6 +823,13 @@
   "blog_url": "https://www.twilio.com/blog/",
   "title": "Your AI Agent Can Make the Call – Twilio Makes Sure it’s Picked Up",
   "link": "https://www.twilio.com/en-us/blog/developers/ai-agents-that-call-businesses",
+  "published": "2026-12-11T00:00:00"
+ },
+ {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "Beyond copilots: what it takes to run agents across the enterprise",
+  "link": "https://www.thoughtworks.com/insights/articles/beyond-copilots-what-it-takes-to-run-agents-across-the-enterprise",
   "published": "2026-12-11T00:00:00"
  },
  {
