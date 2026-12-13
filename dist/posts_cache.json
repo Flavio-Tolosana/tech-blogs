@@ -1,5 +1,47 @@
 [
  {
+  "blog_name": "Hayden James",
+  "blog_url": "https://haydenjames.io/",
+  "title": "Disable cron emails (solution)",
+  "link": "https://linuxblog.io/disable-cron-emails/",
+  "published": "2026-12-13T05:59:56"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Next Sites For America's AI Data Centers: Nuclear Waste Sites And 19 US Military Bases",
+  "link": "https://news.slashdot.org/story/26/12/13/0552239/next-sites-for-americas-ai-data-centers-nuclear-waste-sites-and-19-us-military-bases?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-13T05:56:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "A US 'Soft Nationalization' of AI Could Have Trouble with Security Clearances",
+  "link": "https://yro.slashdot.org/story/26/12/12/0830233/a-us-soft-nationalization-of-ai-could-have-trouble-with-security-clearances?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-13T03:38:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Artist Builds Vulnerable Web Site with 600M Fake Personal Records to Poison Data Leaks",
+  "link": "https://yro.slashdot.org/story/26/12/13/0039239/artist-builds-vulnerable-web-site-with-600m-fake-personal-records-to-poison-data-leaks?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-13T00:41:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Your Settings Screen From One Annotated Class",
+  "link": "https://www.codenameone.com/blog/settings-screen-from-one-class/",
+  "published": "2026-12-13T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Firing Harpoons on the Moon's Far Side Could Build a Giant Radio Telescope",
+  "link": "https://science.slashdot.org/story/26/12/12/2314224/firing-harpoons-on-the-moons-far-side-could-build-a-giant-radio-telescope?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-12T23:18:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "AI-powered Cyberattacks Can Be Disrupted with Tetris, Pong, and NetHack",
@@ -130,6 +172,13 @@
   "blog_url": "https://swizec.com/blog/",
   "title": "Vibe coding is the new spreadsheet",
   "link": "https://swizec.com/blog/vibe-coding-is-the-new-spreadsheet",
+  "published": "2026-12-12T00:00:00"
+ },
+ {
+  "blog_name": "Daniel Doubrovkine (dB.)",
+  "blog_url": "http://code.dblock.org/",
+  "title": "Eating the Backlog of a 15-Year-Old Jenkins Plugin",
+  "link": "https://code.dblock.org/2026/12/12/eating-the-backlog-of-a-15-year-old-jenkins-plugin.html",
   "published": "2026-12-12T00:00:00"
  },
  {
