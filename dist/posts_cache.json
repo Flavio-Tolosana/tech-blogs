@@ -2,6 +2,76 @@
  {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
+  "title": "Are The Bitcoin Faithful Losing Their Religion and Cashing Out?",
+  "link": "https://slashdot.org/story/26/12/14/0328244/are-the-bitcoin-faithful-losing-their-religion-and-cashing-out?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-14T05:34:00"
+ },
+ {
+  "blog_name": "Dave Cheney",
+  "blog_url": "https://dave.cheney.net/",
+  "title": "Avent of TinyGo: compiler, build thyself",
+  "link": "https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting",
+  "published": "2026-12-14T05:25:30"
+ },
+ {
+  "blog_name": "Kogan.com",
+  "blog_url": "https://devblog.kogan.com/",
+  "title": "Always Search For a Better Way",
+  "link": "https://devblog.kogan.com/blog/always-search-a-better-way",
+  "published": "2026-12-14T05:00:52"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "Big, dumb networking",
+  "link": "https://blog.apnic.net/2026/12/14/big-dumb-networking/",
+  "published": "2026-12-14T04:27:24"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Microsoft Has Broken Its Own Cloud Again - This Time Azure Storage, And a Dozen Downstream Services",
+  "link": "https://slashdot.org/story/26/12/14/0244215/microsoft-has-broken-its-own-cloud-again---this-time-azure-storage-and-a-dozen-downstream-services?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-14T02:46:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "KDE And GNOME Now Have Their Own Linux Distros. Should Ubuntu Be Worried?",
+  "link": "https://tech.slashdot.org/story/26/12/14/0135225/kde-and-gnome-now-have-their-own-linux-distros-should-ubuntu-be-worried?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-14T01:39:00"
+ },
+ {
+  "blog_name": "Hayden James",
+  "blog_url": "https://haydenjames.io/",
+  "title": "Linux Logical Volume Manager (LVM): Guide to Flexible Disk Management",
+  "link": "https://linuxblog.io/linux-logical-volume-manager-lvm-guide-disk-management/",
+  "published": "2026-12-14T00:05:00"
+ },
+ {
+  "blog_name": "Thoughtbot",
+  "blog_url": "https://robots.thoughtbot.com/",
+  "title": "Are AI agents changing the economics of software abstraction?",
+  "link": "https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Google Play Will Rank Apps by Memory. Here's What Changed in Your Build.",
+  "link": "https://www.codenameone.com/blog/google-play-memory-rules/",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
+  "link": "https://games.slashdot.org/story/26/12/13/2318232/gta-6-devs-explain-why-they-voted-against-rockstar-union-deal?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-13T23:42:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
   "title": "Amid Encryption Fears, America Announces New Export Restrictions on Quantum-Related Tech",
   "link": "https://it.slashdot.org/story/26/12/13/2239233/amid-encryption-fears-america-announces-new-export-restrictions-on-quantum-related-tech?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-13T22:42:00"
@@ -49866,6 +49936,13 @@
   "title": "Python Environments Extension for VS Code- April Update",
   "link": "https://devblogs.microsoft.com/python/python-in-visual-studio-code-april-2026-release/",
   "published": "2026-04-27T20:07:30"
+ },
+ {
+  "blog_name": "Marcelo Rinesi",
+  "blog_url": "https://blog.rinesi.com/",
+  "title": "POV",
+  "link": "https://blog.rinesi.com/2026/04/pov",
+  "published": "2026-04-26T03:00:00"
  },
  {
   "blog_name": "Chris Wellons",
