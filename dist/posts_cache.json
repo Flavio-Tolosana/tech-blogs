@@ -1,5 +1,229 @@
 [
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Logitech Harmony Cloud Outage Leaves TV Remotes Unusable For Days",
+  "link": "https://entertainment.slashdot.org/story/26/12/14/2042256/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-14T22:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+  "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "published": "2026-12-14T21:49:44"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "How to implement data retention policies with Auto-TTL",
+  "link": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
+  "published": "2026-12-14T21:45:00"
+ },
+ {
+  "blog_name": "Kevin Burke",
+  "blog_url": "https://kev.inburke.com/",
+  "title": "Time for Anthropic to build the tower",
+  "link": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+  "published": "2026-12-14T21:12:41"
+ },
+ {
+  "blog_name": "Amazon Science",
+  "blog_url": "https://www.amazon.science/",
+  "title": "Personalizing Seller Forum discussions for over a million sellers across five stores",
+  "link": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
+  "published": "2026-12-14T21:03:38"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "'The Lord of the Rings: The Hunt For Gollum' Trailer Shows First Footage",
+  "link": "https://entertainment.slashdot.org/story/26/12/14/2052219/the-lord-of-the-rings-the-hunt-for-gollum-trailer-shows-first-footage?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-14T21:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+  "link": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+  "published": "2026-12-14T20:02:11"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "OpenAI's 'Skydive' Feature Lets Users Control a Computer By Talking To It",
+  "link": "https://slashdot.org/story/26/12/14/1958229/openais-skydive-feature-lets-users-control-a-computer-by-talking-to-it?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-14T20:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+  "link": "https://openai.com/index/norad-tracks-santa-2026",
+  "published": "2026-12-14T20:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "CEO John Ternus Insists Apple Isn't Passive On AI",
+  "link": "https://apple.slashdot.org/story/26/12/14/1715252/ceo-john-ternus-insists-apple-isnt-passive-on-ai?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-14T19:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+  "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+  "published": "2026-12-14T18:44:07"
+ },
+ {
+  "blog_name": "Amazon Science",
+  "blog_url": "https://www.amazon.science/",
+  "title": "Proving the robustness of AWS Aurora&#8217;s data distribution protocol in Lean 4",
+  "link": "https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4",
+  "published": "2026-12-14T18:11:39"
+ },
+ {
+  "blog_name": "Zendesk",
+  "blog_url": "https://medium.com/zendesk-engineering",
+  "title": "Governing AI Agents with Cross-App Access",
+  "link": "https://zendesk.engineering/governing-ai-agents-with-cross-app-access-2eca0a161631?source=rss----a88376ea904a---4",
+  "published": "2026-12-14T18:06:01"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Inside Meta's Secretive Book-Scanning Initiative, 'Project Vellum'",
+  "link": "https://news.slashdot.org/story/26/12/14/1653214/inside-metas-secretive-book-scanning-initiative-project-vellum?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-14T18:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Meet Skydive",
+  "link": "https://openai.com/index/meet-skydive",
+  "published": "2026-12-14T18:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Is insurance the answer?",
+  "link": "https://openai.com/index/is-insurance-the-answer",
+  "published": "2026-12-14T18:00:00"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+  "link": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+  "published": "2026-12-14T18:00:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks",
+  "link": "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks",
+  "published": "2026-12-14T17:30:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel Agent can now clean up Vercel Flags",
+  "link": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+  "published": "2026-12-14T17:18:00"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+  "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+  "published": "2026-12-14T17:16:25"
+ },
+ {
+  "blog_name": "Nvidia",
+  "blog_url": "https://blogs.nvidia.com/",
+  "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+  "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+  "published": "2026-12-14T17:00:57"
+ },
+ {
+  "blog_name": "Facebook",
+  "blog_url": "https://code.facebook.com/posts/",
+  "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+  "link": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+  "published": "2026-12-14T17:00:41"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+  "link": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+  "published": "2026-12-14T17:00:00"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+  "link": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+  "published": "2026-12-14T17:00:00"
+ },
+ {
+  "blog_name": "Facebook",
+  "blog_url": "https://code.facebook.com/posts/",
+  "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+  "link": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+  "published": "2026-12-14T16:59:59"
+ },
+ {
+  "blog_name": "Microsoft Edge",
+  "blog_url": "https://blogs.windows.com/msedgedev/",
+  "title": "More control for developers over focus, media, and performance in complex web apps",
+  "link": "https://blogs.windows.com/msedgedev/2026/12/14/more-control-for-developers-over-focus-media-and-performance-in-complex-web-apps/",
+  "published": "2026-12-14T16:36:37"
+ },
+ {
+  "blog_name": "AWS",
+  "blog_url": "https://aws.amazon.com/blogs/aws/",
+  "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+  "link": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+  "published": "2026-12-14T16:30:02"
+ },
+ {
+  "blog_name": "Kotlin",
+  "blog_url": "https://blog.jetbrains.com/kotlin/",
+  "title": "Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support",
+  "link": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/",
+  "published": "2026-12-14T16:18:54"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni",
+  "link": "https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/",
+  "published": "2026-12-14T16:04:08"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "Du Software Craftsmanship à l’artisanat logiciel augmenté",
+  "link": "https://blog.octo.com/du-software-craftsmanship-a-lartisanat-logiciel-augmente",
+  "published": "2026-12-14T15:48:10"
+ },
+ {
+  "blog_name": "Lyft",
+  "blog_url": "https://eng.lyft.com/",
+  "title": "Meet the Builder: Introducing the Applied Scientist Role at Lyft Data Science",
+  "link": "https://eng.lyft.com/meet-the-builder-introducing-the-applied-scientist-role-at-lyft-data-science-75ff9f136024?source=rss----25cd379abb8---4",
+  "published": "2026-12-14T15:43:16"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "Why you should rent a GPU for AI, according to the numbers",
+  "link": "https://www.hostinger.com/blog/should-you-rent-or-buy-a-gpu/",
+  "published": "2026-12-14T15:02:54"
+ },
+ {
   "blog_name": "Tailscale",
   "blog_url": "https://tailscale.com/blog",
   "title": "The AI that logged in as me",
@@ -119,6 +343,13 @@
   "published": "2026-12-14T13:00:06"
  },
  {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Test connections from Secure Compute networks",
+  "link": "https://vercel.com/changelog/test-connections-from-secure-compute-networks",
+  "published": "2026-12-14T13:00:00"
+ },
+ {
   "blog_name": "Nubank",
   "blog_url": "https://building.nubank.com/",
   "title": "Writing code was never the bottleneck: The AI productivity paradox",
@@ -131,6 +362,20 @@
   "title": "Anthropic CEO Dario Amodei Says 'We Don't Know How' AI Models Work, But Believes It's Safer Than Predicted",
   "link": "https://slashdot.org/story/26/12/14/0657203/anthropic-ceo-dario-amodei-says-we-dont-know-how-ai-models-work-but-believes-its-safer-than-predicted?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-14T12:34:00"
+ },
+ {
+  "blog_name": "Thomas Young",
+  "blog_url": "http://upcoder.com",
+  "title": "The Oldest Digital Signature",
+  "link": "https://upcoder.com/23/the-oldest-digital-signature",
+  "published": "2026-12-14T12:22:31"
+ },
+ {
+  "blog_name": "SurveyMonkey",
+  "blog_url": "https://engineering.surveymonkey.com/",
+  "title": "New at SurveyMonkey: Surveys in Gemini Enterprise, UKG Pro integration, and LaunchPad crosstabs",
+  "link": "https://www.surveymonkey.com/curiosity/whats-new-gemini-ukg-launchpad/?ut_source=rss",
+  "published": "2026-12-14T12:09:52"
  },
  {
   "blog_name": "Semaphore Engineering",
@@ -154,6 +399,13 @@
   "published": "2026-12-14T09:00:04"
  },
  {
+  "blog_name": "Berkeley AI Research (BAIR)",
+  "blog_url": "https://bair.berkeley.edu/blog/",
+  "title": "BAIR at CDC 2026",
+  "link": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+  "published": "2026-12-14T09:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Big Outage Disrupts Instagram, Facebook And WhatsApp",
@@ -166,6 +418,20 @@
   "title": "How to Turn Agents into UI Experts with Chromatic",
   "link": "https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/",
   "published": "2026-12-14T08:31:46"
+ },
+ {
+  "blog_name": "NSHipster",
+  "blog_url": "http://nshipster.com/",
+  "title": "Post-Quantum Cryptography on Apple Platforms",
+  "link": "https://nshipster.com/post-quantum-cryptography-on-apple-platforms",
+  "published": "2026-12-14T08:00:00"
+ },
+ {
+  "blog_name": "Berkeley AI Research (BAIR)",
+  "blog_url": "https://bair.berkeley.edu/blog/",
+  "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+  "link": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+  "published": "2026-12-14T08:00:00"
  },
  {
   "blog_name": "The Daily WTF",
@@ -256,6 +522,69 @@
   "blog_url": "https://www.datadoghq.com/blog/engineering/",
   "title": "Scaling API security findings with streaming and bounded memory",
   "link": "https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "Discord",
+  "blog_url": "https://blog.discordapp.com/",
+  "title": "Discord Patch Notes: December 14, 2026",
+  "link": "https://discord.com/blog/discord-patch-notes-december-14-2026",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "MapTiler",
+  "blog_url": "https://www.maptiler.com/blog/",
+  "title": "MapTiler Routing Now Available!",
+  "link": "https://www.maptiler.com/news/2026/12/maptiler-routing-now-available",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "Stripe",
+  "blog_url": "https://stripe.com/blog",
+  "title": "Expanding Stripe Radar to protect AI companies from token abuse",
+  "link": "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "Jonathan Snook",
+  "blog_url": "https://snook.ca/",
+  "title": "A Whole Bunch of Good Songs",
+  "link": "https://snook.ca/everything/a-whole-bunch-of-good-songs/",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "DeepSeek V4.1 Flash 1214 now available on AI Gateway",
+  "link": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "Elastic",
+  "blog_url": "https://www.elastic.co/blog/category/engineering",
+  "title": "A quiet SIEM isn't a healthy SIEM: See what’s missing with Elastic",
+  "link": "https://www.elastic.co/blog/observability-for-SIEM",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "Go",
+  "blog_url": "https://blog.golang.org/",
+  "title": "Go Contributions in the LLM Era",
+  "link": "https://go.dev/blog/llm-era",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Design durable AI agents that survive retries and failures",
+  "link": "https://www.datadoghq.com/blog/durable-ai-agents/",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+  "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
   "published": "2026-12-14T00:00:00"
  },
  {
@@ -378,11 +707,25 @@
   "published": "2026-12-13T12:34:00"
  },
  {
+  "blog_name": "Berkeley AI Research (BAIR)",
+  "blog_url": "https://bair.berkeley.edu/blog/",
+  "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+  "link": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+  "published": "2026-12-13T09:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Time's 'Person of the Year' Journalist Criticized, with Choice of AI CEO Called 'Weird'",
   "link": "https://news.slashdot.org/story/26/12/13/0857202/times-person-of-the-year-journalist-criticized-with-choice-of-ai-ceo-called-weird?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-13T08:58:00"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python datetime fold: Resolving ambiguous times at DST fall back",
+  "link": "https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/",
+  "published": "2026-12-13T07:00:00"
  },
  {
   "blog_name": "Hayden James",
@@ -418,6 +761,13 @@
   "title": "Artist Builds Vulnerable Web Site with 600M Fake Personal Records to Poison Data Leaks",
   "link": "https://yro.slashdot.org/story/26/12/13/0039239/artist-builds-vulnerable-web-site-with-600m-fake-personal-records-to-poison-data-leaks?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-13T00:41:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "Is it over for generic observability UIs?",
+  "link": "https://clickhouse.com/blog/is-it-over-for-generic-observability-uis",
+  "published": "2026-12-13T00:15:00"
  },
  {
   "blog_name": "CodeName One",
@@ -459,6 +809,13 @@
   "blog_url": "https://goteleport.com/blog/",
   "title": "Formal Methods in Practice: Catching a Concurrency Bug with P",
   "link": "https://goteleport.com/blog/verifying-program-correctness/",
+  "published": "2026-12-13T00:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "Is the observability UI dead? A conversation with Kelsey Hightower",
+  "link": "https://clickhouse.com/blog/is-the-observability-ui-dead-kelsey-hightower",
   "published": "2026-12-13T00:00:00"
  },
  {
@@ -564,6 +921,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "Voyager 1 Is Sending Data Back to Earth Again",
   "link": "https://science.slashdot.org/story/26/12/11/1729249/voyager-1-is-sending-data-back-to-earth-again?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-12T07:00:00"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python datetime astimezone: Naive datetimes assume local time",
+  "link": "https://lernerpython.com/2026/12/12/python-datetime-astimezone-naive-datetimes-assume-local-time/",
   "published": "2026-12-12T07:00:00"
  },
  {
