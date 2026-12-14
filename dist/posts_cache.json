@@ -1,5 +1,180 @@
 [
  {
+  "blog_name": "Tailscale",
+  "blog_url": "https://tailscale.com/blog",
+  "title": "The AI that logged in as me",
+  "link": "https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy",
+  "published": "2026-12-14T15:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "ClickHouse raises $500 million series E led by Goldman Sachs to unify the enterprise data stack for the agentic AI era",
+  "link": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e",
+  "published": "2026-12-14T14:29:52"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "If You Speak Design: Adam Perlis on Building Alone, Listening First and the Designer’s Advantage",
+  "link": "https://tympanus.net/codrops/2026/12/14/adam-perlis-if-you-speak-design/",
+  "published": "2026-12-14T14:14:54"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Fleet-wide automation: Deploy Red Hat Ansible Automation Platform with Red Hat Advanced Cluster Management for Kubernetes governance",
+  "link": "https://developers.redhat.com/articles/2026/12/14/deploying-red-hat-ansible-automation-platform-at-scale-with-governance",
+  "published": "2026-12-14T14:02:00"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Windows virtio-blk performance improvements in Red Hat OpenShift Virtualization",
+  "link": "https://developers.redhat.com/articles/2026/12/14/windows-virtio-blk-performance-improvements-in-openshift-virtualization",
+  "published": "2026-12-14T14:01:58"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Programmable Flow Protection is now generally available",
+  "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+  "published": "2026-12-14T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Build an LLM RAG Chatbot With LangChain",
+  "link": "https://realpython.com/build-llm-rag-chatbot-with-langchain/",
+  "published": "2026-12-14T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Build an Asteroids Game With Python and Pygame",
+  "link": "https://realpython.com/asteroids-game-python/",
+  "published": "2026-12-14T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "First Steps With PySpark and Big Data Processing",
+  "link": "https://realpython.com/pyspark-intro/",
+  "published": "2026-12-14T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "PyCharm for Productive Python Development (Guide)",
+  "link": "https://realpython.com/pycharm-guide/",
+  "published": "2026-12-14T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "How to Implement a Python Stack",
+  "link": "https://realpython.com/how-to-implement-python-stack/",
+  "published": "2026-12-14T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Decide with Jev: Test AI Rules with Fakes and Real Examples",
+  "link": "https://laravel-news.com/decide-with-jev-test-ai-rules-with-fakes-and-real-examples?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-14T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Build a GitHub Release Watchlist with Laravel Rust",
+  "link": "https://laravel-news.com/laravel-rust-github-release-watchlist?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-14T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Laravel MCP 1.4.0 Adds Database-Backed Agent Skills",
+  "link": "https://laravel-news.com/laravel-mcp-1-4-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-14T14:00:00"
+ },
+ {
+  "blog_name": "Nordic APIs",
+  "blog_url": "https://nordicapis.com/blog/",
+  "title": "What’s New for Nordic APIs in 2027",
+  "link": "https://nordicapis.com/whats-new-for-nordic-apis-in-2027/",
+  "published": "2026-12-14T13:18:15"
+ },
+ {
+  "blog_name": "Kotlin",
+  "blog_url": "https://blog.jetbrains.com/kotlin/",
+  "title": "Compose Multiplatform Turns 5: Stories From the Team and the Community",
+  "link": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/",
+  "published": "2026-12-14T13:10:58"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "I’m Not Reading That: How to Stop Lobbing Slop Grenades at Your Team",
+  "link": "https://spin.atomicobject.com/im-not-reading-that/",
+  "published": "2026-12-14T13:00:06"
+ },
+ {
+  "blog_name": "Nubank",
+  "blog_url": "https://building.nubank.com/",
+  "title": "Writing code was never the bottleneck: The AI productivity paradox",
+  "link": "https://building.nu.com/writing-code-was-never-the-bottleneck-the-ai-productivity-paradox/",
+  "published": "2026-12-14T12:39:08"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Anthropic CEO Dario Amodei Says 'We Don't Know How' AI Models Work, But Believes It's Safer Than Predicted",
+  "link": "https://slashdot.org/story/26/12/14/0657203/anthropic-ceo-dario-amodei-says-we-dont-know-how-ai-models-work-but-believes-its-safer-than-predicted?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-14T12:34:00"
+ },
+ {
+  "blog_name": "Semaphore Engineering",
+  "blog_url": "http://semaphoreci.io/feed",
+  "title": "How AI Coding Agents Are Changing CI, and How to Keep It Fast and Affordable",
+  "link": "https://semaphore.io/blog/how-ai-coding-agents-are-changing-ci,-and-how-to-keep-it-fast-and-affordable",
+  "published": "2026-12-14T10:44:41"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "Hostinger weekly product updates: Week 50, 2026",
+  "link": "https://www.hostinger.com/blog/product-updates-week-50-2026/",
+  "published": "2026-12-14T10:03:45"
+ },
+ {
+  "blog_name": "Scrapinghub",
+  "blog_url": "https://blog.scrapinghub.com/",
+  "title": "Adult sites block the bots, yet stay easy to access",
+  "link": "https://www.zyte.com/blog/sowa-industry-adult/",
+  "published": "2026-12-14T09:00:04"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Big Outage Disrupts Instagram, Facebook And WhatsApp",
+  "link": "https://tech.slashdot.org/story/26/12/14/0726219/big-outage-disrupts-instagram-facebook-and-whatsapp?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-14T08:34:00"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "How to Turn Agents into UI Experts with Chromatic",
+  "link": "https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/",
+  "published": "2026-12-14T08:31:46"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "rm -rf employment",
+  "link": "https://thedailywtf.com/articles/rm-rf-employment",
+  "published": "2026-12-14T06:30:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Are The Bitcoin Faithful Losing Their Religion and Cashing Out?",
@@ -60,6 +235,27 @@
   "blog_url": "http://www.codenameone.com/blog.html",
   "title": "Google Play Will Rank Apps by Memory. Here's What Changed in Your Build.",
   "link": "https://www.codenameone.com/blog/google-play-memory-rules/",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "Auth0",
+  "blog_url": "https://auth0.com/blog/",
+  "title": "Authorization Just Got Easier with Auth0 Relationship Sync",
+  "link": "https://auth0.com/blog/auth0-relationship-sync-early-access/",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "Trivago",
+  "blog_url": "http://tech.trivago.com/",
+  "title": "The Web Performance Journey at trivago, Part 3: Rendering in the Right Place",
+  "link": "https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Scaling API security findings with streaming and bounded memory",
+  "link": "https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/",
   "published": "2026-12-14T00:00:00"
  },
  {
@@ -728,6 +924,13 @@
   "published": "2026-12-11T08:40:00"
  },
  {
+  "blog_name": "Scrapinghub",
+  "blog_url": "https://blog.scrapinghub.com/",
+  "title": "One prompt, 523 articles, then a scheduled spider: scraping the Zyte blog with Zyte Agent",
+  "link": "https://www.zyte.com/blog/scraping-zyte-blog-with-zyte-agent/",
+  "published": "2026-12-11T08:00:00"
+ },
+ {
   "blog_name": "Hostinger",
   "blog_url": "https://www.hostinger.com/blog/engineering/",
   "title": "AI helps us work faster, but who is accountable for the results?",
@@ -739,6 +942,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "Putin Wants To Convert Arctic Coal Mines Into Underground Data Centers With US",
   "link": "https://news.slashdot.org/story/26/12/10/2357232/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-11T07:00:00"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python timezone conversion: Using astimezone with zoneinfo",
+  "link": "https://lernerpython.com/2026/12/11/python-timezone-conversion-using-astimezone-with-zoneinfo/",
   "published": "2026-12-11T07:00:00"
  },
  {
@@ -1348,6 +1558,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "NASA's Mars Odyssey Orbiter Ends 25-Year Mission",
   "link": "https://science.slashdot.org/story/26/12/10/0449202/nasas-mars-odyssey-orbiter-ends-25-year-mission?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-10T07:00:00"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "List all time zones in Python with zoneinfo.available_timezones()",
+  "link": "https://lernerpython.com/2026/12/10/list-all-time-zones-in-python-with-zoneinfo-available-timezones/",
   "published": "2026-12-10T07:00:00"
  },
  {
