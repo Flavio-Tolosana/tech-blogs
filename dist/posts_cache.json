@@ -1,10 +1,192 @@
 [
  {
+  "blog_name": "Whatnot Engineering",
+  "blog_url": "https://medium.com/whatnot-engineering",
+  "title": "Modular Data Stacks: From Data Monolith to Data Mesh",
+  "link": "https://medium.com/whatnot-engineering/modular-data-stacks-from-data-monolith-to-data-mesh-11c060bb3d89?source=rss----162aeca881b0---4",
+  "published": "2026-12-15T14:31:02"
+ },
+ {
+  "blog_name": "Martin Fowler",
+  "blog_url": "https://martinfowler.com/",
+  "title": "Fragments: December 15",
+  "link": "https://martinfowler.com/fragments/2026-12-15.html",
+  "published": "2026-12-15T14:29:00"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Trace slow vLLM requests with OpenTelemetry and Jaeger",
+  "link": "https://developers.redhat.com/articles/2026/12/15/trace-slow-vllm-requests-opentelemetry-and-jaeger",
+  "published": "2026-12-15T14:02:19"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Manage the Red Hat OpenShift Virtualization 5 autopilot and prevent unplanned node reboots",
+  "link": "https://developers.redhat.com/articles/2026/12/15/manage-the-red-hat-openshift-virtualization-5-autopilot-and-prevent-unplanned-node-reboots",
+  "published": "2026-12-15T14:02:16"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Sentiment Analysis: First Steps With Python's NLTK Library",
+  "link": "https://realpython.com/python-nltk-sentiment-analysis/",
+  "published": "2026-12-15T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "OrderedDict vs dict in Python: The Right Tool for the Job",
+  "link": "https://realpython.com/python-ordereddict/",
+  "published": "2026-12-15T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "The k-Nearest Neighbors (kNN) Algorithm in Python",
+  "link": "https://realpython.com/knn-python/",
+  "published": "2026-12-15T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python Command-Line Arguments",
+  "link": "https://realpython.com/python-command-line-arguments/",
+  "published": "2026-12-15T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "DeepSeek V4.1 Flash 1214 Draws a Python Reading a Book",
+  "link": "https://realpython.com/ai-benchmark-deepseek-v4-1-flash-1214/",
+  "published": "2026-12-15T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Save GitHub Repos to Your Laravel Rust Watchlist (Part 2)",
+  "link": "https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-15T14:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Eight States Sue Trump Administration Over $1.1 Billion Deal To Cancel Offshore Wind Lease",
+  "link": "https://yro.slashdot.org/story/26/12/15/0354254/eight-states-sue-trump-administration-over-11-billion-deal-to-cancel-offshore-wind-lease?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-15T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Control How Laravel PHP Reports Queue Job Exceptions",
+  "link": "https://laravel-news.com/laravel-queue-job-exception-reporting?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-15T13:45:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Ask don’t wait: four ways organizations are putting Databricks Genie to work",
+  "link": "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
+  "published": "2026-12-15T13:20:00"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "Make CI Fail When Your OpenAPI Contract and Code Disagree",
+  "link": "https://spin.atomicobject.com/openapi-contract-testing/",
+  "published": "2026-12-15T13:00:26"
+ },
+ {
+  "blog_name": "Duolingo Engineering",
+  "blog_url": "https://blog.duolingo.com/",
+  "title": "Get dressed in English: Essential clothing vocabulary",
+  "link": "https://blog.duolingo.com/clothes-in-english/",
+  "published": "2026-12-15T13:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "Self-service AWS PrivateLink for ClickHouse Managed Postgres",
+  "link": "https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres",
+  "published": "2026-12-15T12:46:21"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "How to write better AI prompts: 6 lessons from Hostinger",
+  "link": "https://www.hostinger.com/blog/how-to-write-better-ai-prompts-6-lessons-from-hostinger/",
+  "published": "2026-12-15T12:20:40"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "'Star Trek' Captain Alex Kurtzman Leaving CBS Studios After 15 Years",
+  "link": "https://entertainment.slashdot.org/story/26/12/15/0331240/star-trek-captain-alex-kurtzman-leaving-cbs-studios-after-15-years?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-15T11:00:00"
+ },
+ {
+  "blog_name": "Scrapinghub",
+  "blog_url": "https://blog.scrapinghub.com/",
+  "title": "I put my Zyte Agent spiders on my iPhone home screen with Claude widgets",
+  "link": "https://www.zyte.com/blog/claude-widgets-zyte-agent-monitor-scrapy-spiders/",
+  "published": "2026-12-15T10:06:03"
+ },
+ {
   "blog_name": "Stack Overflow",
   "blog_url": "https://stackoverflow.blog/engineering/",
   "title": "Data is a civil liberties issue",
   "link": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
   "published": "2026-12-15T08:40:00"
+ },
+ {
+  "blog_name": "Nordic APIs",
+  "blog_url": "https://nordicapis.com/blog/",
+  "title": "Securing APIs for a New Type of Consumer: AI Agents",
+  "link": "https://nordicapis.com/securing-apis-for-a-new-type-of-consumer-ai-agents/",
+  "published": "2026-12-15T08:00:00"
+ },
+ {
+  "blog_name": "Scrapinghub",
+  "blog_url": "https://blog.scrapinghub.com/",
+  "title": "Five things I change in every AI-generated Scrapy spider",
+  "link": "https://www.zyte.com/blog/five-things-i-change-in-ai-generated-scrapy-spiders/",
+  "published": "2026-12-15T08:00:00"
+ },
+ {
+  "blog_name": "Scrapinghub",
+  "blog_url": "https://blog.scrapinghub.com/",
+  "title": "How to find a website's hidden API for web scraping",
+  "link": "https://www.zyte.com/blog/find-hidden-apis-web-scraping/",
+  "published": "2026-12-15T08:00:00"
+ },
+ {
+  "blog_name": "GoCardless",
+  "blog_url": "https://gocardless.com/blog/tagged/engineering/",
+  "title": "GoCardless and Tekton Billing partner to embed payments into telecoms and MSP billing",
+  "link": "https://gocardless.com/blog/gocardless-tekton-billing-partnership",
+  "published": "2026-12-15T07:25:09"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "The Looming Shortage of Astronaut Transportation Is No Longer Theoretical",
+  "link": "https://science.slashdot.org/story/26/12/15/0322243/the-looming-shortage-of-astronaut-transportation-is-no-longer-theoretical?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-15T07:00:00"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "CodeSOD: A True UI Library",
+  "link": "https://thedailywtf.com/articles/a-true-ui-library",
+  "published": "2026-12-15T06:30:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "link": "https://openai.com/index/enterprise-ai-in-2027",
+  "published": "2026-12-15T06:00:00"
  },
  {
   "blog_name": "APNIC",
@@ -19,6 +201,13 @@
   "title": "Trolls Exploit Xbox Moderation To Get Players Suspended Over GTA VI Achievement",
   "link": "https://games.slashdot.org/story/26/12/14/230212/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-15T03:30:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Building self-improving agents with Issue Detection powered by MLflow",
+  "link": "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow",
+  "published": "2026-12-15T01:27:51"
  },
  {
   "blog_name": "Slashdot",
@@ -53,6 +242,13 @@
   "blog_url": "https://www.thoughtworks.com/insights",
   "title": "What agents do when you're not looking",
   "link": "https://www.thoughtworks.com/insights/blog/generative-ai/what-agents-do-when-you-arent-looking",
+  "published": "2026-12-15T00:00:00"
+ },
+ {
+  "blog_name": "Carlos Becker",
+  "blog_url": "https://carlosbecker.com",
+  "title": "Verifying municipal laws with Lean",
+  "link": "https://carlosbecker.com/posts/lean-brlaw/",
   "published": "2026-12-15T00:00:00"
  },
  {
@@ -145,6 +341,13 @@
   "title": "CEO John Ternus Insists Apple Isn't Passive On AI",
   "link": "https://apple.slashdot.org/story/26/12/14/1715252/ceo-john-ternus-insists-apple-isnt-passive-on-ai?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-14T19:00:00"
+ },
+ {
+  "blog_name": "Gusto",
+  "blog_url": "http://engineering.gusto.com/",
+  "title": "Personal Hubs for Ever-Changing Workflows",
+  "link": "https://engineering.gusto.com/personal-hubs-for-ever-changing-workflows-54668cf37df4?source=rss----645edd256348---4",
+  "published": "2026-12-14T18:51:54"
  },
  {
   "blog_name": "AWS Machine Learning",
@@ -529,6 +732,13 @@
   "blog_url": "https://vercel.com/blog",
   "title": "Builds now finish 8s faster at P99",
   "link": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
+  "published": "2026-12-14T07:00:00"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Comparing timezone-aware and naive datetimes in Python",
+  "link": "https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/",
   "published": "2026-12-14T07:00:00"
  },
  {
