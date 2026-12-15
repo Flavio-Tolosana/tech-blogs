@@ -1,5 +1,68 @@
 [
  {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Data is a civil liberties issue",
+  "link": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
+  "published": "2026-12-15T08:40:00"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "RootViz source code and daily datasets now available",
+  "link": "https://blog.apnic.net/2026/12/15/rootviz-source-code-and-daily-datasets-now-available/",
+  "published": "2026-12-15T03:31:31"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Trolls Exploit Xbox Moderation To Get Players Suspended Over GTA VI Achievement",
+  "link": "https://games.slashdot.org/story/26/12/14/230212/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-15T03:30:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Wikimedia's Hardware Costs Have Tripled Since December 2025",
+  "link": "https://news.slashdot.org/story/26/12/14/2249229/wikimedias-hardware-costs-have-tripled-since-december-2025?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-15T01:00:00"
+ },
+ {
+  "blog_name": "Walmart Global Tech",
+  "blog_url": "https://medium.com/walmartglobaltech",
+  "title": "A Practical Playbook for BigQuery Cost Forensics — Part 1 : What’s in Your Project?",
+  "link": "https://medium.com/walmartglobaltech/a-practical-playbook-for-bigquery-cost-forensics-part-1-whats-in-your-project-3fad89bd05e4?source=rss----905ea2b3d4d1---4",
+  "published": "2026-12-15T00:08:02"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Take Card Payments and Run a Register From Java",
+  "link": "https://www.codenameone.com/blog/card-terminals-and-pos-hardware/",
+  "published": "2026-12-15T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Cloudflare Signs $8.6 Billion AI Deal, Raises Revenue Forecasts",
+  "link": "https://tech.slashdot.org/story/26/12/14/2239230/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-15T00:00:00"
+ },
+ {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "What agents do when you're not looking",
+  "link": "https://www.thoughtworks.com/insights/blog/generative-ai/what-agents-do-when-you-arent-looking",
+  "published": "2026-12-15T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Google Overhauls Its Gemini AI Agent to Better Compete With Muse and Dots",
+  "link": "https://tech.slashdot.org/story/26/12/14/211249/google-overhauls-its-gemini-ai-agent-to-better-compete-with-muse-and-dots?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-14T23:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Logitech Harmony Cloud Outage Leaves TV Remotes Unusable For Days",
@@ -49,6 +112,13 @@
   "published": "2026-12-14T20:02:11"
  },
  {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "The guide to real-time data processing tools in 2027",
+  "link": "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027",
+  "published": "2026-12-14T20:00:56"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "OpenAI's 'Skydive' Feature Lets Users Control a Computer By Talking To It",
@@ -61,6 +131,13 @@
   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
   "link": "https://openai.com/index/norad-tracks-santa-2026",
   "published": "2026-12-14T20:00:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Real-time speed, real-world results: What’s new in Lakehouse//RT",
+  "link": "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert",
+  "published": "2026-12-14T19:56:20"
  },
  {
   "blog_name": "Slashdot",
@@ -173,6 +250,13 @@
   "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
   "link": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
   "published": "2026-12-14T16:59:59"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel Terraform provider supports OIDC token exchange",
+  "link": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+  "published": "2026-12-14T16:49:00"
  },
  {
   "blog_name": "Microsoft Edge",
@@ -378,6 +462,13 @@
   "published": "2026-12-14T12:09:52"
  },
  {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Preserving human understanding in the age of superintelligence",
+  "link": "https://openai.com/index/preserving-human-understanding",
+  "published": "2026-12-14T12:00:00"
+ },
+ {
   "blog_name": "Semaphore Engineering",
   "blog_url": "http://semaphoreci.io/feed",
   "title": "How AI Coding Agents Are Changing CI, and How to Keep It Fast and Affordable",
@@ -432,6 +523,13 @@
   "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
   "link": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
   "published": "2026-12-14T08:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Builds now finish 8s faster at P99",
+  "link": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
+  "published": "2026-12-14T07:00:00"
  },
  {
   "blog_name": "The Daily WTF",
@@ -585,6 +683,13 @@
   "blog_url": "https://openai.com/news/",
   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
   "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "How teams across MIXI build software with Codex",
+  "link": "https://openai.com/business/customer-stories/mixi-codex",
   "published": "2026-12-14T00:00:00"
  },
  {
