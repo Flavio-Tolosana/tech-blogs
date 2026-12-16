@@ -1,10 +1,59 @@
 [
  {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Building Databricks’ cross-cloud billing and rating engine",
+  "link": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+  "published": "2026-12-16T04:00:00"
+ },
+ {
+  "blog_name": "Daniel Lemire",
+  "blog_url": "https://lemire.me/blog/",
+  "title": "It is easy to make regular expressions blow up in Node.js",
+  "link": "https://lemire.me/blog/2026/12/16/each-extra-a-doubles-the-time-of-this-regular-expression/",
+  "published": "2026-12-16T03:45:11"
+ },
+ {
+  "blog_name": "Daniel Lemire",
+  "blog_url": "https://lemire.me/blog/",
+  "title": "Instructions per cycle on AMD Zen 6",
+  "link": "https://lemire.me/blog/2026/12/16/instructions-per-cycle-on-amd-zen-6/",
+  "published": "2026-12-16T03:39:19"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+  "link": "https://yro.slashdot.org/story/26/12/16/0049247/jensen-huang-admitted-sex-with-more-foreign-women-prompting-concerns?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-16T03:30:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Photo and Video Editing Your Users Can Describe in Words",
+  "link": "https://www.codenameone.com/blog/agentic-photo-and-video-editing/",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "FDA Approves First Blood Test To Screen For Multiple Cancers",
+  "link": "https://science.slashdot.org/story/26/12/15/2137237/fda-approves-first-blood-test-to-screen-for-multiple-cancers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
   "link": "https://news.slashdot.org/story/26/12/15/2121207/canonical-working-to-bring-post-quantum-cryptography-to-ubuntu-2404-lts?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-15T23:00:00"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "Seventy AS 0 ASPA objects and the networks behind them",
+  "link": "https://blog.apnic.net/2026/12/16/seventy-as-0-aspa-objects-and-the-networks-behind-them/",
+  "published": "2026-12-15T22:41:11"
  },
  {
   "blog_name": "Vercel",
@@ -84,6 +133,13 @@
   "published": "2026-12-15T19:22:56"
  },
  {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
+  "link": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
+  "published": "2026-12-15T19:09:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Hackers Exploit Microsoft Flaw to Target Federal, State and Local Agencies",
@@ -117,6 +173,13 @@
   "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
   "link": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
   "published": "2026-12-15T18:05:00"
+ },
+ {
+  "blog_name": "Google DeepMind",
+  "blog_url": "https://deepmind.google/discover/blog/",
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+  "published": "2026-12-15T18:01:30"
  },
  {
   "blog_name": "Hugging Face",
@@ -159,6 +222,13 @@
   "title": "How Kotlin developers are using AI today",
   "link": "https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/",
   "published": "2026-12-15T17:57:42"
+ },
+ {
+  "blog_name": "Google DeepMind",
+  "blog_url": "https://deepmind.google/discover/blog/",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+  "published": "2026-12-15T17:53:30"
  },
  {
   "blog_name": "DigitalOcean",
@@ -364,6 +434,13 @@
   "published": "2026-12-15T10:06:03"
  },
  {
+  "blog_name": "Google DeepMind",
+  "blog_url": "https://deepmind.google/discover/blog/",
+  "title": "Gemini Decision 2: A frontier decision model",
+  "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+  "published": "2026-12-15T09:55:26"
+ },
+ {
   "blog_name": "Stack Overflow",
   "blog_url": "https://stackoverflow.blog/engineering/",
   "title": "Data is a civil liberties issue",
@@ -410,6 +487,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "The Looming Shortage of Astronaut Transportation Is No Longer Theoretical",
   "link": "https://science.slashdot.org/story/26/12/15/0322243/the-looming-shortage-of-astronaut-transportation-is-no-longer-theoretical?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-15T07:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Workflow SDK adds concurrency controls",
+  "link": "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
   "published": "2026-12-15T07:00:00"
  },
  {
@@ -1271,6 +1355,13 @@
   "blog_url": "https://openai.com/news/",
   "title": "How teams across MIXI build software with Codex",
   "link": "https://openai.com/business/customer-stories/mixi-codex",
+  "published": "2026-12-14T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "How to Build an RCS Business Messaging Campaign with Twilio in Python",
+  "link": "https://www.twilio.com/en-us/blog/developers/tutorials/product/build-rcs-business-messaging-campaign-twilio-python",
   "published": "2026-12-14T00:00:00"
  },
  {
