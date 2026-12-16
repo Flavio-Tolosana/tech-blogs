@@ -1,5 +1,173 @@
 [
  {
+  "blog_name": "Tailscale",
+  "blog_url": "https://tailscale.com/blog",
+  "title": "Secret Agent Men: How three friends vibe-coded \"Attic\"",
+  "link": "https://tailscale.com/blog/vibe-coding-app-tailscale-sharing",
+  "published": "2026-12-16T15:00:00"
+ },
+ {
+  "blog_name": "Tailscale",
+  "blog_url": "https://tailscale.com/blog",
+  "title": "Secret Agent Men: How I vibe-coded \"Bankee Doodle\" on local models",
+  "link": "https://tailscale.com/blog/vibe-coding-lm-studio-local-models",
+  "published": "2026-12-16T15:00:00"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Sandboxing and confidential computing for agents and models",
+  "link": "https://developers.redhat.com/articles/2026/12/16/sandboxing-and-confidential-computing-for-agents-and-models",
+  "published": "2026-12-16T14:31:40"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Sizing and securing Batch Gateway in Red Hat OpenShift AI",
+  "link": "https://developers.redhat.com/articles/2026/12/16/sizing-and-securing-batch-gateway-red-hat-openshift-ai",
+  "published": "2026-12-16T14:31:37"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "A year in milliseconds: 2026 Radar Year in Review",
+  "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+  "published": "2026-12-16T14:01:07"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+  "link": "https://blog.cloudflare.com/oidc-workers-bindings/",
+  "published": "2026-12-16T14:00:00"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+  "link": "https://blog.cloudflare.com/crawler-waste-freshness/",
+  "published": "2026-12-16T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "How to Defend a Python RAG App Against Prompt Injection",
+  "link": "https://realpython.com/prompt-injection-python/",
+  "published": "2026-12-16T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Batched Job Assertions and Queue Fixes in Laravel PHP 13.47",
+  "link": "https://laravel-news.com/laravel-13-47-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-16T14:00:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Introducing Unity Ontology: the open, governed context layer for enterprise AI",
+  "link": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+  "published": "2026-12-16T13:30:12"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Introducing Ontology Manager: The control plane for your enterprise ontology",
+  "link": "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
+  "published": "2026-12-16T13:30:07"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "Building a 3D Chess Game with Animated Characters in Three.js and WebGPU",
+  "link": "https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/",
+  "published": "2026-12-16T13:04:56"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "3 Takeaways From Mind the Product Chicago – Product Management in the AI Era",
+  "link": "https://spin.atomicobject.com/mind-the-product-chicago-takeaways/",
+  "published": "2026-12-16T13:00:03"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: How to Defend a Python RAG App Against Prompt Injection",
+  "link": "https://realpython.com/quizzes/prompt-injection-python/",
+  "published": "2026-12-16T12:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Python Coding Interviews: Tips & Best Practices",
+  "link": "https://realpython.com/quizzes/python-coding-interviews-tips-best-practices/",
+  "published": "2026-12-16T12:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Grow Your Python Developer Career With JavaScript",
+  "link": "https://realpython.com/quizzes/python-developer-career-javascript/",
+  "published": "2026-12-16T12:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "OpenAI Solves Beal's Conjecture, the $1 Million Math Prize Problem",
+  "link": "https://science.slashdot.org/story/26/12/16/018248/openai-solves-beals-conjecture-the-1-million-math-prize-problem?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-16T11:00:00"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "How post-quantum ready is the web? We scanned 365.8M domains to find out",
+  "link": "https://www.hostinger.com/blog/post-quantum-readiness-data/",
+  "published": "2026-12-16T08:57:28"
+ },
+ {
+  "blog_name": "Federico Tomassetti",
+  "blog_url": "https://tomassetti.me/",
+  "title": "Idiomatic and Proven Correct, Validating Legacy Modernization with Lean",
+  "link": "https://tomassetti.me/idiomatic-and-proven-correct/",
+  "published": "2026-12-16T08:51:53"
+ },
+ {
+  "blog_name": "Nordic APIs",
+  "blog_url": "https://nordicapis.com/blog/",
+  "title": "When to Use MCP Versus Agent Skills",
+  "link": "https://nordicapis.com/when-to-use-mcp-versus-agent-skills/",
+  "published": "2026-12-16T08:00:31"
+ },
+ {
+  "blog_name": "Kotlin",
+  "blog_url": "https://blog.jetbrains.com/kotlin/",
+  "title": "Introducing Kotlin Long-Term Security Support",
+  "link": "https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/",
+  "published": "2026-12-16T07:37:43"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "Hostinger launches GPU hosting globally: AI hardware by the hour",
+  "link": "https://www.hostinger.com/blog/gpu-hosting-launch/",
+  "published": "2026-12-16T07:13:27"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Europe Votes To Develop Independent Astronaut Program",
+  "link": "https://science.slashdot.org/story/26/12/15/212233/europe-votes-to-develop-independent-astronaut-program?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-16T07:00:00"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "CodeSOD: Clarity in Design",
+  "link": "https://thedailywtf.com/articles/clarity-in-design",
+  "published": "2026-12-16T06:30:00"
+ },
+ {
   "blog_name": "Databricks",
   "blog_url": "https://databricks.com/blog",
   "title": "Building Databricks’ cross-cloud billing and rating engine",
@@ -39,6 +207,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "FDA Approves First Blood Test To Screen For Multiple Cancers",
   "link": "https://science.slashdot.org/story/26/12/15/2137237/fda-approves-first-blood-test-to-screen-for-multiple-cancers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
   "published": "2026-12-16T00:00:00"
  },
  {
@@ -494,6 +669,13 @@
   "blog_url": "https://vercel.com/blog",
   "title": "Workflow SDK adds concurrency controls",
   "link": "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
+  "published": "2026-12-15T07:00:00"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Parsing date strings in Python: strptime vs. dateparser",
+  "link": "https://lernerpython.com/2026/12/15/parsing-date-strings-in-python-strptime-vs-dateparser/",
   "published": "2026-12-15T07:00:00"
  },
  {
