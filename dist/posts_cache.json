@@ -1,5 +1,166 @@
 [
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "States Sue AI Companies Over 'Catastrophic' Risks",
+  "link": "https://yro.slashdot.org/story/26/12/16/205239/states-sue-ai-companies-over-catastrophic-risks?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-16T22:00:00"
+ },
+ {
+  "blog_name": "Amazon Science",
+  "blog_url": "https://www.amazon.science/",
+  "title": "Trusting the bytes: Automated formal verification at the machine code level",
+  "link": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+  "published": "2026-12-16T21:39:50"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Agent Plugins 1.1 brings portable hooks to agents",
+  "link": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+  "published": "2026-12-16T21:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "UK Plans To Charge Every Household To Fund the BBC",
+  "link": "https://news.slashdot.org/story/26/12/16/1945225/uk-plans-to-charge-every-household-to-fund-the-bbc?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-16T21:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+  "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+  "published": "2026-12-16T20:36:31"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Anna's Archive Shuts Down",
+  "link": "https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-16T20:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+  "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+  "published": "2026-12-16T19:53:32"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Apple Announces $8.5 Billion Deal With Micron For Memory",
+  "link": "https://hardware.slashdot.org/story/26/12/16/1824239/apple-announces-85-billion-deal-with-micron-for-memory?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-16T19:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Google To Let Schools Opt Out of AI Mode",
+  "link": "https://yro.slashdot.org/story/26/12/16/1710234/google-to-let-schools-opt-out-of-ai-mode?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-16T18:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "Announcing Observability Apps in beta: build around the way your team works",
+  "link": "https://clickhouse.com/blog/announcing-observability-apps-in-beta",
+  "published": "2026-12-16T17:37:29"
+ },
+ {
+  "blog_name": "GitHub",
+  "blog_url": "https://githubengineering.com/",
+  "title": "How to use evals to make GitHub Copilot more effective",
+  "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+  "published": "2026-12-16T17:31:44"
+ },
+ {
+  "blog_name": "Lyft",
+  "blog_url": "https://eng.lyft.com/",
+  "title": "The Long Way Back to Industry",
+  "link": "https://eng.lyft.com/the-long-way-back-to-industry-ac6a1aa221b7?source=rss----25cd379abb8---4",
+  "published": "2026-12-16T17:17:24"
+ },
+ {
+  "blog_name": "Microsoft Edge",
+  "blog_url": "https://blogs.windows.com/msedgedev/",
+  "title": "Edge makes the most of your memory with improved sleeping tabs",
+  "link": "https://blogs.windows.com/msedgedev/2026/12/16/edge-makes-the-most-of-your-memory-with-improved-sleeping-tabs/",
+  "published": "2026-12-16T17:05:51"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Laravel Rust and Go v0.4: Unique Jobs, Precognition",
+  "link": "https://laravel-news.com/laravel-rust-go-0-4-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-16T17:00:00"
+ },
+ {
+  "blog_name": "Replit",
+  "blog_url": "https://blog.replit.com/",
+  "title": "Replit Cloud Agents can now review pull requests",
+  "link": "https://replit.com/blog/cloud-agents-code-review",
+  "published": "2026-12-16T17:00:00"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+  "link": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+  "published": "2026-12-16T17:00:00"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+  "link": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+  "published": "2026-12-16T17:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Trust in Depth at work: Let agents do more, on your terms",
+  "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+  "published": "2026-12-16T16:43:51"
+ },
+ {
+  "blog_name": "Gunnar Morling",
+  "blog_url": "https://www.morling.dev/blog/",
+  "title": "Vector Columns, Faster Nested Reads: Hardwood 1.1.0.CR2 Is Out",
+  "link": "https://www.morling.dev/blog/vector-columns-faster-nested-reads-hardwood-1-1-0-cr2/",
+  "published": "2026-12-16T16:15:00"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+  "link": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+  "published": "2026-12-16T16:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "Automatic parallel replicas are GA: Faster heavy queries without per-query tuning",
+  "link": "https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning",
+  "published": "2026-12-16T15:55:48"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Pelican Panel 1.0 Uses Filament to Manage Game Servers",
+  "link": "https://laravel-news.com/pelican-panel-1-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-16T15:30:00"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "La Clause de Souveraineté Ultime : un bon mécanisme contractuel, une promesse à tester",
+  "link": "https://blog.octo.com/la-clause-de-souverainete-ultime--un-bon-mecanisme-contractuel-une-promesse-a-tester",
+  "published": "2026-12-16T15:03:54"
+ },
+ {
   "blog_name": "Tailscale",
   "blog_url": "https://tailscale.com/blog",
   "title": "Secret Agent Men: How three friends vibe-coded \"Attic\"",
@@ -63,6 +224,41 @@
   "published": "2026-12-16T14:00:00"
  },
  {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Build a Python Directory Tree Generator for the Command Line",
+  "link": "https://realpython.com/directory-tree-generator-python/",
+  "published": "2026-12-16T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Build a Contact Book With Python, PyQt, and SQLite",
+  "link": "https://realpython.com/python-contact-book/",
+  "published": "2026-12-16T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "How to Use Redis With Python",
+  "link": "https://realpython.com/python-redis/",
+  "published": "2026-12-16T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python Class Constructors: Control Your Object Instantiation",
+  "link": "https://realpython.com/python-class-constructor/",
+  "published": "2026-12-16T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Build a Bulk File Rename Tool With Python and PyQt",
+  "link": "https://realpython.com/bulk-file-rename-tool-python/",
+  "published": "2026-12-16T14:00:00"
+ },
+ {
   "blog_name": "Databricks",
   "blog_url": "https://databricks.com/blog",
   "title": "Introducing Unity Ontology: the open, governed context layer for enterprise AI",
@@ -89,6 +285,20 @@
   "title": "3 Takeaways From Mind the Product Chicago – Product Management in the AI Era",
   "link": "https://spin.atomicobject.com/mind-the-product-chicago-takeaways/",
   "published": "2026-12-16T13:00:03"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel Flags now shows SDK key usage",
+  "link": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
+  "published": "2026-12-16T12:33:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Hugging Face Memo Series",
+  "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "published": "2026-12-16T12:20:44"
  },
  {
   "blog_name": "Real Python",
@@ -140,6 +350,20 @@
   "published": "2026-12-16T08:00:31"
  },
  {
+  "blog_name": "Honeybadger",
+  "blog_url": "http://blog.honeybadger.io/",
+  "title": "Watching a feature think: instrumenting anomaly detection with Honeybadger",
+  "link": "https://www.honeybadger.io/blog/instrument-features-with-insights-and-ai/",
+  "published": "2026-12-16T08:00:00"
+ },
+ {
+  "blog_name": "Scrapinghub",
+  "blog_url": "https://blog.scrapinghub.com/",
+  "title": "You don't have to rebuild your spiders to get self-healing",
+  "link": "https://www.zyte.com/blog/self-healing-existing-scrapy-spiders/",
+  "published": "2026-12-16T08:00:00"
+ },
+ {
   "blog_name": "Kotlin",
   "blog_url": "https://blog.jetbrains.com/kotlin/",
   "title": "Introducing Kotlin Long-Term Security Support",
@@ -161,6 +385,13 @@
   "published": "2026-12-16T07:00:00"
  },
  {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "HarnessAgent v2 adds durable execution",
+  "link": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+  "published": "2026-12-16T07:00:00"
+ },
+ {
   "blog_name": "The Daily WTF",
   "blog_url": "http://thedailywtf.com/",
   "title": "CodeSOD: Clarity in Design",
@@ -172,6 +403,13 @@
   "blog_url": "https://databricks.com/blog",
   "title": "Building Databricks’ cross-cloud billing and rating engine",
   "link": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+  "published": "2026-12-16T04:00:00"
+ },
+ {
+  "blog_name": "Snyk",
+  "blog_url": "https://snyk.io/blog",
+  "title": "What Building the Snyk Software Factory Taught Us",
+  "link": "https://snyk.io/blog/building-snyk-software-factory-ai-agents/",
   "published": "2026-12-16T04:00:00"
  },
  {
@@ -196,6 +434,13 @@
   "published": "2026-12-16T03:30:00"
  },
  {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Patching the Linux kernel for 99% faster build cache initialization",
+  "link": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+  "published": "2026-12-16T03:02:00"
+ },
+ {
   "blog_name": "CodeName One",
   "blog_url": "http://www.codenameone.com/blog.html",
   "title": "Photo and Video Editing Your Users Can Describe in Words",
@@ -214,6 +459,76 @@
   "blog_url": "https://openai.com/news/",
   "title": "How Deutsche Telekom turns conversation into connection",
   "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "Auth0",
+  "blog_url": "https://auth0.com/blog/",
+  "title": "Auth0 adds PAR and JWE ID Token Support to Enterprise Connections",
+  "link": "https://auth0.com/blog/enterprise-connections-support-par-jwe-tokens-early-access/",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "Swizec Teller",
+  "blog_url": "https://swizec.com/blog/",
+  "title": "Interview about AI agents, code review, and Owning What You Ship",
+  "link": "https://swizec.com/blog/interview-about-ai-agents-code-review-and-owning-what-you-ship",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "Android",
+  "blog_url": "https://android-developers.blogspot.com/",
+  "title": "Notes from Google Play 2026: Broader reach, smarter tools, lasting growth",
+  "link": "https://developer.android.com/blog/posts/notes-from-google-play-2026",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "TypeSafe AI's Jev 1.16 50% off on AI Gateway",
+  "link": "https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "Fly.io",
+  "blog_url": "https://fly.io/blog/",
+  "title": "Raising Agents With Nous Research",
+  "link": "https://fly.io/blog/raising-agents-with-nous-research/",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "link": "https://huggingface.co/blog/tokenizers-v1-release",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Prioritize library vulnerabilities with runtime context in Datadog SCA",
+  "link": "https://www.datadoghq.com/blog/sca-impacted-infrastructure/",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Govern AI agent tool calls with Datadog AI Gateway",
+  "link": "https://www.datadoghq.com/blog/ai-gateway-tool-policies/",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Monitor and troubleshoot AWS Lambda MicroVMs with Datadog",
+  "link": "https://www.datadoghq.com/blog/aws-lambda-microvm-monitoring/",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
   "published": "2026-12-16T00:00:00"
  },
  {
@@ -364,6 +679,13 @@
   "published": "2026-12-15T18:00:53"
  },
  {
+  "blog_name": "Brandwatch",
+  "blog_url": "http://engineering.brandwatch.com/",
+  "title": "Social Media Holiday Calendar 2027",
+  "link": "https://www.brandwatch.com/blog/social-media-holiday-calendar/",
+  "published": "2026-12-15T18:00:15"
+ },
+ {
   "blog_name": "Vercel",
   "blog_url": "https://vercel.com/blog",
   "title": "Vercel now supports Git repositories hosted on Entire",
@@ -474,6 +796,13 @@
   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
   "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
   "published": "2026-12-15T15:13:08"
+ },
+ {
+  "blog_name": "Raymond Chen",
+  "blog_url": "https://blogs.msdn.microsoft.com/oldnewthing/",
+  "title": "The case of the bug that caused network cards to catch fire, literally",
+  "link": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+  "published": "2026-12-15T15:00:00"
  },
  {
   "blog_name": "Whatnot Engineering",
@@ -879,6 +1208,20 @@
   "blog_url": "https://www.datadoghq.com/blog/engineering/",
   "title": "How Datadog AI Guard’s multi-layer architecture works to mitigate agentic threats",
   "link": "https://www.datadoghq.com/blog/ai-guard-architecture/",
+  "published": "2026-12-15T00:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "How Sentry Transformed Detection Engineering While Saving $36,000 Annually with ClickHouse Security",
+  "link": "https://clickhouse.com/blog/sentry-detection-engineering-clickhouse-security",
+  "published": "2026-12-15T00:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "Building Security from Scratch: How Temporal Scaled Their Security Program with ClickHouse Security",
+  "link": "https://clickhouse.com/blog/temporal-scaled-security-program-clickhouse-security",
   "published": "2026-12-15T00:00:00"
  },
  {
