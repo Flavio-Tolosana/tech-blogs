@@ -1,5 +1,89 @@
 [
  {
+  "blog_name": "Replit",
+  "blog_url": "https://blog.replit.com/",
+  "title": "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
+  "link": "https://replit.com/blog/openai-daybreak-early-access",
+  "published": "2026-12-17T16:00:00"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "Prioritizing MASQUE flows with client-relay cooperation",
+  "link": "https://blog.apnic.net/2026/12/17/prioritizing-masque-flows-with-client-relay-cooperation/",
+  "published": "2026-12-17T04:03:56"
+ },
+ {
+  "blog_name": "Daniel Lemire",
+  "blog_url": "https://lemire.me/blog/",
+  "title": "At least two in three Quebec theses published in 2026 carry generative-AI vocabulary",
+  "link": "https://lemire.me/blog/2026/12/17/at-least-two-in-three-quebec-theses-deposited-in-2026-carry-generative-ai-vocabulary/",
+  "published": "2026-12-17T04:00:40"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Cutting Power To Data Centers May Be Only Way To Prevent Rolling Outages In Summer",
+  "link": "https://hardware.slashdot.org/story/26/12/16/2339231/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-17T03:30:00"
+ },
+ {
+  "blog_name": "Eli Bendersky",
+  "blog_url": "http://eli.thegreenplace.net/",
+  "title": "A Lean introduction to dependent types",
+  "link": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
+  "published": "2026-12-17T01:56:00"
+ },
+ {
+  "blog_name": "Facebook",
+  "blog_url": "https://code.facebook.com/posts/",
+  "title": "A Framework for Anonymizing Unstructured Data",
+  "link": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+  "published": "2026-12-17T00:30:37"
+ },
+ {
+  "blog_name": "Walmart Global Tech",
+  "blog_url": "https://medium.com/walmartglobaltech",
+  "title": "A Practical Playbook for BigQuery Cost Forensics — Part 2: Follow the Money",
+  "link": "https://medium.com/walmartglobaltech/a-practical-playbook-for-bigquery-cost-forensics-part-2-follow-the-money-231b8d230895?source=rss----905ea2b3d4d1---4",
+  "published": "2026-12-17T00:05:23"
+ },
+ {
+  "blog_name": "Thoughtbot",
+  "blog_url": "https://robots.thoughtbot.com/",
+  "title": "5 AI predictions for 2027, from 1,100 conversations with buyers",
+  "link": "https://feed.thoughtbot.com/link/24077/17571432/5-ai-predictions-for-2027-from-1-100-conversations-with-buyers",
+  "published": "2026-12-17T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Build a Static Linux Server Binary on Your Mac",
+  "link": "https://www.codenameone.com/blog/build-linux-servers-on-a-mac/",
+  "published": "2026-12-17T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Apple Scales Back Vision Pro Availability as Employees Say It 'Feels Like a Dead Product'",
+  "link": "https://hardware.slashdot.org/story/26/12/16/2331221/apple-scales-back-vision-pro-availability-as-employees-say-it-feels-like-a-dead-product?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-17T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Microsoft Extends Classic Outlook's Life Support To At Least 2035",
+  "link": "https://slashdot.org/story/26/12/16/2227243/microsoft-extends-classic-outlooks-life-support-to-at-least-2035?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-16T23:00:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
+  "link": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
+  "published": "2026-12-16T22:28:20"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "States Sue AI Companies Over 'Catastrophic' Risks",
@@ -33,6 +117,13 @@
   "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
   "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
   "published": "2026-12-16T20:36:31"
+ },
+ {
+  "blog_name": "Google DeepMind",
+  "blog_url": "https://deepmind.google/discover/blog/",
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "published": "2026-12-16T20:03:38"
  },
  {
   "blog_name": "Slashdot",
@@ -131,6 +222,13 @@
   "title": "Vector Columns, Faster Nested Reads: Hardwood 1.1.0.CR2 Is Out",
   "link": "https://www.morling.dev/blog/vector-columns-faster-nested-reads-hardwood-1-1-0-cr2/",
   "published": "2026-12-16T16:15:00"
+ },
+ {
+  "blog_name": "Google DeepMind",
+  "blog_url": "https://deepmind.google/discover/blog/",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+  "published": "2026-12-16T16:00:35"
  },
  {
   "blog_name": "NVIDIA Developer",
@@ -364,6 +462,13 @@
   "published": "2026-12-16T08:00:00"
  },
  {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Mark Mildenberger joins Vercel as Chief Legal Officer",
+  "link": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
+  "published": "2026-12-16T08:00:00"
+ },
+ {
   "blog_name": "Kotlin",
   "blog_url": "https://blog.jetbrains.com/kotlin/",
   "title": "Introducing Kotlin Long-Term Security Support",
@@ -529,6 +634,34 @@
   "blog_url": "https://openai.com/news/",
   "title": "How Brex is testing Daybreak to speed up security reviews",
   "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "Build a Proactive AI Voice Agent with OpenClaw, Twilio Conversation Relay, and Answering Machine Detection in C#",
+  "link": "https://www.twilio.com/en-us/blog/developers/tutorials/integrations/build-proactive-ai-voice-agent-openclaw-twilio-conversation-relay-amd-csharp",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "From OTP API to Verification Engine",
+  "link": "https://www.twilio.com/en-us/blog/developers/best-practices/verify-comprehensive-engine-experience-fraud",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "Secure your Twilio Webhooks with the Webhook Configuration API",
+  "link": "https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-configuration-api",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "How SpotOn moved restaurant reporting from Postgres to ClickHouse Cloud for sub-second load times",
+  "link": "https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud",
   "published": "2026-12-16T00:00:00"
  },
  {
@@ -1222,6 +1355,20 @@
   "blog_url": "https://clickhouse.com/blog",
   "title": "Building Security from Scratch: How Temporal Scaled Their Security Program with ClickHouse Security",
   "link": "https://clickhouse.com/blog/temporal-scaled-security-program-clickhouse-security",
+  "published": "2026-12-15T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "[Webinar] Beyond the Unknown Number",
+  "link": "https://www.twilio.com/en-us/blog/events/Beyond-the-Unknown-Number",
+  "published": "2026-12-15T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "Hosting an AI Language Model Inside a 512MB Twilio Function",
+  "link": "https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-language-model-inside-512mb-twilio-function",
   "published": "2026-12-15T00:00:00"
  },
  {
