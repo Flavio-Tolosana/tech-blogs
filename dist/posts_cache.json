@@ -1,5 +1,173 @@
 [
  {
+  "blog_name": "Amex GBT Technology",
+  "blog_url": "https://medium.com/amex-gbt-technology",
+  "title": "Building a multi-agent orchestrator for travel with LangGraph and A2A",
+  "link": "https://medium.com/amex-gbt-technology/building-a-multi-agent-orchestrator-for-travel-with-langgraph-and-a2a-bdb76dc718ae?source=rss----60a0578f4096---4",
+  "published": "2026-12-18T14:50:54"
+ },
+ {
+  "blog_name": "Nubank",
+  "blog_url": "https://building.nubank.com/",
+  "title": "Leading through uncertainty: Lessons from managing ML teams",
+  "link": "https://building.nu.com/leading-through-uncertainty-lessons-from-managing-ml-teams/",
+  "published": "2026-12-18T14:37:29"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "Retour sur le Databricks Data + AI World Tour Paris 2026",
+  "link": "https://blog.octo.com/retour-sur-le-databricks-data-+-ai-world-tour-paris-2026",
+  "published": "2026-12-18T14:14:10"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "Technology as Emotion: Building the Emotion Agency Website as a Single World",
+  "link": "https://tympanus.net/codrops/2026/12/18/emotion-agency/",
+  "published": "2026-12-18T14:03:05"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "Reading vLLM traces in Jaeger: Diagnose latency and cache hits",
+  "link": "https://developers.redhat.com/articles/2026/12/18/reading-vllm-traces-jaeger-diagnose-latency-and-cache-hits",
+  "published": "2026-12-18T14:01:48"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "It's beyond your chatbot: Understanding AI cybersecurity concerns if you’ve never built an app",
+  "link": "https://developers.redhat.com/articles/2026/12/18/beyond-chatbots-understanding-ai-cybersecurity-concerns-when-building-apps",
+  "published": "2026-12-18T14:01:46"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Mistral 5 Flash Draws a Python Reading a Book",
+  "link": "https://realpython.com/ai-benchmark-mistral-5-flash/",
+  "published": "2026-12-18T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Mistral 5 Nano Draws a Python Reading a Book",
+  "link": "https://realpython.com/ai-benchmark-mistral-5-nano/",
+  "published": "2026-12-18T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "OpenAI's New Top AI Model Can Watch Video and Hear Sound",
+  "link": "https://realpython.com/ai-news-weekly-2026-12-18/",
+  "published": "2026-12-18T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Fail Queued Notifications Without Retries in Laravel PHP",
+  "link": "https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-18T14:00:00"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "Building a Zero-Cost Digital Photo Booth for Our Wedding",
+  "link": "https://spin.atomicobject.com/diy-wedding-photo-booth/",
+  "published": "2026-12-18T13:00:10"
+ },
+ {
+  "blog_name": "Jeffrey Zeldman",
+  "blog_url": "https://zeldman.com/",
+  "title": "Degilding the Lily",
+  "link": "https://zeldman.com/2026/12/18/degilding-the-lily/",
+  "published": "2026-12-18T12:51:13"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "The Real Python Podcast – Episode #323: Simon Willison: Evolving Skills for AI-Assisted Python Development",
+  "link": "https://realpython.com/podcasts/rpp/323/",
+  "published": "2026-12-18T12:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Preventing SQL Injection Attacks With Python",
+  "link": "https://realpython.com/quizzes/prevent-python-sql-injection/",
+  "published": "2026-12-18T12:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "EFF To Google: 'Give Everyone a Choice Over AI in Search'",
+  "link": "https://yro.slashdot.org/story/26/12/17/2357239/eff-to-google-give-everyone-a-choice-over-ai-in-search?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-18T11:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "December 2026 Newsletter",
+  "link": "https://clickhouse.com/blog/202612-newsletter",
+  "published": "2026-12-18T10:06:45"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Harnessing the cache to make your favorite AI faster",
+  "link": "https://stackoverflow.blog/2026/12/18/harnessing-the-cache/",
+  "published": "2026-12-18T08:40:00"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "Should you worry about post-quantum encryption? A security expert explains",
+  "link": "https://www.hostinger.com/blog/post-quantum-encryption-explained/",
+  "published": "2026-12-18T08:24:47"
+ },
+ {
+  "blog_name": "Scrapinghub",
+  "blog_url": "https://blog.scrapinghub.com/",
+  "title": "From sidebar to self-healing: the Zyte community in 2026",
+  "link": "https://www.zyte.com/blog/zyte-community-2026-year-in-review/",
+  "published": "2026-12-18T08:17:58"
+ },
+ {
+  "blog_name": "Nordic APIs",
+  "blog_url": "https://nordicapis.com/blog/",
+  "title": "Your API Has Two Kinds of AI Consumers, and They Need Different Things",
+  "link": "https://nordicapis.com/your-api-has-two-kinds-of-ai-consumers-and-they-need-different-things/",
+  "published": "2026-12-18T08:00:00"
+ },
+ {
+  "blog_name": "SeveralNines",
+  "blog_url": "https://severalnines.com/database-blog",
+  "title": "Database Repatriation: Keeping Cloud-Style Operations On-Prem",
+  "link": "https://severalnines.com/blog/database-repatriation-keeping-cloud-style-operations-on-prem/",
+  "published": "2026-12-18T08:00:00"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "Meet the Client: How we bring our customer community into life at Hostinger, December edition",
+  "link": "https://www.hostinger.com/blog/meet-the-client-december-edition/",
+  "published": "2026-12-18T07:16:57"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "NASA Discovers a Record-Breaking Pair of Black Holes In the Early Universe",
+  "link": "https://science.slashdot.org/story/26/12/17/2334241/nasa-discovers-a-record-breaking-pair-of-black-holes-in-the-early-universe?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-18T07:00:00"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "Error'd: Plus ça change",
+  "link": "https://thedailywtf.com/articles/plus-a-change",
+  "published": "2026-12-18T06:30:00"
+ },
+ {
   "blog_name": "Daniel Lemire",
   "blog_url": "https://lemire.me/blog/",
   "title": "With Zen 6, AMD remains the memory-level parallelism champion",
@@ -46,6 +214,41 @@
   "blog_url": "https://slashdot.org/",
   "title": "'When Claude Still Meant Shannon and User IDs Were Small'",
   "link": "https://tech.slashdot.org/story/26/12/17/1750259/when-claude-still-meant-shannon-and-user-ids-were-small?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "MapTiler",
+  "blog_url": "https://www.maptiler.com/blog/",
+  "title": "Map the Mountains in More Detail",
+  "link": "https://www.maptiler.com/news/2026/12/map-the-mountains-in-more-detail",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "And Now for Something Completely Different",
+  "link": "https://www.codenameone.com/blog/and-now-for-something-completely-different/",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Troubleshoot Amazon ECS workloads from your AI agent with the Datadog MCP Server",
+  "link": "https://www.datadoghq.com/blog/amazon-ecs-datadog-mcp-server/",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "2026 Holiday Reads",
+  "link": "https://www.thoughtworks.com/insights/blog/technology-strategy/2026-holiday-reads",
   "published": "2026-12-18T00:00:00"
  },
  {
