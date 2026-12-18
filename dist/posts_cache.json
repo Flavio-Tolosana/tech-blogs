@@ -1,5 +1,173 @@
 [
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Apple Delays AI Always Listening Features",
+  "link": "https://apple.slashdot.org/story/26/12/18/218249/apple-delays-ai-always-listening-features?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-18T23:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "State Department Takes Systems Offline Amid Cybersecurity Investigation",
+  "link": "https://yro.slashdot.org/story/26/12/18/2133208/state-department-takes-systems-offline-amid-cybersecurity-investigation?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-18T22:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Holiday bundle: $10 for Pro and Token Pass",
+  "link": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+  "published": "2026-12-18T21:35:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Token Pass now starts at $5 for up to $100 in tokens",
+  "link": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+  "published": "2026-12-18T21:30:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "1Password To Ditch Corporate Linux Devices After Fake Bogus Job Interview Led To Breach",
+  "link": "https://linux.slashdot.org/story/26/12/18/2045233/1password-to-ditch-corporate-linux-devices-after-fake-bogus-job-interview-led-to-breach?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-18T21:00:00"
+ },
+ {
+  "blog_name": "Chris Wellons",
+  "blog_url": "http://nullprogram.com/",
+  "title": "Progressive web apps are great for deploying some kinds of software",
+  "link": "https://nullprogram.com/blog/2026/12/18/",
+  "published": "2026-12-18T20:36:17"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "OpenAI's New GPT-Live-1.2 Model Listens, Speaks and Sees 'All At Once'",
+  "link": "https://slashdot.org/story/26/12/18/1945244/openais-new-gpt-live-12-model-listens-speaks-and-sees-all-at-once?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-18T20:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Introducing GLM 5.4 on Amazon Bedrock",
+  "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+  "published": "2026-12-18T19:10:24"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "What an outdated website costs a small business",
+  "link": "https://www.hostinger.com/blog/outdated-website-cost/",
+  "published": "2026-12-18T19:05:20"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Lutnick Rejects Blame For Nvidia Chip Smuggling to China In Fiery Hearing",
+  "link": "https://yro.slashdot.org/story/26/12/18/1759235/lutnick-rejects-blame-for-nvidia-chip-smuggling-to-china-in-fiery-hearing?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-18T19:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+  "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+  "published": "2026-12-18T18:44:55"
+ },
+ {
+  "blog_name": "Amazon Science",
+  "blog_url": "https://www.amazon.science/",
+  "title": "Finding communities in a token graph speeds up long-context LLM inference",
+  "link": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+  "published": "2026-12-18T18:31:31"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Laravel News Community: Share Laravel Packages and Tips",
+  "link": "https://laravel-news.com/laravel-news-community?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-18T18:30:00"
+ },
+ {
+  "blog_name": "Timescale",
+  "blog_url": "https://blog.timescale.com/",
+  "title": "Fluid Storage: Branching Postgres at the Block Layer",
+  "link": "https://www.tigerdata.com/blog/fluid-storage-architecture-part2",
+  "published": "2026-12-18T18:21:24"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+  "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+  "published": "2026-12-18T18:17:12"
+ },
+ {
+  "blog_name": "Docker",
+  "blog_url": "https://blog.docker.com/",
+  "title": "What we shipped on Docker Hub in 2026",
+  "link": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
+  "published": "2026-12-18T17:00:00"
+ },
+ {
+  "blog_name": "NVIDIA Developer",
+  "blog_url": "https://developer.nvidia.com/blog/",
+  "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+  "link": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+  "published": "2026-12-18T17:00:00"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "RPG MO : on a reconstruit un wiki entier sans écrire une ligne de code (l'IA, si)",
+  "link": "https://blog.octo.com/rpg-mo--on-a-reconstruit-un-wiki-entier-sans-ecrire-une-ligne-de-code-(lia-si)",
+  "published": "2026-12-18T16:46:10"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Observing BGP during an RPKI outage",
+  "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+  "published": "2026-12-18T16:45:08"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Prompts aren't guardrails: securing AI agents at the API layer",
+  "link": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/",
+  "published": "2026-12-18T16:25:42"
+ },
+ {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "Adding custom CodeQL queries to Code Scanning",
+  "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+  "published": "2026-12-18T16:00:00"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "Concerto Biosciences is tapping into the power of microbial communities",
+  "link": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+  "published": "2026-12-18T16:00:00"
+ },
+ {
+  "blog_name": "Red Hat",
+  "blog_url": "https://developers.redhat.com/blog/",
+  "title": "A hands-on tutorial for AutoRAG in Red Hat OpenShift AI",
+  "link": "https://developers.redhat.com/articles/2026/12/17/tutorial-autorag-red-hat-openshift-ai",
+  "published": "2026-12-18T15:51:52"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Understanding evals, Part 1: Machine learning evaluation",
+  "link": "https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/",
+  "published": "2026-12-18T15:02:28"
+ },
+ {
   "blog_name": "Amex GBT Technology",
   "blog_url": "https://medium.com/amex-gbt-technology",
   "title": "Building a multi-agent orchestrator for travel with LangGraph and A2A",
@@ -7,11 +175,25 @@
   "published": "2026-12-18T14:50:54"
  },
  {
+  "blog_name": "Kotlin",
+  "blog_url": "https://blog.jetbrains.com/kotlin/",
+  "title": "That App Idea You’ve Been Putting Off?",
+  "link": "https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/",
+  "published": "2026-12-18T14:50:52"
+ },
+ {
   "blog_name": "Nubank",
   "blog_url": "https://building.nubank.com/",
   "title": "Leading through uncertainty: Lessons from managing ML teams",
   "link": "https://building.nu.com/leading-through-uncertainty-lessons-from-managing-ml-teams/",
   "published": "2026-12-18T14:37:29"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Using Lakebase to make Lakebase more reliable",
+  "link": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
+  "published": "2026-12-18T14:21:30"
  },
  {
   "blog_name": "OCTO Technology",
@@ -98,6 +280,13 @@
   "published": "2026-12-18T12:00:00"
  },
  {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "link": "https://openai.com/index/human-oversight-of-ai-research",
+  "published": "2026-12-18T11:30:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "EFF To Google: 'Give Everyone a Choice Over AI in Search'",
@@ -110,6 +299,20 @@
   "title": "December 2026 Newsletter",
   "link": "https://clickhouse.com/blog/202612-newsletter",
   "published": "2026-12-18T10:06:45"
+ },
+ {
+  "blog_name": "Auth0",
+  "blog_url": "https://auth0.com/blog/",
+  "title": "How Personal Agents Sign In with Poppy",
+  "link": "https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/",
+  "published": "2026-12-18T09:50:00"
+ },
+ {
+  "blog_name": "Auth0",
+  "blog_url": "https://auth0.com/blog/",
+  "title": "Add Human Approval to AI Agents with Auth0 CIBA",
+  "link": "https://auth0.com/blog/add-human-approval-ai-agents-ciba/",
+  "published": "2026-12-18T09:25:00"
  },
  {
   "blog_name": "Stack Overflow",
@@ -144,6 +347,27 @@
   "blog_url": "https://severalnines.com/database-blog",
   "title": "Database Repatriation: Keeping Cloud-Style Operations On-Prem",
   "link": "https://severalnines.com/blog/database-repatriation-keeping-cloud-style-operations-on-prem/",
+  "published": "2026-12-18T08:00:00"
+ },
+ {
+  "blog_name": "Ebay",
+  "blog_url": "https://www.ebayinc.com/stories/blogs/tech/",
+  "title": "eBay and Mayor Bagwell Announce Waterless-Design Data Center in Carson City",
+  "link": "https://www.ebayinc.com/stories/news/ebay-and-mayor-bagwell-announce-waterless-design-data-center-in-carson-city/",
+  "published": "2026-12-18T08:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "link": "https://openai.com/index/how-we-built-intelligent-ui",
+  "published": "2026-12-18T08:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "link": "https://openai.com/index/introducing-gpt-live-1-2",
   "published": "2026-12-18T08:00:00"
  },
  {
@@ -203,6 +427,13 @@
   "published": "2026-12-18T03:30:00"
  },
  {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+  "link": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+  "published": "2026-12-18T03:17:27"
+ },
+ {
   "blog_name": "APNIC",
   "blog_url": "https://blog.apnic.net/",
   "title": "ICANN seeks candidates for nine leadership positions in 2027",
@@ -249,6 +480,83 @@
   "blog_url": "https://www.thoughtworks.com/insights",
   "title": "2026 Holiday Reads",
   "link": "https://www.thoughtworks.com/insights/blog/technology-strategy/2026-holiday-reads",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "Alex Russell",
+  "blog_url": "https://infrequently.org/",
+  "title": "Contemporary Web Architecture",
+  "link": "https://infrequently.org/2026/12/contemporary-web-architecture-repair-playbook/",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "Rust",
+  "blog_url": "https://blog.rust-lang.org/",
+  "title": "crates.io: API changes for crate versions",
+  "link": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "Snyk",
+  "blog_url": "https://snyk.io/blog",
+  "title": "We Ran Evo on 1,000+ of Our Own Repos: Our Post-Quantum Answers Got Faster, Cheaper, and More Complete",
+  "link": "https://snyk.io/blog/evo-cbom-post-quantum-benchmark/",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Seedance 2.6 now available on AI Gateway",
+  "link": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Observability Plus no longer counts cache writes as CDN Requests",
+  "link": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Timelines and audit logs for Vercel Alerts",
+  "link": "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "Elastic",
+  "blog_url": "https://www.elastic.co/blog/category/engineering",
+  "title": "Post-quantum security: How Elastic is prepared, and what to do next",
+  "link": "https://www.elastic.co/blog/post-quantum-security-how-elastic-is-prepared",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "How Datadog Database Monitoring helps fix SQL Server CPU bottlenecks",
+  "link": "https://www.datadoghq.com/blog/dbm-recommendations-sql-server-cpu/",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Frontend testing for backend developers",
+  "link": "https://www.datadoghq.com/blog/frontend-testing-intro/",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "From better models to faster inference with Etched",
+  "link": "https://openai.com/index/faster-inference-with-etched",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Market beyond your means",
+  "link": "https://openai.com/index/market-beyond-your-means",
   "published": "2026-12-18T00:00:00"
  },
  {
@@ -742,6 +1050,13 @@
   "published": "2026-12-17T06:30:00"
  },
  {
+  "blog_name": "Snyk",
+  "blog_url": "https://snyk.io/blog",
+  "title": "How to Evaluate Agentic Development Security Tools: Takeaways From Snyk Webinar Featuring Forrester",
+  "link": "https://snyk.io/blog/evaluate-agentic-development-security-tools-forrester/",
+  "published": "2026-12-17T05:00:00"
+ },
+ {
   "blog_name": "APNIC",
   "blog_url": "https://blog.apnic.net/",
   "title": "Prioritizing MASQUE flows with client-relay cooperation",
@@ -949,6 +1264,13 @@
   "blog_url": "https://vercel.com/blog",
   "title": "Mistral 5 Flash and Nano now available on AI Gateway",
   "link": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
+  "published": "2026-12-17T00:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "Building headless AI SRE agents with ClickStack MCP API keys",
+  "link": "https://clickhouse.com/blog/building-headless-ai-sre-agents-with-clickstack-mcp-api-keys",
   "published": "2026-12-17T00:00:00"
  },
  {
@@ -1551,6 +1873,13 @@
   "blog_url": "http://tech.trivago.com/",
   "title": "Building \"One trivago\": How We Unified iOS and Android With KMP",
   "link": "https://tech.trivago.com/post/2026-12-16-building-one-trivago-how-we-unified-ios-and-android-with-kmp/",
+  "published": "2026-12-16T00:00:00"
+ },
+ {
+  "blog_name": "Teleport",
+  "blog_url": "https://goteleport.com/blog/",
+  "title": "From Bastion Hosts to Workspaces: Securing Cloud Development Environments Without the VPN (or the Static Keys)",
+  "link": "https://goteleport.com/blog/from-bastion-hosts-to-workspaces/",
   "published": "2026-12-16T00:00:00"
  },
  {
