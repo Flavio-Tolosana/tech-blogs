@@ -1,5 +1,68 @@
 [
  {
+  "blog_name": "Daniel Lemire",
+  "blog_url": "https://lemire.me/blog/",
+  "title": "With Zen 6, AMD remains the memory-level parallelism champion",
+  "link": "https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/",
+  "published": "2026-12-18T06:06:52"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
+  "link": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+  "published": "2026-12-18T05:30:30"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "published": "2026-12-18T05:00:13"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "When does a small GPU cluster need RDMA? RoCE on a single switch",
+  "link": "https://blog.apnic.net/2026/12/18/when-does-a-small-gpu-cluster-need-rdma-roce-on-a-single-switch/",
+  "published": "2026-12-18T04:41:16"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "US Population Grows At Lowest Rate In History, Census Numbers Show",
+  "link": "https://news.slashdot.org/story/26/12/17/1740259/us-population-grows-at-lowest-rate-in-history-census-numbers-show?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-18T03:30:00"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "ICANN seeks candidates for nine leadership positions in 2027",
+  "link": "https://blog.apnic.net/2026/12/18/icann-seeks-candidates-for-nine-leadership-positions-in-2027/",
+  "published": "2026-12-18T00:30:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "'When Claude Still Meant Shannon and User IDs Were Small'",
+  "link": "https://tech.slashdot.org/story/26/12/17/1750259/when-claude-still-meant-shannon-and-user-ids-were-small?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "GitHub",
+  "blog_url": "https://githubengineering.com/",
+  "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+  "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+  "published": "2026-12-17T23:34:10"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Anthropic Offers $100 Million To Test Tens of Thousands of Potential AI-Generated Biology Discoveries",
+  "link": "https://science.slashdot.org/story/26/12/17/2258235/anthropic-offers-100-million-to-test-tens-of-thousands-of-potential-ai-generated-biology-discoveries?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-17T23:00:00"
+ },
+ {
   "blog_name": "Hugging Face",
   "blog_url": "https://huggingface.co/blog",
   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -669,6 +732,20 @@
   "blog_url": "https://www.thoughtworks.com/insights",
   "title": "Spec-driven development with AWS: Turning AI coming speed into business value",
   "link": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/spec-driven-development-with-aws--turning-ai-coming-speed-into-b",
+  "published": "2026-12-17T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Muse Realtime Voice 1.0 now available on AI Gateway",
+  "link": "https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway",
+  "published": "2026-12-17T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Mistral 5 Flash and Nano now available on AI Gateway",
+  "link": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
   "published": "2026-12-17T00:00:00"
  },
  {
