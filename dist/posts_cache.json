@@ -1,5 +1,61 @@
 [
  {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Continuous Integration With Python: An Introduction",
+  "link": "https://realpython.com/python-continuous-integration/",
+  "published": "2026-12-19T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "INTELLECT-4 Draws a Python Reading a Book",
+  "link": "https://realpython.com/ai-benchmark-intellect-4/",
+  "published": "2026-12-19T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Gemini Helium Draws a Python Reading a Book",
+  "link": "https://realpython.com/ai-benchmark-gemini-helium/",
+  "published": "2026-12-19T14:00:00"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "If You Want Your Teams to Learn From Each Other, You Have to Foster Vulnerability",
+  "link": "https://spin.atomicobject.com/psychological-safety-software-teams/",
+  "published": "2026-12-19T13:00:55"
+ },
+ {
+  "blog_name": "Jeffrey Zeldman",
+  "blog_url": "https://zeldman.com/",
+  "title": "Top Tasks: Less, But Better",
+  "link": "https://zeldman.com/2026/12/19/top-tasks-less-but-better/",
+  "published": "2026-12-19T12:30:17"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Django Migrations: A Primer",
+  "link": "https://realpython.com/quizzes/django-migrations-a-primer/",
+  "published": "2026-12-19T12:00:00"
+ },
+ {
+  "blog_name": "Netflix",
+  "blog_url": "https://medium.com/netflix-techblog",
+  "title": "Generative Recommendation at Netflix with Semantic IDs",
+  "link": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+  "published": "2026-12-19T11:16:31"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Googlebooks Are Getting a New Apps Lab For Running Linux Apps",
+  "link": "https://linux.slashdot.org/story/26/12/19/0348243/googlebooks-are-getting-a-new-apps-lab-for-running-linux-apps?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-19T11:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "PBS Station Learned 'Important Lessons' After Losing Access To 50TB of Data",
