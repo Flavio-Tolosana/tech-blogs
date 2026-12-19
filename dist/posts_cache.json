@@ -2,6 +2,41 @@
  {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
+  "title": "PBS Station Learned 'Important Lessons' After Losing Access To 50TB of Data",
+  "link": "https://hardware.slashdot.org/story/26/12/19/0340226/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-19T07:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Nvidia's Board Tells Congress It Had To Bring Jensen Huang Back",
+  "link": "https://yro.slashdot.org/story/26/12/19/018254/nvidias-board-tells-congress-it-had-to-bring-jensen-huang-back?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-19T03:30:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "US Special Forces Soldier Arrested For Polymarket Bets Acquitted of Most Charges",
+  "link": "https://yro.slashdot.org/story/26/12/19/0052204/us-special-forces-soldier-arrested-for-polymarket-bets-acquitted-of-most-charges?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-19T01:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Run Your App on a Real iPhone in Seconds: No Certificate, No Cloud, No Cable",
+  "link": "https://www.codenameone.com/blog/run-your-app-on-an-iphone-in-seconds/",
+  "published": "2026-12-19T00:00:00"
+ },
+ {
+  "blog_name": "Confluent",
+  "blog_url": "https://www.confluent.io/blog",
+  "title": "Introducing Lightning Tables: Just Ask the Stream",
+  "link": "https://www.confluent.io/blog/introducing-lightning-tables/",
+  "published": "2026-12-18T23:38:31"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
   "title": "Apple Delays AI Always Listening Features",
   "link": "https://apple.slashdot.org/story/26/12/18/218249/apple-delays-ai-always-listening-features?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-18T23:00:00"
@@ -103,6 +138,13 @@
   "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
   "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
   "published": "2026-12-18T18:17:12"
+ },
+ {
+  "blog_name": "DigitalOcean",
+  "blog_url": "https://blog.digitalocean.com/tag/engineering/",
+  "title": "Post-quantum progress: SSH keys and post-quantum key exchange in the Droplet Console",
+  "link": "https://www.digitalocean.com/blog/post-quantum-ssh-keys-droplet-console",
+  "published": "2026-12-18T18:06:01"
  },
  {
   "blog_name": "Docker",
@@ -557,6 +599,34 @@
   "blog_url": "https://openai.com/news/",
   "title": "Market beyond your means",
   "link": "https://openai.com/index/market-beyond-your-means",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "Stripe",
+  "blog_url": "https://stripe.com/blog",
+  "title": "Store and protect payment credentials with Stripe Vault",
+  "link": "https://stripe.com/blog/introducing-stripe-vault",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Run Android in Vercel Sandbox",
+  "link": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "link": "https://openai.com/business/customer-stories/qodo",
   "published": "2026-12-18T00:00:00"
  },
  {
