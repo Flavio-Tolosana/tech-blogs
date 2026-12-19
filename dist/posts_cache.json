@@ -1,5 +1,40 @@
 [
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "New Bill Ending Daylight Saving Time Fails In US Senate",
+  "link": "https://news.slashdot.org/story/26/12/19/0458246/new-bill-ending-daylight-saving-time-fails-in-us-senate?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-19T21:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Microsoft Joins Linux Foundation's Post-Quantum Cryptography Alliance, Speeds Its Own Transition to 2027",
+  "link": "https://it.slashdot.org/story/26/12/19/0141245/microsoft-joins-linux-foundations-post-quantum-cryptography-alliance-speeds-its-own-transition-to-2027?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-19T20:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "China Cancels 'Dune: Part Three' Preview Screenings Over Costume Designer's Remarks",
+  "link": "https://entertainment.slashdot.org/story/26/12/19/0016236/china-cancels-dune-part-three-preview-screenings-over-costume-designers-remarks?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-19T19:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Expanding Its Speedy Drone Delivery Service, Amazon Partners With Zipline",
+  "link": "https://tech.slashdot.org/story/26/12/19/0444218/expanding-its-speedy-drone-delivery-service-amazon-partners-with-zipline?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-19T18:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Are America's Export Controls Doomed to Fail?",
+  "link": "https://yro.slashdot.org/story/26/12/18/2343235/are-americas-export-controls-doomed-to-fail?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-19T17:00:00"
+ },
+ {
   "blog_name": "Real Python",
   "blog_url": "https://realpython.com/blog/",
   "title": "Continuous Integration With Python: An Introduction",
@@ -81,6 +116,13 @@
   "blog_url": "http://www.codenameone.com/blog.html",
   "title": "Run Your App on a Real iPhone in Seconds: No Certificate, No Cloud, No Cable",
   "link": "https://www.codenameone.com/blog/run-your-app-on-an-iphone-in-seconds/",
+  "published": "2026-12-19T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Muse Glimmer 1.5 now available on AI Gateway",
+  "link": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
   "published": "2026-12-19T00:00:00"
  },
  {
@@ -348,6 +390,13 @@
   "title": "Fail Queued Notifications Without Retries in Laravel PHP",
   "link": "https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
   "published": "2026-12-18T14:00:00"
+ },
+ {
+  "blog_name": "Freek Van der Herten",
+  "blog_url": "https://murze.be/",
+  "title": "Laravel in PHP, Go and Rust: seven differences a PHP developer will notice",
+  "link": "https://freek.dev/3264-laravel-in-php-go-and-rust-seven-differences-a-php-developer-will-notice",
+  "published": "2026-12-18T13:34:36"
  },
  {
   "blog_name": "Atomic Object",
@@ -683,6 +732,13 @@
   "blog_url": "https://openai.com/news/",
   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
   "link": "https://openai.com/business/customer-stories/qodo",
+  "published": "2026-12-18T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Kling 4.5 Preview now available on AI Gateway",
+  "link": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
   "published": "2026-12-18T00:00:00"
  },
  {
@@ -1062,6 +1118,13 @@
   "title": "Handling Interrupted Streams in the Laravel AI SDK",
   "link": "https://laravel-news.com/laravel-ai-interrupted-streams?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
   "published": "2026-12-17T14:00:00"
+ },
+ {
+  "blog_name": "Freek Van der Herten",
+  "blog_url": "https://murze.be/",
+  "title": "The Super Developer",
+  "link": "https://freek.dev/3263-the-super-developer",
+  "published": "2026-12-17T13:57:34"
  },
  {
   "blog_name": "Laravel",
@@ -1720,6 +1783,13 @@
   "title": "Vercel Flags now shows SDK key usage",
   "link": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
   "published": "2026-12-16T12:33:00"
+ },
+ {
+  "blog_name": "Freek Van der Herten",
+  "blog_url": "https://murze.be/",
+  "title": "Thoughts on Laravel Rust & Go",
+  "link": "https://freek.dev/3262-thoughts-on-laravel-rust-go",
+  "published": "2026-12-16T12:30:00"
  },
  {
   "blog_name": "Hugging Face",
@@ -2392,6 +2462,13 @@
   "title": "Self-service AWS PrivateLink for ClickHouse Managed Postgres",
   "link": "https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres",
   "published": "2026-12-15T12:46:21"
+ },
+ {
+  "blog_name": "Freek Van der Herten",
+  "blog_url": "https://murze.be/",
+  "title": "Laravel for Rust Keeps the Names. Here Are 10 Places Where the Behaviour Changes",
+  "link": "https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes",
+  "published": "2026-12-15T12:30:00"
  },
  {
   "blog_name": "Hostinger",
@@ -3127,6 +3204,13 @@
   "title": "Anthropic CEO Dario Amodei Says 'We Don't Know How' AI Models Work, But Believes It's Safer Than Predicted",
   "link": "https://slashdot.org/story/26/12/14/0657203/anthropic-ceo-dario-amodei-says-we-dont-know-how-ai-models-work-but-believes-its-safer-than-predicted?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-14T12:34:00"
+ },
+ {
+  "blog_name": "Freek Van der Herten",
+  "blog_url": "https://murze.be/",
+  "title": "The impact of Chrome moving away from P-256 certificates",
+  "link": "https://freek.dev/3260-the-impact-of-chrome-moving-away-from-p-256-certificates",
+  "published": "2026-12-14T12:30:00"
  },
  {
   "blog_name": "Thomas Young",
