@@ -1,5 +1,47 @@
 [
  {
+  "blog_name": "Chris Wellons",
+  "blog_url": "http://nullprogram.com/",
+  "title": "How to write a WebAssembly plugin for Prospero",
+  "link": "https://nullprogram.com/blog/2026/12/20/",
+  "published": "2026-12-20T22:12:12"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Dune Director, Actor Criticize AI as 'Dunesday' Smashes Box Office Records",
+  "link": "https://entertainment.slashdot.org/story/26/12/20/2150221/dune-director-actor-criticize-ai-as-dunesday-smashes-box-office-records?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-20T21:52:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "US Congress Renews Warrantless Wiretap Law - For Six Months",
+  "link": "https://news.slashdot.org/story/26/12/20/1823222/us-congress-renews-warrantless-wiretap-law---for-six-months?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-20T19:34:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Iran and Iraq Ban 'Grand Theft Auto VI'. More Arab Countries Also Considering Bans",
+  "link": "https://games.slashdot.org/story/26/12/20/177244/iran-and-iraq-ban-grand-theft-auto-vi-more-arab-countries-also-considering-bans?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-20T18:34:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Did US Ignore Warnings of 'Systemic, Industrial-scale Diversion' of Nvidia AI Chips to China?",
+  "link": "https://news.slashdot.org/story/26/12/20/065252/did-us-ignore-warnings-of-systemic-industrial-scale-diversion-of-nvidia-ai-chips-to-china?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-20T17:34:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Skydance Expands Xbox-Based Productions With 'Halo' Movie, 'Warcraft' TV Show",
+  "link": "https://games.slashdot.org/story/26/12/20/042223/skydance-expands-xbox-based-productions-with-halo-movie-warcraft-tv-show?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-20T16:34:00"
+ },
+ {
   "blog_name": "Real Python",
   "blog_url": "https://realpython.com/blog/",
   "title": "Python's deque: Implement Efficient Queues and Stacks",
@@ -102,6 +144,27 @@
   "blog_url": "http://code.dblock.org/",
   "title": "Using AI to Auto Update My GitHub Public Profile",
   "link": "https://code.dblock.org/2026/12/20/using-ai-to-auto-update-my-github-public-profile.html",
+  "published": "2026-12-20T00:00:00"
+ },
+ {
+  "blog_name": "Josh Sherman",
+  "blog_url": "https://joshtronic.com/",
+  "title": "Thanksgiving Burger",
+  "link": "https://joshtronic.com/2026/12/20/thanksgiving-burger/",
+  "published": "2026-12-20T00:00:00"
+ },
+ {
+  "blog_name": "Nicolas Fränkel",
+  "blog_url": "https://blog.frankel.ch/",
+  "title": "Property-based testing (vs. mutation testing)",
+  "link": "https://blog.frankel.ch/property-based-testing-vs-mutation-testing/",
+  "published": "2026-12-20T00:00:00"
+ },
+ {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "Remediation as a service: turning security findings into changes teams can ship",
+  "link": "https://www.thoughtworks.com/insights/blog/security/remediation-as-a-service-turning-security-findings-changes-teams-can-ship",
   "published": "2026-12-20T00:00:00"
  },
  {
@@ -53422,6 +53485,13 @@
   "title": "The Quiet Shift: How AI Is Reshaping Product Work",
   "link": "https://devblog.kogan.com/blog/the-quiet-shift-how-ai-is-reshaping-product-work",
   "published": "2026-05-03T09:11:35"
+ },
+ {
+  "blog_name": "Marcelo Rinesi",
+  "blog_url": "https://blog.rinesi.com/",
+  "title": "Odds and Ends",
+  "link": "https://blog.rinesi.com/2026/05/odds-and-ends",
+  "published": "2026-05-03T03:00:00"
  },
  {
   "blog_name": "Bartlomiej Filipek",
