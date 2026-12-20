@@ -1,5 +1,68 @@
 [
  {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python's deque: Implement Efficient Queues and Stacks",
+  "link": "https://realpython.com/python-deque/",
+  "published": "2026-12-20T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Exploring HTTPS With Python",
+  "link": "https://realpython.com/python-https/",
+  "published": "2026-12-20T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python's sum(): The Pythonic Way to Sum Values",
+  "link": "https://realpython.com/python-sum-function/",
+  "published": "2026-12-20T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Invalid Syntax in Python: What It Means and How to Fix It",
+  "link": "https://realpython.com/invalid-syntax-python/",
+  "published": "2026-12-20T14:00:00"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "On Living in an AI Age – What C.S. Lewis Taught Me About AI Anxiety",
+  "link": "https://spin.atomicobject.com/on-living-in-an-ai-age-what-c-s-lewis-taught-me-about-ai-anxiety/",
+  "published": "2026-12-20T13:00:36"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "First Radial Plate Manufactured For Proxima Stellarator Fusion Power Plant",
+  "link": "https://hardware.slashdot.org/story/26/12/20/0643233/first-radial-plate-manufactured-for-proxima-stellarator-fusion-power-plant?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-20T12:34:00"
+ },
+ {
+  "blog_name": "Thomas Young",
+  "blog_url": "http://upcoder.com",
+  "title": "Merkle Trees: One Key for Many Signatures",
+  "link": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures",
+  "published": "2026-12-20T11:10:03"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "XKCD Comic 'Internet Friends' Raises Question: Has the Internet Lost Its Sense of Community?",
+  "link": "https://tech.slashdot.org/story/26/12/20/0815228/xkcd-comic-internet-friends-raises-question-has-the-internet-lost-its-sense-of-community?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-20T09:34:00"
+ },
+ {
+  "blog_name": "Wix Engineering",
+  "blog_url": "https://www.wix.engineering/",
+  "title": "How We Made Millions of Wix Businesses Discoverable by AI Agents in a Single Day",
+  "link": "https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day",
+  "published": "2026-12-20T08:29:22"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "'I'm Resigning from Google DeepMind. We Must Slow AI Development - Now'",
@@ -32,6 +95,13 @@
   "blog_url": "http://www.codenameone.com/blog.html",
   "title": "We Moved Our Production Cloud Off Spring Boot. Here's What Broke.",
   "link": "https://www.codenameone.com/blog/we-moved-our-cloud-off-spring-boot/",
+  "published": "2026-12-20T00:00:00"
+ },
+ {
+  "blog_name": "Daniel Doubrovkine (dB.)",
+  "blog_url": "http://code.dblock.org/",
+  "title": "Using AI to Auto Update My GitHub Public Profile",
+  "link": "https://code.dblock.org/2026/12/20/using-ai-to-auto-update-my-github-public-profile.html",
   "published": "2026-12-20T00:00:00"
  },
  {
