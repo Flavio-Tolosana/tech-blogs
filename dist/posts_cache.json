@@ -1,10 +1,157 @@
 [
  {
+  "blog_name": "Nubank",
+  "blog_url": "https://building.nubank.com/",
+  "title": "Toronto & Nu: One year of building the purple future from Canada",
+  "link": "https://building.nu.com/toronto-nu-one-year-of-building-the-purple-future-from-canada/",
+  "published": "2026-12-21T14:16:20"
+ },
+ {
+  "blog_name": "Freek Van der Herten",
+  "blog_url": "https://murze.be/",
+  "title": "Three Languages, One Laravel: Which Should You Choose?",
+  "link": "https://freek.dev/3265-three-languages-one-laravel-which-should-you-choose",
+  "published": "2026-12-21T14:00:01"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Introducing global rate limiting",
+  "link": "https://blog.cloudflare.com/global-rate-limiting/",
+  "published": "2026-12-21T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Linear Algebra in Python: Matrix Inverses and Least Squares",
+  "link": "https://realpython.com/python-linear-algebra/",
+  "published": "2026-12-21T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Using the \"and\" Boolean Operator in Python",
+  "link": "https://realpython.com/python-and-operator/",
+  "published": "2026-12-21T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Using the \"not\" Boolean Operator in Python",
+  "link": "https://realpython.com/python-not-operator/",
+  "published": "2026-12-21T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Django Templates: Built-in Tags and Filters",
+  "link": "https://realpython.com/django-templates-tags-filters/",
+  "published": "2026-12-21T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Representing Rational Numbers With Python Fractions",
+  "link": "https://realpython.com/python-fractions/",
+  "published": "2026-12-21T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Protect Your Laravel Rust Watchlist with Sign-In (Part 3)",
+  "link": "https://laravel-news.com/laravel-rust-watchlist-sign-in?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-21T14:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Introducing OpenAI Voyager",
+  "link": "https://openai.com/index/voyager",
+  "published": "2026-12-21T14:00:00"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "Hostinger weekly product updates: Week 51, 2026",
+  "link": "https://www.hostinger.com/blog/product-updates-week-51-2026/",
+  "published": "2026-12-21T13:10:58"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "Build Understanding, Not Cognitive Debt",
+  "link": "https://spin.atomicobject.com/ai-cognitive-debt-developers/",
+  "published": "2026-12-21T13:00:11"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Why a Former Google AI Researcher Thinks Slower Development Could Help Keep AI Safe",
+  "link": "https://tech.slashdot.org/story/26/12/21/0049214/why-a-former-google-ai-researcher-thinks-slower-development-could-help-keep-ai-safe?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-21T12:34:00"
+ },
+ {
+  "blog_name": "Federico Tomassetti",
+  "blog_url": "https://tomassetti.me/",
+  "title": "What It Means to Prove an LLM Migration Correct",
+  "link": "https://tomassetti.me/what-it-means-to-prove-an-llm-migration-correct/",
+  "published": "2026-12-21T09:22:01"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "X.Org Is Alive and Just Released Its First Major X Server Update in Five Years",
+  "link": "https://tech.slashdot.org/story/26/12/21/0510250/xorg-is-alive-and-just-released-its-first-major-x-server-update-in-five-years?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-21T08:45:00"
+ },
+ {
+  "blog_name": "Scrapinghub",
+  "blog_url": "https://blog.scrapinghub.com/",
+  "title": "Zyte Wrapped 2026: The year in data",
+  "link": "https://www.zyte.com/blog/zyte-wrapped-2026/",
+  "published": "2026-12-21T08:00:04"
+ },
+ {
+  "blog_name": "Nordic APIs",
+  "blog_url": "https://nordicapis.com/blog/",
+  "title": "Agentic AI and API Security: Industry Experts Weigh In",
+  "link": "https://nordicapis.com/agentic-ai-and-api-security-industry-experts-weigh-in/",
+  "published": "2026-12-21T08:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "BotID checks now include reason categories",
+  "link": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+  "published": "2026-12-21T07:00:00"
+ },
+ {
   "blog_name": "Daniel Stenberg",
   "blog_url": "https://daniel.haxx.se/blog/",
   "title": "curl 2026 unwrapped with graphs",
   "link": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/",
   "published": "2026-12-21T06:57:37"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "DIRect Insult",
+  "link": "https://thedailywtf.com/articles/direct-insult",
+  "published": "2026-12-21T06:30:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "link": "https://openai.com/index/gpt-ada-physics",
+  "published": "2026-12-21T06:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "The next generation of game development",
+  "link": "https://openai.com/index/next-generation-game-development",
+  "published": "2026-12-21T05:44:00"
  },
  {
   "blog_name": "Slashdot",
@@ -88,6 +235,13 @@
   "blog_url": "http://www.codenameone.com/blog.html",
   "title": "Hand Out a Link, Approve Your Beta Testers Later",
   "link": "https://www.codenameone.com/blog/hand-out-a-link-approve-beta-testers-later/",
+  "published": "2026-12-21T00:00:00"
+ },
+ {
+  "blog_name": "Trivago",
+  "blog_url": "http://tech.trivago.com/",
+  "title": "The Web Performance Journey at trivago, Part 4: Defending the Gains",
+  "link": "https://tech.trivago.com/post/2026-12-21-web-performance-journey-part-4-defending-the-gains/",
   "published": "2026-12-21T00:00:00"
  },
  {
@@ -208,6 +362,13 @@
   "title": "How We Made Millions of Wix Businesses Discoverable by AI Agents in a Single Day",
   "link": "https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day",
   "published": "2026-12-20T08:29:22"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python dateparser: Returning timezone-aware datetimes",
+  "link": "https://lernerpython.com/2026/12/20/python-dateparser-returning-timezone-aware-datetimes/",
+  "published": "2026-12-20T07:00:00"
  },
  {
   "blog_name": "Slashdot",
@@ -59500,6 +59661,13 @@
   "published": "2022-04-03T03:03:52"
  },
  {
+  "blog_name": "Andrew Brampton",
+  "blog_url": "https://blog.bramp.net/",
+  "title": "3D Printing a Lightsaber",
+  "link": "https://blog.bramp.net/post/2022/04/02/3d-printing-a-lightsaber/",
+  "published": "2022-04-03T03:03:52"
+ },
+ {
   "blog_name": "Bohops",
   "blog_url": "https://bohops.com/",
   "title": "Unmanaged Code Execution with .NET Dynamic PInvoke",
@@ -59878,6 +60046,20 @@
   "published": "2021-09-16T09:05:33"
  },
  {
+  "blog_name": "Andrew Brampton",
+  "blog_url": "https://blog.bramp.net/",
+  "title": "Compress and Backup",
+  "link": "https://blog.bramp.net/post/2021/09/12/compress-and-backup/",
+  "published": "2021-09-12T20:45:51"
+ },
+ {
+  "blog_name": "Andrew Brampton",
+  "blog_url": "https://blog.bramp.net/",
+  "title": "Recovering a RAID-5 Intel Storage Matrix on Linux (without the hardware)",
+  "link": "https://blog.bramp.net/post/2021/09/12/recovering-a-raid-5-intel-storage-matrix-on-linux-without-the-hardware/",
+  "published": "2021-09-12T20:09:07"
+ },
+ {
   "blog_name": "Schakko",
   "blog_url": "https://schakko.de",
   "title": "Deploying PHP 8.0 applications with Azure App Service",
@@ -60046,6 +60228,13 @@
   "published": "2021-04-10T12:00:00"
  },
  {
+  "blog_name": "Andrew Brampton",
+  "blog_url": "https://blog.bramp.net/",
+  "title": "Alternative Milks",
+  "link": "https://blog.bramp.net/post/2021/04/03/alternative-milks/",
+  "published": "2021-04-03T19:44:51"
+ },
+ {
   "blog_name": "RBI Tech",
   "blog_url": "https://medium.com/rbi-tech",
   "title": "Staying Connected",
@@ -60177,6 +60366,13 @@
   "title": "Farewell, Mozilla",
   "link": "https://armenzg.medium.com/farewell-mozilla-5d52b7110194?source=rss-d4d8839a88ef------2",
   "published": "2020-12-31T19:16:28"
+ },
+ {
+  "blog_name": "Andrew Brampton",
+  "blog_url": "https://blog.bramp.net/",
+  "title": "Local HTTPS Server for development",
+  "link": "https://blog.bramp.net/post/2020/12/27/local-https-server-for-development/",
+  "published": "2020-12-27T17:14:22"
  },
  {
   "blog_name": "Mozilla Release Engineering",
