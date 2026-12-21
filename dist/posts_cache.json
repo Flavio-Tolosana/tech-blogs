@@ -1,5 +1,278 @@
 [
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "'Aliens' and 'Terminator' Actor Lance Henriksen Dies At 86",
+  "link": "https://entertainment.slashdot.org/story/26/12/21/1949240/aliens-and-terminator-actor-lance-henriksen-dies-at-86?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-21T23:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel CI now supports Cursor Origin repositories",
+  "link": "https://vercel.com/changelog/vercel-ci-now-supports-cursor-origin-repositories",
+  "published": "2026-12-21T22:50:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Meta Launches Muse Network To Let AI Agents Talk to Each Other",
+  "link": "https://tech.slashdot.org/story/26/12/21/2114218/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-21T22:00:00"
+ },
+ {
+  "blog_name": "Berkeley AI Research (BAIR)",
+  "blog_url": "https://bair.berkeley.edu/blog/",
+  "title": "Hardening Neural Networks for Space",
+  "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+  "published": "2026-12-21T21:30:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+  "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+  "published": "2026-12-21T21:20:55"
+ },
+ {
+  "blog_name": "Docker",
+  "blog_url": "https://blog.docker.com/",
+  "title": "How to Sandbox Claude Code: Run It Unattended, Safely",
+  "link": "https://www.docker.com/blog/how-to-sandbox-claude-code/",
+  "published": "2026-12-21T21:04:02"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Anthropic Debuts Opus 5.6 and Sonnet 5.6 With Controversial Restrictions On AI Research",
+  "link": "https://slashdot.org/story/26/12/21/1937241/anthropic-debuts-opus-56-and-sonnet-56-with-controversial-restrictions-on-ai-research?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-21T21:00:00"
+ },
+ {
+  "blog_name": "Berkeley AI Research (BAIR)",
+  "blog_url": "https://bair.berkeley.edu/blog/",
+  "title": "Learning Continually from Inference Compute",
+  "link": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+  "published": "2026-12-21T20:54:00"
+ },
+ {
+  "blog_name": "Docker",
+  "blog_url": "https://blog.docker.com/",
+  "title": "Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run",
+  "link": "https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/",
+  "published": "2026-12-21T20:43:27"
+ },
+ {
+  "blog_name": "Martin Fowler",
+  "blog_url": "https://martinfowler.com/",
+  "title": "Fragments: December 21",
+  "link": "https://martinfowler.com/fragments/2026-12-21.html",
+  "published": "2026-12-21T20:38:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Flock To Delete Records That Show What Cops Use Flock For",
+  "link": "https://yro.slashdot.org/story/26/12/21/1737255/flock-to-delete-records-that-show-what-cops-use-flock-for?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-21T20:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+  "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+  "published": "2026-12-21T19:58:28"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+  "link": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+  "published": "2026-12-21T19:48:44"
+ },
+ {
+  "blog_name": "Medium",
+  "blog_url": "https://medium.com/medium-eng",
+  "title": "Reverse Engineering our own algorithm for Better Recommendation Explanations",
+  "link": "https://medium.engineering/reverse-engineering-our-own-algorithm-for-better-recommendation-explanations-bd7ed791be14?source=rss----2817475205d3---4",
+  "published": "2026-12-21T19:31:02"
+ },
+ {
+  "blog_name": "Amazon Science",
+  "blog_url": "https://www.amazon.science/",
+  "title": "Extremely sparse supervision in LLM post-training",
+  "link": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
+  "published": "2026-12-21T19:08:37"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+  "link": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+  "published": "2026-12-21T19:01:49"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+  "link": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+  "published": "2026-12-21T19:00:09"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Microsoft CEO Warns AI Could Pose a 'Permanent Tax' On Businesses Defending Against Cyberattacks",
+  "link": "https://it.slashdot.org/story/26/12/21/1719231/microsoft-ceo-warns-ai-could-pose-a-permanent-tax-on-businesses-defending-against-cyberattacks?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-21T19:00:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Insights Powered by Diagnostics",
+  "link": "https://www.databricks.com/blog/insights-powered-diagnostics",
+  "published": "2026-12-21T18:59:19"
+ },
+ {
+  "blog_name": "Amazon Science",
+  "blog_url": "https://www.amazon.science/",
+  "title": "Amazon Research Awards recipients announced",
+  "link": "https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced",
+  "published": "2026-12-21T18:22:09"
+ },
+ {
+  "blog_name": "Netflix",
+  "blog_url": "https://medium.com/netflix-techblog",
+  "title": "Building a Real-Time Ads Entity Graph",
+  "link": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+  "published": "2026-12-21T18:20:37"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "published": "2026-12-21T18:12:39"
+ },
+ {
+  "blog_name": ".NET",
+  "blog_url": "https://blogs.msdn.microsoft.com/dotnet/",
+  "title": "QR scanning, photo effects, and live filters in CameraView v9",
+  "link": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/",
+  "published": "2026-12-21T18:05:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "AI for insurance underwriting, built on your own data",
+  "link": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+  "published": "2026-12-21T18:00:00"
+ },
+ {
+  "blog_name": "Whatnot Engineering",
+  "blog_url": "https://medium.com/whatnot-engineering",
+  "title": "Whatnot Engineering in 2026",
+  "link": "https://medium.com/whatnot-engineering/whatnot-engineering-in-2026-ec3337678a2f?source=rss----162aeca881b0---4",
+  "published": "2026-12-21T17:50:12"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "Accompagner une équipe vers l'usage des agents : ce qui évolue et les nouveaux champs à couvrir",
+  "link": "https://blog.octo.com/accompagner-une-equipe-vers-lusage-des-agents--ce-qui-evolue-et-les-nouveaux-champs-a-couvrir",
+  "published": "2026-12-21T17:46:43"
+ },
+ {
+  "blog_name": "Heroku",
+  "blog_url": "https://www.heroku.com/blog/",
+  "title": "PQC Readiness: How Post-Quantum TLS Protects Your Heroku Apps",
+  "link": "https://www.heroku.com/blog/pqc-readiness-how-post-quantum-tls-protects-your-heroku-apps/",
+  "published": "2026-12-21T17:39:20"
+ },
+ {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "Highlights from Git 2.98",
+  "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+  "published": "2026-12-21T17:30:16"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Multi-AI on Databricks: the 2026 models and how to choose",
+  "link": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
+  "published": "2026-12-21T17:25:00"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "So Your Agent Is Testing Its Own Assumptions",
+  "link": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
+  "published": "2026-12-21T17:17:53"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "published": "2026-12-21T17:08:49"
+ },
+ {
+  "blog_name": "Facebook",
+  "blog_url": "https://code.facebook.com/posts/",
+  "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+  "link": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+  "published": "2026-12-21T17:00:08"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Production ML for the agentic era: 2026 in review",
+  "link": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
+  "published": "2026-12-21T16:45:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "chmig: Migrating the unmigrateable",
+  "link": "https://clickhouse.com/blog/chmig-migrating-the-unmigrateable",
+  "published": "2026-12-21T16:10:56"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Getting ready for 2026 results: A look back on Developer Survey findings",
+  "link": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/",
+  "published": "2026-12-21T16:07:31"
+ },
+ {
+  "blog_name": "Pinterest",
+  "blog_url": "https://medium.com/@Pinterest_Engineering",
+  "title": "Building a More Adaptive and Engaging Ads Retrieval System at Pinterest",
+  "link": "https://medium.com/@Pinterest_Engineering/building-a-more-adaptive-and-engaging-ads-retrieval-system-at-pinterest-30d15a0336d7?source=rss-ef81ef829bcb------2",
+  "published": "2026-12-21T16:01:02"
+ },
+ {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "These are the Copilot skills GitHub employees use every day",
+  "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+  "published": "2026-12-21T16:00:00"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "Designing for Memory: 197 Historias Ilustradas, from Book to Web",
+  "link": "https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/",
+  "published": "2026-12-21T15:49:08"
+ },
+ {
+  "blog_name": "Raymond Chen",
+  "blog_url": "https://blogs.msdn.microsoft.com/oldnewthing/",
+  "title": "Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering",
+  "link": "https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/",
+  "published": "2026-12-21T15:00:00"
+ },
+ {
   "blog_name": "Nubank",
   "blog_url": "https://building.nubank.com/",
   "title": "Toronto & Nu: One year of building the purple future from Canada",
@@ -84,6 +357,13 @@
   "published": "2026-12-21T13:00:11"
  },
  {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+  "link": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+  "published": "2026-12-21T13:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Why a Former Google AI Researcher Thinks Slower Development Could Help Keep AI Safe",
@@ -123,6 +403,13 @@
   "blog_url": "https://vercel.com/blog",
   "title": "BotID checks now include reason categories",
   "link": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+  "published": "2026-12-21T07:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Debug request latency with vercel httpstat",
+  "link": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
   "published": "2026-12-21T07:00:00"
  },
  {
@@ -242,6 +529,55 @@
   "blog_url": "http://tech.trivago.com/",
   "title": "The Web Performance Journey at trivago, Part 4: Defending the Gains",
   "link": "https://tech.trivago.com/post/2026-12-21-web-performance-journey-part-4-defending-the-gains/",
+  "published": "2026-12-21T00:00:00"
+ },
+ {
+  "blog_name": "Evil Martians",
+  "blog_url": "https://evilmartians.com/chronicles/",
+  "title": "Choosing a tech stack in 2027? Here's what YC's Top 100 use",
+  "link": "https://evilmartians.com/chronicles/choosing-a-tech-stack-heres-what-ycs-top-100-use",
+  "published": "2026-12-21T00:00:00"
+ },
+ {
+  "blog_name": "Okta",
+  "blog_url": "https://developer.okta.com/blog/",
+  "title": "Okta Developer Connect Bengaluru 2026 Recap",
+  "link": "https://developer.okta.com/blog/2026/12/21/okta-developer-connect-bengaluru-2026-recap/",
+  "published": "2026-12-21T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "SubQ Savant 1.5 now available on AI Gateway",
+  "link": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+  "published": "2026-12-21T00:00:00"
+ },
+ {
+  "blog_name": "Elastic",
+  "blog_url": "https://www.elastic.co/blog/category/engineering",
+  "title": "NSPM-19 readiness: Requirements, deadlines, and next steps",
+  "link": "https://www.elastic.co/blog/nspm-19-requirements-and-deadlines",
+  "published": "2026-12-21T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "published": "2026-12-21T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Debug production during a code freeze with Live Debugger",
+  "link": "https://www.datadoghq.com/blog/debug-production-code-freeze/",
+  "published": "2026-12-21T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Optimizing Postgres at Datadog: Rooting out costly queries with Database Monitoring",
+  "link": "https://www.datadoghq.com/blog/dbm-optimizing-costly-postgres-queries/",
   "published": "2026-12-21T00:00:00"
  },
  {
@@ -749,6 +1085,13 @@
   "published": "2026-12-18T15:02:28"
  },
  {
+  "blog_name": "Raymond Chen",
+  "blog_url": "https://blogs.msdn.microsoft.com/oldnewthing/",
+  "title": "How do I parse the XML from an MMC snap-in to get the icon?",
+  "link": "https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/",
+  "published": "2026-12-18T15:00:00"
+ },
+ {
   "blog_name": "Amex GBT Technology",
   "blog_url": "https://medium.com/amex-gbt-technology",
   "title": "Building a multi-agent orchestrator for travel with LangGraph and A2A",
@@ -1225,6 +1568,13 @@
   "published": "2026-12-17T21:24:13"
  },
  {
+  "blog_name": "Microsoft TypeScript",
+  "blog_url": "https://devblogs.microsoft.com/typescript/",
+  "title": "Announcing TypeScript 7.1",
+  "link": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+  "published": "2026-12-17T21:19:39"
+ },
+ {
   "blog_name": "AWS Machine Learning",
   "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
   "title": "Build and refine dashboards through conversation in AWS Quick",
@@ -1342,6 +1692,13 @@
   "title": "AI for investment research, built on your own data",
   "link": "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
   "published": "2026-12-17T18:10:00"
+ },
+ {
+  "blog_name": ".NET",
+  "blog_url": "https://blogs.msdn.microsoft.com/dotnet/",
+  "title": "What’s new for AI in .NET 11",
+  "link": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/",
+  "published": "2026-12-17T18:05:00"
  },
  {
   "blog_name": "Pinterest",
@@ -1482,6 +1839,13 @@
   "title": "Node.js 26.15.1 (LTS)",
   "link": "https://nodejs.org/en/blog/release/v26.15.1",
   "published": "2026-12-17T15:18:49"
+ },
+ {
+  "blog_name": "Raymond Chen",
+  "blog_url": "https://blogs.msdn.microsoft.com/oldnewthing/",
+  "title": "What was the native font control in the common controls library?",
+  "link": "https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/",
+  "published": "2026-12-17T15:00:00"
  },
  {
   "blog_name": "Martin Fowler",
@@ -2104,6 +2468,13 @@
   "blog_url": "https://tailscale.com/blog",
   "title": "Secret Agent Men: How I vibe-coded \"Bankee Doodle\" on local models",
   "link": "https://tailscale.com/blog/vibe-coding-lm-studio-local-models",
+  "published": "2026-12-16T15:00:00"
+ },
+ {
+  "blog_name": "Raymond Chen",
+  "blog_url": "https://blogs.msdn.microsoft.com/oldnewthing/",
+  "title": "How can my top-level window intercept all keyboard messages destinated for child windows?",
+  "link": "https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/",
   "published": "2026-12-16T15:00:00"
  },
  {
