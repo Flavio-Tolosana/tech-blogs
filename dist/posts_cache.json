@@ -1,5 +1,54 @@
 [
  {
+  "blog_name": "Confluent",
+  "blog_url": "https://www.confluent.io/blog",
+  "title": "Your Business, Always Current: Wherever It Runs",
+  "link": "https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/",
+  "published": "2026-12-22T06:31:15"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Can physics fix your LLM's hallucinations?",
+  "link": "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/",
+  "published": "2026-12-22T05:40:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "SpaceX Launches Starship Aiming For First Double-Catch",
+  "link": "https://science.slashdot.org/story/26/12/22/0013203/spacex-launches-starship-aiming-for-first-double-catch?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-22T03:30:00"
+ },
+ {
+  "blog_name": "Thoughtbot",
+  "blog_url": "https://robots.thoughtbot.com/",
+  "title": "100 companies using Rails in 2027",
+  "link": "https://feed.thoughtbot.com/link/24077/17574678/100-companies-using-rails-in-2027",
+  "published": "2026-12-22T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Vibe Code 3D Apps That Compile: A three.js API in Java",
+  "link": "https://www.codenameone.com/blog/vibe-code-3d-apps-that-compile/",
+  "published": "2026-12-22T00:00:00"
+ },
+ {
+  "blog_name": "Simon Willison",
+  "blog_url": "http://simonwillison.net/",
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "published": "2026-12-21T23:47:39"
+ },
+ {
+  "blog_name": "Hayden James",
+  "blog_url": "https://haydenjames.io/",
+  "title": "Ubuntu kernel security patches: what happened and how to check your servers",
+  "link": "https://linuxblog.io/ubuntu-kernel-security-patches/",
+  "published": "2026-12-21T23:45:30"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "'Aliens' and 'Terminator' Actor Lance Henriksen Dies At 86",
@@ -11,6 +60,13 @@
   "blog_url": "https://vercel.com/blog",
   "title": "Vercel CI now supports Cursor Origin repositories",
   "link": "https://vercel.com/changelog/vercel-ci-now-supports-cursor-origin-repositories",
+  "published": "2026-12-21T22:50:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel CI now supports Grok Origin repositories",
+  "link": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
   "published": "2026-12-21T22:50:00"
  },
  {
@@ -578,6 +634,20 @@
   "blog_url": "https://www.datadoghq.com/blog/engineering/",
   "title": "Optimizing Postgres at Datadog: Rooting out costly queries with Database Monitoring",
   "link": "https://www.datadoghq.com/blog/dbm-optimizing-costly-postgres-queries/",
+  "published": "2026-12-21T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel Schedules now supports the Container Runtime",
+  "link": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+  "published": "2026-12-21T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
   "published": "2026-12-21T00:00:00"
  },
  {
@@ -53982,6 +54052,13 @@
   "title": "The Problem of Pedagogy in Advanced Mathematics",
   "link": "https://susam.net/advanced-mathematics-pedagogy.html",
   "published": "2026-05-11T00:00:00"
+ },
+ {
+  "blog_name": "Marcelo Rinesi",
+  "blog_url": "https://blog.rinesi.com/",
+  "title": "Spectral",
+  "link": "https://blog.rinesi.com/2026/05/spectral",
+  "published": "2026-05-10T03:00:00"
  },
  {
   "blog_name": "Advanced Web Machinery",
