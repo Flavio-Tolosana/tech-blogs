@@ -1,10 +1,164 @@
 [
  {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Web Analytics custom events now support up to 64 properties",
+  "link": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+  "published": "2026-12-22T16:26:00"
+ },
+ {
+  "blog_name": "Google DeepMind",
+  "blog_url": "https://deepmind.google/discover/blog/",
+  "title": "Bringing real-time security oversight to AI agents",
+  "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "published": "2026-12-22T14:02:46"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python's zipfile: Manipulate Your ZIP Files Efficiently",
+  "link": "https://realpython.com/python-zipfile/",
+  "published": "2026-12-22T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Build a Social Network With Django – Part 1",
+  "link": "https://realpython.com/django-social-network-1/",
+  "published": "2026-12-22T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Build a Django Front End With Bulma – Part 2",
+  "link": "https://realpython.com/django-social-front-end-2/",
+  "published": "2026-12-22T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Using the Python defaultdict Type for Handling Missing Keys",
+  "link": "https://realpython.com/python-defaultdict/",
+  "published": "2026-12-22T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Draw the Mandelbrot Set in Python",
+  "link": "https://realpython.com/mandelbrot-set-python/",
+  "published": "2026-12-22T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Send GitHub Release Alerts with Laravel Rust (Part 4)",
+  "link": "https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-22T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Combined Coverage for Sharded Test Runs in Pest v5.5",
+  "link": "https://laravel-news.com/pest-5-5-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-22T13:45:00"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "Deep Code Reviews, Now on a Sales Timeline",
+  "link": "https://spin.atomicobject.com/ai-codebase-review/",
+  "published": "2026-12-22T13:00:50"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "25,000 Nurses Across California On Strike Over Use of AI",
+  "link": "https://science.slashdot.org/story/26/12/22/0029227/25000-nurses-across-california-on-strike-over-use-of-ai?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-22T13:00:00"
+ },
+ {
+  "blog_name": "Duolingo Engineering",
+  "blog_url": "https://blog.duolingo.com/",
+  "title": "How to say “Cheers!” in 25 languages",
+  "link": "https://blog.duolingo.com/cheers-in-different-languages/",
+  "published": "2026-12-22T13:00:00"
+ },
+ {
+  "blog_name": "Federico Tomassetti",
+  "blog_url": "https://tomassetti.me/",
+  "title": "Proving an LLM Migration of Real RPG Code Correct: What It Cost and What It Found",
+  "link": "https://tomassetti.me/proving-an-llm-migration-of-real-rpg-code-correct/",
+  "published": "2026-12-22T12:40:57"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+  "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+  "published": "2026-12-22T10:00:00"
+ },
+ {
+  "blog_name": "Nordic APIs",
+  "blog_url": "https://nordicapis.com/blog/",
+  "title": "Automated API Governance: Preventing Schema Drift and Breaking Changes With OpenAPI Linters",
+  "link": "https://nordicapis.com/automated-api-governance-preventing-schema-drift-and-breaking-changes-with-openapi-linters/",
+  "published": "2026-12-22T08:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Robots Build Solar Farms As US Solar Power Growth Faces Labor Shortage",
+  "link": "https://hardware.slashdot.org/story/26/12/22/0222217/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-22T08:00:00"
+ },
+ {
+  "blog_name": "Lyft",
+  "blog_url": "https://eng.lyft.com/",
+  "title": "When simple beats optimal: how Lyft designs its airport marketplace",
+  "link": "https://eng.lyft.com/when-simple-beats-optimal-how-lyft-designs-its-airport-marketplace-7cde95d9e4bb?source=rss----25cd379abb8---4",
+  "published": "2026-12-22T07:40:38"
+ },
+ {
+  "blog_name": "Lyft",
+  "blog_url": "https://eng.lyft.com/",
+  "title": "From bandits to production: lessons from Lyft’s ML infrastructure journey",
+  "link": "https://eng.lyft.com/from-bandits-to-production-lessons-from-lyfts-ml-infrastructure-journey-8969771ce6a8?source=rss----25cd379abb8---4",
+  "published": "2026-12-22T07:38:42"
+ },
+ {
+  "blog_name": "Lyft",
+  "blog_url": "https://eng.lyft.com/",
+  "title": "What it takes to ship ETA models that 30 Lyft services depend on",
+  "link": "https://eng.lyft.com/what-it-takes-to-ship-eta-models-that-30-lyft-services-depend-on-0d0dfe230422?source=rss----25cd379abb8---4",
+  "published": "2026-12-22T07:36:58"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "ITU PP-26: Outcomes for the Internet technical community",
+  "link": "https://blog.apnic.net/2026/12/22/itu-pp-26-outcomes-for-the-internet-technical-community/",
+  "published": "2026-12-22T07:35:16"
+ },
+ {
+  "blog_name": "Lyft",
+  "blog_url": "https://eng.lyft.com/",
+  "title": "From your ETA to your price: the machine learning behind every Lyft ride",
+  "link": "https://eng.lyft.com/from-your-eta-to-your-price-the-machine-learning-behind-every-lyft-ride-b0d2f924a224?source=rss----25cd379abb8---4",
+  "published": "2026-12-22T07:31:47"
+ },
+ {
   "blog_name": "Confluent",
   "blog_url": "https://www.confluent.io/blog",
   "title": "Your Business, Always Current: Wherever It Runs",
   "link": "https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/",
   "published": "2026-12-22T06:31:15"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "CodeSOD: Zero Purpose",
+  "link": "https://thedailywtf.com/articles/zero-purpose",
+  "published": "2026-12-22T06:30:00"
  },
  {
   "blog_name": "Stack Overflow",
@@ -32,6 +186,41 @@
   "blog_url": "http://www.codenameone.com/blog.html",
   "title": "Vibe Code 3D Apps That Compile: A three.js API in Java",
   "link": "https://www.codenameone.com/blog/vibe-code-3d-apps-that-compile/",
+  "published": "2026-12-22T00:00:00"
+ },
+ {
+  "blog_name": "Auth0",
+  "blog_url": "https://auth0.com/blog/",
+  "title": "ConnectID for Auth0, Powered by Persona",
+  "link": "https://auth0.com/blog/connectid-for-auth0-powered-by-persona/",
+  "published": "2026-12-22T00:00:00"
+ },
+ {
+  "blog_name": "Snyk",
+  "blog_url": "https://snyk.io/blog",
+  "title": "pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing",
+  "link": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/",
+  "published": "2026-12-22T00:00:00"
+ },
+ {
+  "blog_name": "Elastic",
+  "blog_url": "https://www.elastic.co/blog/category/engineering",
+  "title": "Elastic Stack 8.19.27 released",
+  "link": "https://www.elastic.co/blog/elastic-stack-8-19-27-released",
+  "published": "2026-12-22T00:00:00"
+ },
+ {
+  "blog_name": "Elastic",
+  "blog_url": "https://www.elastic.co/blog/category/engineering",
+  "title": "Elastic Stack 9.5.9 released",
+  "link": "https://www.elastic.co/blog/elastic-stack-9-5-9-released",
+  "published": "2026-12-22T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Opening an OpenAI Office in Canada",
+  "link": "https://openai.com/index/opening-an-openai-office-in-canada",
   "published": "2026-12-22T00:00:00"
  },
  {
@@ -495,6 +684,13 @@
   "title": "The next generation of game development",
   "link": "https://openai.com/index/next-generation-game-development",
   "published": "2026-12-21T05:44:00"
+ },
+ {
+  "blog_name": "Toptal",
+  "blog_url": "https://www.toptal.com/blog/",
+  "title": "Digital Transformation in Healthcare: Solving the People and Process Challenge",
+  "link": "https://www.toptal.com/executive-guidance/healthcare-life-sciences/digital-transformation-in-healthcare",
+  "published": "2026-12-21T05:00:00"
  },
  {
   "blog_name": "Slashdot",
@@ -18148,6 +18344,13 @@
   "blog_url": "https://swizec.com/blog/",
   "title": "Software has no value",
   "link": "https://swizec.com/blog/software-has-no-value",
+  "published": "2026-11-14T00:00:00"
+ },
+ {
+  "blog_name": "Tomasz Gągor",
+  "blog_url": "https://gagor.pro/about/",
+  "title": "The Invincible",
+  "link": "https://gagor.pro/book/2026/the-invincible/",
   "published": "2026-11-14T00:00:00"
  },
  {
