@@ -2,9 +2,100 @@
  {
   "blog_name": "Vercel",
   "blog_url": "https://vercel.com/blog",
+  "title": "Updates to Vercel Agent Investigations in Observability Plus",
+  "link": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+  "published": "2026-12-22T22:00:00"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Introducing Autonomous WAF: The attack is in the pattern",
+  "link": "https://blog.cloudflare.com/autonomous-waf/",
+  "published": "2026-12-22T20:50:57"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "How we built UDP flood protection for Cloudflare Realtime",
+  "link": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+  "published": "2026-12-22T18:28:16"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Laravel Rust and Go v0.5: Localization and Database Retries",
+  "link": "https://laravel-news.com/laravel-rust-go-0-5-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-22T17:52:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Laravel Rust and Go AI SDKs: Agents, Tools, and Embeddings",
+  "link": "https://laravel-news.com/laravel-rust-go-ai-sdk?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-22T17:35:00"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+  "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+  "published": "2026-12-22T17:10:18"
+ },
+ {
+  "blog_name": "Docker",
+  "blog_url": "https://blog.docker.com/",
+  "title": "My 2026 in Agents",
+  "link": "https://www.docker.com/blog/my-2026-in-agents/",
+  "published": "2026-12-22T17:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Batch processing now available in beta on AI Gateway",
+  "link": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+  "published": "2026-12-22T17:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "Lessons From Strict Overcommit on Postgres",
+  "link": "https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres",
+  "published": "2026-12-22T16:34:02"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
   "title": "Web Analytics custom events now support up to 64 properties",
   "link": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
   "published": "2026-12-22T16:26:00"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "Building The Spark: A Composable Particle System, Rebuilt for WebGPU",
+  "link": "https://tympanus.net/codrops/2026/12/22/the-spark/",
+  "published": "2026-12-22T16:20:18"
+ },
+ {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "What if your data analytics agent can learn in between requests?",
+  "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+  "published": "2026-12-22T16:00:00"
+ },
+ {
+  "blog_name": "Gunnar Morling",
+  "blog_url": "https://www.morling.dev/blog/",
+  "title": "Now It Writes, Too: Hardwood 1.1 Is Out",
+  "link": "https://www.morling.dev/blog/now-it-writes-too-hardwood-1-1/",
+  "published": "2026-12-22T16:00:00"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Coding agents are giving everyone decision fatigue",
+  "link": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/",
+  "published": "2026-12-22T15:14:37"
  },
  {
   "blog_name": "Google DeepMind",
@@ -161,11 +252,25 @@
   "published": "2026-12-22T06:30:00"
  },
  {
+  "blog_name": "8th Light",
+  "blog_url": "https://8thlight.com/blog/",
+  "title": "10 wonderfully complicated problems we solved in 2026",
+  "link": "https://8thlight.com/insights/2026-year-in-review",
+  "published": "2026-12-22T06:00:00"
+ },
+ {
   "blog_name": "Stack Overflow",
   "blog_url": "https://stackoverflow.blog/engineering/",
   "title": "Can physics fix your LLM's hallucinations?",
   "link": "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/",
   "published": "2026-12-22T05:40:00"
+ },
+ {
+  "blog_name": "Snyk",
+  "blog_url": "https://snyk.io/blog",
+  "title": "NemesIIS Changed the Patch-to-Worm Clock - Snyk API & Web Detects It Today",
+  "link": "https://snyk.io/blog/nemesiis-changed-patch-to-worm-clock-snyk-api-web/",
+  "published": "2026-12-22T04:00:00"
  },
  {
   "blog_name": "Slashdot",
@@ -221,6 +326,34 @@
   "blog_url": "https://openai.com/news/",
   "title": "Opening an OpenAI Office in Canada",
   "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "published": "2026-12-22T00:00:00"
+ },
+ {
+  "blog_name": "Auth0",
+  "blog_url": "https://auth0.com/blog/",
+  "title": "Secure Your MCP Server With the Auth0 MCP SDKs",
+  "link": "https://auth0.com/blog/secure-mcp-server-auth0-mc-sdks/",
+  "published": "2026-12-22T00:00:00"
+ },
+ {
+  "blog_name": "Auth0",
+  "blog_url": "https://auth0.com/blog/",
+  "title": "Tokenomics: The Model You Are Running Is Probably the Wrong One",
+  "link": "https://auth0.com/blog/tokenomics/",
+  "published": "2026-12-22T00:00:00"
+ },
+ {
+  "blog_name": "Discord",
+  "blog_url": "https://blog.discordapp.com/",
+  "title": "Discord Update: December 22, 2026",
+  "link": "https://discord.com/blog/discord-update-december-22-2026",
+  "published": "2026-12-22T00:00:00"
+ },
+ {
+  "blog_name": "Snyk",
+  "blog_url": "https://snyk.io/blog",
+  "title": "LeaderboardCoup on skills.sh: what Snyk's scans of the malicious skills show",
+  "link": "https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/",
   "published": "2026-12-22T00:00:00"
  },
  {
@@ -690,6 +823,13 @@
   "blog_url": "https://www.toptal.com/blog/",
   "title": "Digital Transformation in Healthcare: Solving the People and Process Challenge",
   "link": "https://www.toptal.com/executive-guidance/healthcare-life-sciences/digital-transformation-in-healthcare",
+  "published": "2026-12-21T05:00:00"
+ },
+ {
+  "blog_name": "PubNub:",
+  "blog_url": "https://www.pubnub.com/blog/",
+  "title": "2026 Product Year in Review",
+  "link": "https://www.pubnub.com/blog/2026-product-year-in-review",
   "published": "2026-12-21T05:00:00"
  },
  {
@@ -9499,6 +9639,13 @@
   "published": "2026-12-03T00:00:00"
  },
  {
+  "blog_name": "Romes' Musings",
+  "blog_url": "https://alt-romes.github.io",
+  "title": "Using 4016017 threads and asynchronous exceptions to solve AoC1.1",
+  "link": "https://blog.romes.pt/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html",
+  "published": "2026-12-03T00:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Fortnite Finally Comes To Linux",
@@ -14935,6 +15082,13 @@
   "blog_url": "https://8thlight.com/blog/",
   "title": "How I shipped 39 PRs to prod as a non-developer",
   "link": "https://8thlight.com/insights/how-i-shipped-39-prs-to-prod-as-a-non-dev-2",
+  "published": "2026-11-20T06:00:00"
+ },
+ {
+  "blog_name": "8th Light",
+  "blog_url": "https://8thlight.com/blog/",
+  "title": "How I shipped 39 PRs to prod as a non-developer",
+  "link": "https://8thlight.com/insights/how-i-shipped-39-prs-to-prod-as-a-non-dev",
   "published": "2026-11-20T06:00:00"
  },
  {
@@ -54943,6 +55097,13 @@
   "published": "2026-04-01T00:00:00"
  },
  {
+  "blog_name": "Romes' Musings",
+  "blog_url": "https://alt-romes.github.io",
+  "title": "Running out of Disk Space in Production",
+  "link": "https://blog.romes.pt/posts/2026-04-01-running-out-of-disk-space-on-launch.html",
+  "published": "2026-04-01T00:00:00"
+ },
+ {
   "blog_name": "Robin Wilson",
   "blog_url": "http://blog.rtwilson.com/",
   "title": "How to decorate a simple but effective child’s birthday cake",
@@ -55762,6 +55923,13 @@
   "published": "2026-01-30T00:00:00"
  },
  {
+  "blog_name": "Romes' Musings",
+  "blog_url": "https://alt-romes.github.io",
+  "title": "How I turned my Anki side project into a Kickstarter: A Walkthrough",
+  "link": "https://blog.romes.pt/posts/2026-01-30-from-side-project-to-kickstarter-a-walkthrough.html",
+  "published": "2026-01-30T00:00:00"
+ },
+ {
   "blog_name": "Bazaarvoice",
   "blog_url": "https://blog.developer.bazaarvoice.com/",
   "title": "Crafting a Perfect Product Catalog",
@@ -56077,6 +56245,13 @@
   "published": "2026-01-07T00:00:00"
  },
  {
+  "blog_name": "Romes' Musings",
+  "blog_url": "https://alt-romes.github.io",
+  "title": "Haskell Debugger for GHC 9.14",
+  "link": "https://blog.romes.pt/posts/2026-01-07-haskell-debugger-for-ghc914.html",
+  "published": "2026-01-07T00:00:00"
+ },
+ {
   "blog_name": "Mercado Libre Tech",
   "blog_url": "https://medium.com/mercadolibre-tech",
   "title": "Security at scale: Preventing thousands of vulnerabilities without developer friction",
@@ -56354,6 +56529,13 @@
   "blog_url": "https://alt-romes.github.io",
   "title": "Lazy Linearity for a Core Functional Language (POPL 2026)",
   "link": "http://alt-romes.github.io/posts/2025-11-26-lazy-linearity-popl26.html",
+  "published": "2025-11-26T00:00:00"
+ },
+ {
+  "blog_name": "Romes' Musings",
+  "blog_url": "https://alt-romes.github.io",
+  "title": "Lazy Linearity for a Core Functional Language (POPL 2026)",
+  "link": "https://blog.romes.pt/posts/2025-11-26-lazy-linearity-popl26.html",
   "published": "2025-11-26T00:00:00"
  },
  {
