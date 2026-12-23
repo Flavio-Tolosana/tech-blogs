@@ -14,11 +14,151 @@
   "published": "2026-12-23T16:00:00"
  },
  {
+  "blog_name": "Tailscale",
+  "blog_url": "https://tailscale.com/blog",
+  "title": "Hack Week 2026: a Windows 98 client, jars for bugs, and Slack “RSS”",
+  "link": "https://tailscale.com/blog/hack-week-2026",
+  "published": "2026-12-23T15:00:00"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "From Blender to the Browser: The Paper, Ribbons and 3D Behind Clipo’s Homepage",
+  "link": "https://tympanus.net/codrops/2026/12/23/clipo/",
+  "published": "2026-12-23T14:45:45"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+  "link": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+  "published": "2026-12-23T14:40:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python's all(): Check Your Iterables for Truthiness",
+  "link": "https://realpython.com/python-all/",
+  "published": "2026-12-23T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Prettify Your Data Structures With Pretty Print in Python",
+  "link": "https://realpython.com/python-pretty-print/",
+  "published": "2026-12-23T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python Zip Imports: Distribute Modules and Packages Quickly",
+  "link": "https://realpython.com/python-zip-import/",
+  "published": "2026-12-23T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Modulo String Formatting in Python",
+  "link": "https://realpython.com/python-modulo-string-formatting/",
+  "published": "2026-12-23T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Providing Multiple Constructors in Your Python Classes",
+  "link": "https://realpython.com/python-multiple-constructors/",
+  "published": "2026-12-23T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Oxleaf Is an Open Source CMS for Laravel Rust",
+  "link": "https://laravel-news.com/oxleaf-laravel-rust-cms?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-23T14:00:00"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "MCP Apps: Bringing Interactive UI Into AI Chats",
+  "link": "https://spin.atomicobject.com/mcp-apps-bringing-interactive-ui-into-ai-chats/",
+  "published": "2026-12-23T13:00:02"
+ },
+ {
+  "blog_name": "Jeffrey Zeldman",
+  "blog_url": "https://zeldman.com/",
+  "title": "Farewell, Big Man",
+  "link": "https://zeldman.com/2026/12/23/farewell-big-man/",
+  "published": "2026-12-23T12:09:20"
+ },
+ {
+  "blog_name": "Nubank",
+  "blog_url": "https://building.nubank.com/",
+  "title": "When the problem comes first: Lessons from Nubank’s first AI Hackathon in Ops",
+  "link": "https://building.nu.com/when-the-problem-comes-first-lessons-from-nubanks-first-ai-hackathon-in-ops/",
+  "published": "2026-12-23T12:06:21"
+ },
+ {
+  "blog_name": "Scrapinghub",
+  "blog_url": "https://blog.scrapinghub.com/",
+  "title": "Scraping flight data from every airport in a country with Zyte Agent",
+  "link": "https://www.zyte.com/blog/flight-data-scraping-airports/",
+  "published": "2026-12-23T10:05:46"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "NASA Plans Christmas Eve Spacewalk To Repair Critical ISS Cooling System",
+  "link": "https://science.slashdot.org/story/26/12/23/0549201/nasa-plans-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-23T10:00:00"
+ },
+ {
+  "blog_name": "Hayden James",
+  "blog_url": "https://haydenjames.io/",
+  "title": "Best Password Managers for Linux",
+  "link": "https://linuxblog.io/best-password-managers-linux/",
+  "published": "2026-12-23T09:42:18"
+ },
+ {
+  "blog_name": "Freek Van der Herten",
+  "blog_url": "https://murze.be/",
+  "title": "★ Spatie 2026 year in review",
+  "link": "https://freek.dev/3271-spatie-2026-year-in-review",
+  "published": "2026-12-23T09:33:58"
+ },
+ {
+  "blog_name": "Nordic APIs",
+  "blog_url": "https://nordicapis.com/blog/",
+  "title": "Client-Owned APIs From Day One: Contract Tests, Key Rotation, and the Handoff Nobody Plans",
+  "link": "https://nordicapis.com/client-owned-apis-from-day-one-contract-tests-key-rotation-and-the-handoff-nobody-plans/",
+  "published": "2026-12-23T08:00:00"
+ },
+ {
+  "blog_name": "Hostinger",
+  "blog_url": "https://www.hostinger.com/blog/engineering/",
+  "title": "AI is making it easier to build products. So what gives businesses a competitive edge?",
+  "link": "https://www.hostinger.com/blog/what-gives-businesses-a-competitive-edge/",
+  "published": "2026-12-23T07:24:34"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "Reading Many Pages",
+  "link": "https://thedailywtf.com/articles/reading-many-pages",
+  "published": "2026-12-23T06:30:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Chinese Satellite Weapon Test Marks 'Sputnik Moment' In New Space Race",
   "link": "https://tech.slashdot.org/story/26/12/23/0459205/chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-23T05:00:00"
+ },
+ {
+  "blog_name": "Snyk",
+  "blog_url": "https://snyk.io/blog",
+  "title": "Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab",
+  "link": "https://snyk.io/blog/snyk-partners-with-cmu-cylab/",
+  "published": "2026-12-23T04:00:00"
  },
  {
   "blog_name": "CodeName One",
@@ -32,6 +172,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "FTC Sues Roblox For Allegedly Deceiving Parents About Child Safety",
   "link": "https://yro.slashdot.org/story/26/12/22/2344230/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-23T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Building the fastest, cheapest high-interactivity inference stack with BitsEvolve",
+  "link": "https://www.datadoghq.com/blog/ai/building-high-interactivity-inference-stack-with-bitsevolve/",
   "published": "2026-12-23T00:00:00"
  },
  {
@@ -96,6 +243,13 @@
   "title": "Introducing Autonomous WAF: The attack is in the pattern",
   "link": "https://blog.cloudflare.com/autonomous-waf/",
   "published": "2026-12-22T20:50:57"
+ },
+ {
+  "blog_name": "Hayden James",
+  "blog_url": "https://haydenjames.io/",
+  "title": "Best Mini PCs for Linux and Home Labs",
+  "link": "https://linuxblog.io/best-mini-pcs-linux-home-lab/",
+  "published": "2026-12-22T20:39:47"
  },
  {
   "blog_name": "MIT AI News",
@@ -501,6 +655,13 @@
   "blog_url": "https://www.datadoghq.com/blog/engineering/",
   "title": "When adopting AI, the government should apply lessons from the cloud",
   "link": "https://www.datadoghq.com/blog/government-ai-adoption-cloud-lessons/",
+  "published": "2026-12-22T00:00:00"
+ },
+ {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "Twilio Joins Poppy as a Design Partner",
+  "link": "https://www.twilio.com/en-us/blog/partners/spotlights/twilio-joins-poppy-design-partner",
   "published": "2026-12-22T00:00:00"
  },
  {
