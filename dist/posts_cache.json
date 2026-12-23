@@ -1,5 +1,68 @@
 [
  {
+  "blog_name": "Susam Pal",
+  "blog_url": "https://susam.net/",
+  "title": "Dec '26 Notes",
+  "link": "https://susam.net/26l.html",
+  "published": "2026-12-28T00:00:00"
+ },
+ {
+  "blog_name": "Replit",
+  "blog_url": "https://blog.replit.com/",
+  "title": "Reclaiming the Home-Field Advantage in Cyber Defense",
+  "link": "https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense",
+  "published": "2026-12-23T16:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Chinese Satellite Weapon Test Marks 'Sputnik Moment' In New Space Race",
+  "link": "https://tech.slashdot.org/story/26/12/23/0459205/chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-23T05:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Your Own Support Chat, in the App and on the Web",
+  "link": "https://www.codenameone.com/blog/your-own-support-chat-in-app-and-on-the-web/",
+  "published": "2026-12-23T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "FTC Sues Roblox For Allegedly Deceiving Parents About Child Safety",
+  "link": "https://yro.slashdot.org/story/26/12/22/2344230/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-23T00:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+  "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+  "published": "2026-12-22T23:26:22"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+  "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+  "published": "2026-12-22T23:03:22"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+  "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+  "published": "2026-12-22T22:45:37"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "Three of the best: ‘How to…’",
+  "link": "https://blog.apnic.net/2026/12/23/three-of-the-best-how-to-9/",
+  "published": "2026-12-22T22:45:00"
+ },
+ {
   "blog_name": "Vercel",
   "blog_url": "https://vercel.com/blog",
   "title": "Updates to Vercel Agent Investigations in Observability Plus",
@@ -7,11 +70,67 @@
   "published": "2026-12-22T22:00:00"
  },
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Amazon Ends Ban On Third-Party AI Shopping Agents With Instinct Deal",
+  "link": "https://slashdot.org/story/26/12/22/1747201/amazon-ends-ban-on-third-party-ai-shopping-agents-with-instinct-deal?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-22T22:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+  "link": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+  "published": "2026-12-22T21:40:14"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "SpaceX Starship Achieves 'Holy Grail of Rocketry' With a 'Double Catch'",
+  "link": "https://science.slashdot.org/story/26/12/22/2015200/spacex-starship-achieves-holy-grail-of-rocketry-with-a-double-catch?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-22T21:00:00"
+ },
+ {
   "blog_name": "Cloudflare",
   "blog_url": "https://blog.cloudflare.com/",
   "title": "Introducing Autonomous WAF: The attack is in the pattern",
   "link": "https://blog.cloudflare.com/autonomous-waf/",
   "published": "2026-12-22T20:50:57"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "MIT community members elected to the National Academy of Inventors for 2026",
+  "link": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+  "published": "2026-12-22T20:15:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Google Deletes Blog Post Admitting AI Search Drives 'Far Fewer' Clicks To Websites",
+  "link": "https://tech.slashdot.org/story/26/12/22/1815223/google-deletes-blog-post-admitting-ai-search-drives-far-fewer-clicks-to-websites?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-22T20:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+  "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+  "published": "2026-12-22T19:42:53"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "link": "https://openai.com/index/chatgpt-financial-services-updates",
+  "published": "2026-12-22T19:00:00"
+ },
+ {
+  "blog_name": "Daniel Lemire",
+  "blog_url": "https://lemire.me/blog/",
+  "title": "Dune 3 is an imperfect movie",
+  "link": "https://lemire.me/blog/2026/12/22/dune-3-is-an-imperfect-movie/",
+  "published": "2026-12-22T18:49:34"
  },
  {
   "blog_name": "Cloudflare",
@@ -180,6 +299,20 @@
   "title": "Proving an LLM Migration of Real RPG Code Correct: What It Cost and What It Found",
   "link": "https://tomassetti.me/proving-an-llm-migration-of-real-rpg-code-correct/",
   "published": "2026-12-22T12:40:57"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "link": "https://openai.com/index/openai-safety-cases-update",
+  "published": "2026-12-22T12:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel Sandbox deletion now waits for shutdown",
+  "link": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
+  "published": "2026-12-22T11:51:00"
  },
  {
   "blog_name": "MIT AI News",
@@ -354,6 +487,20 @@
   "blog_url": "https://snyk.io/blog",
   "title": "LeaderboardCoup on skills.sh: what Snyk's scans of the malicious skills show",
   "link": "https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/",
+  "published": "2026-12-22T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Collect ECS Managed Instances logs without sidecars using the Datadog Agent",
+  "link": "https://www.datadoghq.com/blog/ecs-managed-instances-log-collection/",
+  "published": "2026-12-22T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "When adopting AI, the government should apply lessons from the cloud",
+  "link": "https://www.datadoghq.com/blog/government-ai-adoption-cloud-lessons/",
   "published": "2026-12-22T00:00:00"
  },
  {
@@ -1173,6 +1320,13 @@
   "blog_url": "https://www.thoughtworks.com/insights",
   "title": "Remediation as a service: turning security findings into changes teams can ship",
   "link": "https://www.thoughtworks.com/insights/blog/security/remediation-as-a-service-turning-security-findings-changes-teams-can-ship",
+  "published": "2026-12-20T00:00:00"
+ },
+ {
+  "blog_name": "Susam Pal",
+  "blog_url": "https://susam.net/",
+  "title": "RSS Club",
+  "link": "https://susam.net/rss-club.html",
   "published": "2026-12-20T00:00:00"
  },
  {
@@ -25897,6 +26051,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "Alphabet Heads For a $500 Billion Drop In Market Value",
   "link": "https://news.slashdot.org/story/26/10/29/1756212/alphabet-heads-for-a-500-billion-drop-in-market-value?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-10-29T19:00:00"
+ },
+ {
+  "blog_name": "Paul Irish",
+  "blog_url": "https://www.paulirish.com/",
+  "title": "Good code-review skills",
+  "link": "https://paulirish.com/2026/review-skills/",
   "published": "2026-10-29T19:00:00"
  },
  {
@@ -61038,6 +61199,13 @@
   "title": "Video Stabilization with `ffmpeg` and `VidStab`",
   "link": "https://paulirish.com/2021/video-stabilization-with-ffmpeg-and-vidstab/",
   "published": "2021-04-30T18:33:00"
+ },
+ {
+  "blog_name": "Paul Irish",
+  "blog_url": "https://www.paulirish.com/",
+  "title": "Preconnect and Matching CORS & Credentials Mode",
+  "link": "https://paulirish.com/2021/preload-and-credential/",
+  "published": "2021-04-27T19:00:00"
  },
  {
   "blog_name": "Freeletics",
