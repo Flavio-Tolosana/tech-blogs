@@ -7,6 +7,90 @@
   "published": "2026-12-28T00:00:00"
  },
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Trump Warns Bill Restricting Chip Exports to China Risks 'Large-Scale Trade War'",
+  "link": "https://yro.slashdot.org/story/26/12/23/214231/trump-warns-bill-restricting-chip-exports-to-china-risks-large-scale-trade-war?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-23T22:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+  "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+  "published": "2026-12-23T21:52:19"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Roku's Home Screen Is Now Recommending Fox Streaming Services",
+  "link": "https://entertainment.slashdot.org/story/26/12/23/2045246/rokus-home-screen-is-now-recommending-fox-streaming-services?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-23T21:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel Drives are now accessible without a Sandbox",
+  "link": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+  "published": "2026-12-23T20:52:00"
+ },
+ {
+  "blog_name": "Cloudflare",
+  "blog_url": "https://blog.cloudflare.com/",
+  "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+  "link": "https://blog.cloudflare.com/tepd-disaggregation/",
+  "published": "2026-12-23T20:11:04"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Apple Issues Security Update to Stop 'Extremely Sophisticated Attack'",
+  "link": "https://apple.slashdot.org/story/26/12/23/1848214/apple-issues-security-update-to-stop-extremely-sophisticated-attack?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-23T20:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Slate Auto Starts Production of Its Low-Cost Analog EV Pickup",
+  "link": "https://tech.slashdot.org/story/26/12/23/1828242/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-23T19:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Grammarly Settles Lawsuit From Authors Over Its AI 'Expert Review' Feature",
+  "link": "https://yro.slashdot.org/story/26/12/23/1758255/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-feature?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-23T18:00:00"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "New on the Creative Web: Webcam Kitesurfing, a GitHub Racetrack and a Font That Highlights Code",
+  "link": "https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/",
+  "published": "2026-12-23T17:07:20"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Mind the gap: Closing the AI trust gap for developers",
+  "link": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+  "published": "2026-12-23T16:59:22"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+  "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+  "published": "2026-12-23T16:21:50"
+ },
+ {
+  "blog_name": "Node.js",
+  "blog_url": "https://nodejs.org/en/blog/",
+  "title": "Node.js 27.0.0-alpha.0.5.0 (Alpha)",
+  "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0",
+  "published": "2026-12-23T16:19:39"
+ },
+ {
   "blog_name": "Replit",
   "blog_url": "https://blog.replit.com/",
   "title": "Reclaiming the Home-Field Advantage in Cyber Defense",
@@ -14,11 +98,39 @@
   "published": "2026-12-23T16:00:00"
  },
  {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Mind the gap between rocket ships and reality",
+  "link": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+  "published": "2026-12-23T16:00:00"
+ },
+ {
+  "blog_name": "Dropbox",
+  "blog_url": "https://blogs.dropbox.com/tech/",
+  "title": "Shaping how AI tools save files: Building the MCP upload standard with Claude",
+  "link": "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp",
+  "published": "2026-12-23T16:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "MCP Observability now shows response sizes",
+  "link": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+  "published": "2026-12-23T15:39:00"
+ },
+ {
   "blog_name": "Tailscale",
   "blog_url": "https://tailscale.com/blog",
   "title": "Hack Week 2026: a Windows 98 client, jars for bugs, and Slack “RSS”",
   "link": "https://tailscale.com/blog/hack-week-2026",
   "published": "2026-12-23T15:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "How we built Vercel Racing Club",
+  "link": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+  "published": "2026-12-23T14:47:31"
  },
  {
   "blog_name": "Codrops",
@@ -179,6 +291,62 @@
   "blog_url": "https://www.datadoghq.com/blog/engineering/",
   "title": "Building the fastest, cheapest high-interactivity inference stack with BitsEvolve",
   "link": "https://www.datadoghq.com/blog/ai/building-high-interactivity-inference-stack-with-bitsevolve/",
+  "published": "2026-12-23T00:00:00"
+ },
+ {
+  "blog_name": "Evil Martians",
+  "blog_url": "https://evilmartians.com/chronicles/",
+  "title": "I vibe coded a $65 T‑800 that hunts Santa using Jev and an ESP32!",
+  "link": "https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32",
+  "published": "2026-12-23T00:00:00"
+ },
+ {
+  "blog_name": "Amit Merchant",
+  "blog_url": "https://www.amitmerchant.com/",
+  "title": "The Terminal Is Getting a New Kind of Interface",
+  "link": "https://www.amitmerchant.com/the-terminal-is-getting-a-new-kind-of-interface/",
+  "published": "2026-12-23T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Vercel Daemons now run in custom environments",
+  "link": "https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments",
+  "published": "2026-12-23T00:00:00"
+ },
+ {
+  "blog_name": "Fly.io",
+  "blog_url": "https://fly.io/blog/",
+  "title": "A Penny for Your Bots",
+  "link": "https://fly.io/blog/a-penny-for-your-bots/",
+  "published": "2026-12-23T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "Animating worlds",
+  "link": "https://openai.com/index/animating-worlds",
+  "published": "2026-12-23T00:00:00"
+ },
+ {
+  "blog_name": "Tomasz Gągor",
+  "blog_url": "https://gagor.pro/about/",
+  "title": "Ollama on Ubuntu: The Unprivileged Way",
+  "link": "https://gagor.pro/2026/12/ollama-on-ubuntu-the-unprivileged-way/",
+  "published": "2026-12-23T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Enable serverless tracing with Single Step Instrumentation",
+  "link": "https://www.datadoghq.com/blog/serverless-single-step-instrumentation/",
+  "published": "2026-12-23T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Monitor custom and legacy data jobs with OpenLineage",
+  "link": "https://www.datadoghq.com/blog/openlineage-custom-jobs/",
   "published": "2026-12-23T00:00:00"
  },
  {
