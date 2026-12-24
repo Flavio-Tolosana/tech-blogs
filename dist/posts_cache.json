@@ -7,6 +7,55 @@
   "published": "2026-12-28T00:00:00"
  },
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "US Shoppers are Using AI to Shop for Things Online - and Sometimes Even to Pay For Them",
+  "link": "https://entertainment.slashdot.org/story/26/12/22/1952219/us-shoppers-are-using-ai-to-shop-for-things-online---and-sometimes-even-to-pay-for-them?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-24T22:00:00"
+ },
+ {
+  "blog_name": "Daniel Lemire",
+  "blog_url": "https://lemire.me/blog/",
+  "title": "Open source, by invitation",
+  "link": "https://lemire.me/blog/2026/12/24/open-source-by-invitation/",
+  "published": "2026-12-24T21:16:18"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+  "link": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+  "published": "2026-12-24T19:00:00"
+ },
+ {
+  "blog_name": "Matthew Green",
+  "blog_url": "https://blog.cryptographyengineering.com/",
+  "title": "A requiem for cryptography research",
+  "link": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/",
+  "published": "2026-12-24T18:32:26"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Surprise! Your Work Includes AI-Generated Output You Didn't Ask For",
+  "link": "https://slashdot.org/story/26/12/22/2231212/surprise-your-work-includes-ai-generated-output-you-didnt-ask-for?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-24T18:00:00"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "MIT at COP31: Progress beyond the negotiating table",
+  "link": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+  "published": "2026-12-24T16:40:00"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+  "link": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+  "published": "2026-12-24T16:20:18"
+ },
+ {
   "blog_name": "Real Python",
   "blog_url": "https://realpython.com/blog/",
   "title": "Hy4.1 flash Draws a Python Reading a Book",
@@ -56,6 +105,13 @@
   "published": "2026-12-24T12:00:00"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "How to Build a Content Quality Assurance Workflow for SaaS Websites",
+  "link": "https://www.sitepoint.com/how-to-build-a-content-quality-assurance-workflow-for-saas-websites/?utm_source=rss",
+  "published": "2026-12-24T11:55:59"
+ },
+ {
   "blog_name": "Hayden James",
   "blog_url": "https://haydenjames.io/",
   "title": "I Forgot My Own zswap Advice",
@@ -89,6 +145,20 @@
   "title": "What Happens When LLMs and AI Agents Meet Your API Gateway",
   "link": "https://nordicapis.com/what-happens-when-llms-and-ai-agents-meet-your-api-gateway/",
   "published": "2026-12-24T08:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Nitro v3 on Vercel",
+  "link": "https://vercel.com/blog/nitro-v3-on-vercel",
+  "published": "2026-12-24T07:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Building vgpu, a WebGPU library designed by and for agents",
+  "link": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+  "published": "2026-12-24T07:00:00"
  },
  {
   "blog_name": "The Daily WTF",
@@ -187,6 +257,13 @@
   "title": "Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x",
   "link": "https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x",
   "published": "2026-12-23T22:00:00"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "“It builds” is not “it's trustworthy”",
+  "link": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/",
+  "published": "2026-12-23T21:59:06"
  },
  {
   "blog_name": "AWS Machine Learning",
@@ -299,6 +376,13 @@
   "title": "Hack Week 2026: a Windows 98 client, jars for bugs, and Slack “RSS”",
   "link": "https://tailscale.com/blog/hack-week-2026",
   "published": "2026-12-23T15:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "How to Build MCP Tools ChatGPT Can Use Safely",
+  "link": "https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/?utm_source=rss",
+  "published": "2026-12-23T14:54:11"
  },
  {
   "blog_name": "Vercel",
@@ -560,6 +644,13 @@
   "published": "2026-12-23T00:00:00"
  },
  {
+  "blog_name": "Twilio",
+  "blog_url": "https://www.twilio.com/blog/",
+  "title": "What the NSA's Post-quantum Advisory Means, and How Twilio is Staying Ahead of It",
+  "link": "https://www.twilio.com/en-us/blog/insights/what-the-nsa-s-post-quantum-advisory-means--and-how-twilio-is-st",
+  "published": "2026-12-23T00:00:00"
+ },
+ {
   "blog_name": "AWS Machine Learning",
   "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
@@ -600,6 +691,13 @@
   "title": "Amazon Ends Ban On Third-Party AI Shopping Agents With Instinct Deal",
   "link": "https://slashdot.org/story/26/12/22/1747201/amazon-ends-ban-on-third-party-ai-shopping-agents-with-instinct-deal?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-22T22:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "From Prompt to Production: Preparing AI-Generated Images for the Web With Python",
+  "link": "https://www.sitepoint.com/from-prompt-to-production-preparing-ai-generated-images-for-the-web-with-python/?utm_source=rss",
+  "published": "2026-12-22T21:54:24"
  },
  {
   "blog_name": "AWS Machine Learning",
@@ -1670,6 +1768,13 @@
   "blog_url": "https://openai.com/news/",
   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "published": "2026-12-21T00:00:00"
+ },
+ {
+  "blog_name": "Artsy",
+  "blog_url": "http://artsy.github.io/",
+  "title": "Making Image Processing Faster: Compounding Small Wins with AI",
+  "link": "https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/",
   "published": "2026-12-21T00:00:00"
  },
  {
@@ -3057,6 +3162,13 @@
   "title": "In knots about curves",
   "link": "https://www.latacora.com/blog/2026/12/17/in-knots-about-curves/",
   "published": "2026-12-17T13:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Keyset Pagination in PostgreSQL and Node.js: Stable Cursors That Stay Fast",
+  "link": "https://www.sitepoint.com/keyset-pagination-in-postgresql-and-node-js-stable-cursors-that-stay-fast/?utm_source=rss",
+  "published": "2026-12-17T12:22:35"
  },
  {
   "blog_name": "Slashdot",
