@@ -9,8 +9,64 @@
  {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
+  "title": "FDA Will Decide Next Year Whether To Approve the First Psychedelic Medicine",
+  "link": "https://science.slashdot.org/story/26/12/24/016256/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-24T04:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+  "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+  "published": "2026-12-24T01:38:04"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "AI Built UIs That Don't Look AI Built",
+  "link": "https://www.codenameone.com/blog/ai-built-uis-that-dont-look-ai-built/",
+  "published": "2026-12-24T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Nvidia Chips Found in Iranian Drone That Attacked US Soldiers, Report Says",
+  "link": "https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-24T00:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+  "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+  "published": "2026-12-23T23:54:25"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "DNSSEC with ECDSA P-384",
+  "link": "https://blog.apnic.net/2026/12/24/dnssec-with-ecdsa-p-384/",
+  "published": "2026-12-23T23:17:48"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "Three of the best: Security",
+  "link": "https://blog.apnic.net/2026/12/24/three-of-the-best-security-7/",
+  "published": "2026-12-23T22:45:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
   "title": "Trump Warns Bill Restricting Chip Exports to China Risks 'Large-Scale Trade War'",
   "link": "https://yro.slashdot.org/story/26/12/23/214231/trump-warns-bill-restricting-chip-exports-to-china-risks-large-scale-trade-war?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-23T22:00:00"
+ },
+ {
+  "blog_name": "Dave Cheney",
+  "blog_url": "https://dave.cheney.net/",
+  "title": "Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x",
+  "link": "https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x",
   "published": "2026-12-23T22:00:00"
  },
  {
@@ -347,6 +403,20 @@
   "blog_url": "https://www.datadoghq.com/blog/engineering/",
   "title": "Monitor custom and legacy data jobs with OpenLineage",
   "link": "https://www.datadoghq.com/blog/openlineage-custom-jobs/",
+  "published": "2026-12-23T00:00:00"
+ },
+ {
+  "blog_name": "Grab",
+  "blog_url": "http://engineering.grab.com/",
+  "title": "Shrinking the blast radius of bad config changes: How Grab built canary rollouts",
+  "link": "https://engineering.grab.com/canary-rollout",
+  "published": "2026-12-23T00:00:00"
+ },
+ {
+  "blog_name": "OpenAI",
+  "blog_url": "https://openai.com/news/",
+  "title": "A Sonnet for Another Machine",
+  "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
   "published": "2026-12-23T00:00:00"
  },
  {
