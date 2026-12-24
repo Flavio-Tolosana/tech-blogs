@@ -7,6 +7,104 @@
   "published": "2026-12-28T00:00:00"
  },
  {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Hy4.1 flash Draws a Python Reading a Book",
+  "link": "https://realpython.com/ai-benchmark-hy4-1-flash/",
+  "published": "2026-12-24T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Stray Sleep Prevention and Faster Tests in Laravel PHP 13.49",
+  "link": "https://laravel-news.com/laravel-13-49-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-24T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Pico, a Composer-Compatible PHP Package Manager",
+  "link": "https://laravel-news.com/picophp-package-manager?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-24T14:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "UK Judge Overwhelmed By AI-Generated Complaints Suggests Better Prompting",
+  "link": "https://yro.slashdot.org/story/26/12/23/2128221/uk-judge-overwhelmed-by-ai-generated-complaints-suggests-better-prompting?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-24T14:00:00"
+ },
+ {
+  "blog_name": "Daniel Lemire",
+  "blog_url": "https://lemire.me/blog/",
+  "title": "The pull request explosion",
+  "link": "https://lemire.me/blog/2026/12/24/the-pull-request-explosion/",
+  "published": "2026-12-24T13:10:42"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: 11 Beginner Tips for Learning Python",
+  "link": "https://realpython.com/quizzes/python-beginner-tips-video/",
+  "published": "2026-12-24T12:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Pydantic: Simplifying Data Validation in Python",
+  "link": "https://realpython.com/quizzes/python-pydantic/",
+  "published": "2026-12-24T12:00:00"
+ },
+ {
+  "blog_name": "Hayden James",
+  "blog_url": "https://haydenjames.io/",
+  "title": "I Forgot My Own zswap Advice",
+  "link": "https://linuxblog.io/forgot-my-own-zswap-advice/",
+  "published": "2026-12-24T11:40:35"
+ },
+ {
+  "blog_name": "Lyft",
+  "blog_url": "https://eng.lyft.com/",
+  "title": "Why causality is hard in a two-sided market (aired Jun 13, 2023)",
+  "link": "https://eng.lyft.com/why-causality-is-hard-in-a-two-sided-market-aired-jun-13-2023-bf18dbdda78b?source=rss----25cd379abb8---4",
+  "published": "2026-12-24T09:30:52"
+ },
+ {
+  "blog_name": "Wix Engineering",
+  "blog_url": "https://www.wix.engineering/",
+  "title": "Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production",
+  "link": "https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production",
+  "published": "2026-12-24T09:09:28"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Claude Code Creator Says We're Entering 'the Software Singularity'",
+  "link": "https://developers.slashdot.org/story/26/12/24/0058243/claude-code-creator-says-were-entering-the-software-singularity?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-24T09:00:00"
+ },
+ {
+  "blog_name": "Nordic APIs",
+  "blog_url": "https://nordicapis.com/blog/",
+  "title": "What Happens When LLMs and AI Agents Meet Your API Gateway",
+  "link": "https://nordicapis.com/what-happens-when-llms-and-ai-agents-meet-your-api-gateway/",
+  "published": "2026-12-24T08:00:00"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "CodeSOD: A Valid Gift",
+  "link": "https://thedailywtf.com/articles/a-valid-gift",
+  "published": "2026-12-24T06:30:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Monitor delivery health for Vercel Drains",
+  "link": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+  "published": "2026-12-24T05:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "FDA Will Decide Next Year Whether To Approve the First Psychedelic Medicine",
@@ -32,6 +130,27 @@
   "blog_url": "https://slashdot.org/",
   "title": "Nvidia Chips Found in Iranian Drone That Attacked US Soldiers, Report Says",
   "link": "https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-24T00:00:00"
+ },
+ {
+  "blog_name": "Drew DeVault",
+  "blog_url": "https://drewdevault.com/",
+  "title": "Sneakernet at 40c3",
+  "link": "https://drewdevault.com/blog/Sneakernet-at-40c3/",
+  "published": "2026-12-24T00:00:00"
+ },
+ {
+  "blog_name": "Rust",
+  "blog_url": "https://blog.rust-lang.org/",
+  "title": "Announcing Rust 1.101.0",
+  "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+  "published": "2026-12-24T00:00:00"
+ },
+ {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "Expedition debrief: Anthropic partner basecamp",
+  "link": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/expedition-debrief-anthropic-partner-basecamp",
   "published": "2026-12-24T00:00:00"
  },
  {
@@ -245,6 +364,13 @@
   "published": "2026-12-23T14:00:00"
  },
  {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Manage Your To-Do Lists Using Python and Django",
+  "link": "https://realpython.com/django-todo-lists/",
+  "published": "2026-12-23T14:00:00"
+ },
+ {
   "blog_name": "Atomic Object",
   "blog_url": "https://spin.atomicobject.com/",
   "title": "MCP Apps: Bringing Interactive UI Into AI Chats",
@@ -306,6 +432,13 @@
   "title": "AI is making it easier to build products. So what gives businesses a competitive edge?",
   "link": "https://www.hostinger.com/blog/what-gives-businesses-a-competitive-edge/",
   "published": "2026-12-23T07:24:34"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python nonlocal: Changing enclosing function variables in closures",
+  "link": "https://lernerpython.com/2026/12/23/python-nonlocal-changing-enclosing-function-variables-in-closures/",
+  "published": "2026-12-23T07:00:00"
  },
  {
   "blog_name": "The Daily WTF",
@@ -417,6 +550,13 @@
   "blog_url": "https://openai.com/news/",
   "title": "A Sonnet for Another Machine",
   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "published": "2026-12-23T00:00:00"
+ },
+ {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "Everyone has AI. Nobody can price it",
+  "link": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/everyone-has-ai-nobody-can-price-it",
   "published": "2026-12-23T00:00:00"
  },
  {
@@ -3647,6 +3787,13 @@
   "published": "2026-12-16T07:37:43"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Find Internal Links That Point at Redirects, and Fix Them in Bulk, With Node.js",
+  "link": "https://www.sitepoint.com/find-internal-links-that-point-at-redirects-and-fix-them-in-bulk-with-node-js/?utm_source=rss",
+  "published": "2026-12-16T07:28:04"
+ },
+ {
   "blog_name": "Hostinger",
   "blog_url": "https://www.hostinger.com/blog/engineering/",
   "title": "Hostinger launches GPU hosting globally: AI hardware by the hour",
@@ -3666,6 +3813,13 @@
   "title": "HarnessAgent v2 adds durable execution",
   "link": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
   "published": "2026-12-16T07:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "How to Integrate Weather Data APIs into Modern Web Applications",
+  "link": "https://www.sitepoint.com/how-to-integrate-weather-data-apis-into-modern-web-applications/?utm_source=rss",
+  "published": "2026-12-16T06:35:17"
  },
  {
   "blog_name": "The Daily WTF",
@@ -4947,6 +5101,13 @@
   "title": "Compose Multiplatform Turns 5: Stories From the Team and the Community",
   "link": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/",
   "published": "2026-12-14T13:10:58"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Build an SEO Content Agent With Human Approval Gates",
+  "link": "https://www.sitepoint.com/build-an-seo-content-agent-with-human-approval-gates/?utm_source=rss",
+  "published": "2026-12-14T13:06:19"
  },
  {
   "blog_name": "Atomic Object",
