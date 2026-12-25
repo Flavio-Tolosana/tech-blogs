@@ -7,6 +7,55 @@
   "published": "2026-12-28T00:00:00"
  },
  {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Anthropic's New AI Models Can Break Apps Built on Old Ones",
+  "link": "https://realpython.com/ai-news-weekly-2026-12-25/",
+  "published": "2026-12-25T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Prevent Stray Sleeps in Laravel PHP Tests",
+  "link": "https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-25T14:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Scientists Make Recyclable Plastic From CO2 In Double Advance",
+  "link": "https://science.slashdot.org/story/26/12/22/004239/scientists-make-recyclable-plastic-from-co2-in-double-advance?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-25T13:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Python Bindings: Calling C or C++ From Python",
+  "link": "https://realpython.com/quizzes/python-bindings-overview/",
+  "published": "2026-12-25T12:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Python's Magic Methods: Leverage Their Power in Your Classes",
+  "link": "https://realpython.com/quizzes/python-magic-methods/",
+  "published": "2026-12-25T12:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "EFF's New Browser Extension Strips Google and Bing Down To Just the Links",
+  "link": "https://news.slashdot.org/story/26/12/23/0526221/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-25T08:00:00"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "National Lampoon's Christmas in the Server Room 4",
+  "link": "https://thedailywtf.com/articles/national-lampoon-s-christmas-in-the-server-room-4",
+  "published": "2026-12-25T06:30:00"
+ },
+ {
   "blog_name": "Stack Overflow",
   "blog_url": "https://stackoverflow.blog/engineering/",
   "title": "A Markdown file isn’t a guardrail",
@@ -14,11 +63,32 @@
   "published": "2026-12-25T05:40:00"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Practical Ways AI Tools Are Changing Online Education and Skill Development",
+  "link": "https://www.sitepoint.com/practical-ways-ai-tools-are-changing-online-education-and-skill-development/?utm_source=rss",
+  "published": "2026-12-25T05:29:50"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "ProPublica Finds Crypto Wallets Used To Funnel Millions To Trump and His Sons",
   "link": "https://yro.slashdot.org/story/26/12/24/0644224/propublica-finds-crypto-wallets-used-to-funnel-millions-to-trump-and-his-sons?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-25T03:00:00"
+ },
+ {
+  "blog_name": "Ruby-lang",
+  "blog_url": "https://www.ruby-lang.org/en/news/",
+  "title": "Ruby 4.1.0 Released",
+  "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+  "published": "2026-12-25T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "We Looked at 116 Competitors and Here's Why We're Better",
+  "link": "https://www.codenameone.com/blog/we-looked-at-116-competitors/",
+  "published": "2026-12-25T00:00:00"
  },
  {
   "blog_name": "Slashdot",
@@ -54,6 +124,13 @@
   "title": "Surprise! Your Work Includes AI-Generated Output You Didn't Ask For",
   "link": "https://slashdot.org/story/26/12/22/2231212/surprise-your-work-includes-ai-generated-output-you-didnt-ask-for?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-24T18:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "How to Write a Technical Brief for an Outsourced Web App Build",
+  "link": "https://www.sitepoint.com/how-to-write-a-technical-brief-for-an-outsourced-web-app-build/?utm_source=rss",
+  "published": "2026-12-24T16:44:32"
  },
  {
   "blog_name": "MIT AI News",
@@ -98,11 +175,32 @@
   "published": "2026-12-24T14:00:00"
  },
  {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "LBYL vs EAFP: Preventing or Handling Errors in Python",
+  "link": "https://realpython.com/python-lbyl-vs-eafp/",
+  "published": "2026-12-24T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python != Is Not is not: Comparing Objects in Python",
+  "link": "https://realpython.com/python-is-identity-vs-equality/",
+  "published": "2026-12-24T14:00:00"
+ },
+ {
   "blog_name": "Daniel Lemire",
   "blog_url": "https://lemire.me/blog/",
   "title": "The pull request explosion",
   "link": "https://lemire.me/blog/2026/12/24/the-pull-request-explosion/",
   "published": "2026-12-24T13:10:42"
+ },
+ {
+  "blog_name": "Duolingo Engineering",
+  "blog_url": "https://blog.duolingo.com/",
+  "title": "When to use “por” and “para” in Spanish",
+  "link": "https://blog.duolingo.com/por-vs-para/",
+  "published": "2026-12-24T13:00:00"
  },
  {
   "blog_name": "Real Python",
