@@ -7,6 +7,27 @@
   "published": "2026-12-28T00:00:00"
  },
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Former Acorn Bigwig On Taking the BBC Micro to Market",
+  "link": "https://hardware.slashdot.org/story/26/12/23/1744222/former-acorn-bigwig-on-taking-the-bbc-micro-to-market?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-25T22:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "PlayStation Celebrates Physical Games In Deleted Christmas Post Despite Ending PS5 Disc Sales",
+  "link": "https://games.slashdot.org/story/26/12/21/173238/playstation-celebrates-physical-games-in-deleted-christmas-post-despite-ending-ps5-disc-sales?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-25T18:00:00"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "AI is becoming a second brain at the expense of your first one",
+  "link": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+  "published": "2026-12-25T15:00:00"
+ },
+ {
   "blog_name": "Real Python",
   "blog_url": "https://realpython.com/blog/",
   "title": "Anthropic's New AI Models Can Break Apps Built on Old Ones",
@@ -18,6 +39,41 @@
   "blog_url": "https://laravel-news.com/blog/",
   "title": "Prevent Stray Sleeps in Laravel PHP Tests",
   "link": "https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-25T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Build a JavaScript Front End for a Flask API",
+  "link": "https://realpython.com/flask-javascript-frontend-for-rest-api/",
+  "published": "2026-12-25T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python's Magic Methods: Leverage Their Power in Your Classes",
+  "link": "https://realpython.com/python-magic-methods/",
+  "published": "2026-12-25T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "How to Move a Django Model to Another App",
+  "link": "https://realpython.com/move-django-model/",
+  "published": "2026-12-25T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python Sequences: A Comprehensive Guide",
+  "link": "https://realpython.com/python-sequences/",
+  "published": "2026-12-25T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "How to Format Floats Within F-Strings in Python",
+  "link": "https://realpython.com/how-to-python-f-string-format-float/",
   "published": "2026-12-25T14:00:00"
  },
  {
@@ -88,6 +144,20 @@
   "blog_url": "http://www.codenameone.com/blog.html",
   "title": "We Looked at 116 Competitors and Here's Why We're Better",
   "link": "https://www.codenameone.com/blog/we-looked-at-116-competitors/",
+  "published": "2026-12-25T00:00:00"
+ },
+ {
+  "blog_name": "Daniel Doubrovkine (dB.)",
+  "blog_url": "http://code.dblock.org/",
+  "title": "Sweeping Weekly for Slow GitHub Actions CI",
+  "link": "https://code.dblock.org/2026/12/25/sweeping-weekly-for-slow-github-actions-ci.html",
+  "published": "2026-12-25T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Kimi K3.2 Flash now available on AI Gateway",
+  "link": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
   "published": "2026-12-25T00:00:00"
  },
  {
