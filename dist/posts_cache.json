@@ -7,6 +7,20 @@
   "published": "2026-12-28T00:00:00"
  },
  {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "A Markdown file isn’t a guardrail",
+  "link": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+  "published": "2026-12-25T05:40:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "ProPublica Finds Crypto Wallets Used To Funnel Millions To Trump and His Sons",
+  "link": "https://yro.slashdot.org/story/26/12/24/0644224/propublica-finds-crypto-wallets-used-to-funnel-millions-to-trump-and-his-sons?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-25T03:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "US Shoppers are Using AI to Shop for Things Online - and Sometimes Even to Pay For Them",
@@ -144,6 +158,13 @@
   "blog_url": "https://nordicapis.com/blog/",
   "title": "What Happens When LLMs and AI Agents Meet Your API Gateway",
   "link": "https://nordicapis.com/what-happens-when-llms-and-ai-agents-meet-your-api-gateway/",
+  "published": "2026-12-24T08:00:00"
+ },
+ {
+  "blog_name": "Mary Rose Cook",
+  "blog_url": "https://maryrosecook.com/blog/",
+  "title": "Self-driving product",
+  "link": "https://maryrosecook.com/blog/post/self-driving-product",
   "published": "2026-12-24T08:00:00"
  },
  {
