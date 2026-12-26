@@ -7,6 +7,27 @@
   "published": "2026-12-28T00:00:00"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "7 AI Prompts to Catch JavaScript Date Bugs Before New Year’s Day",
+  "link": "https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/?utm_source=rss",
+  "published": "2026-12-26T06:33:49"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Anthropic Pledges to Slow Frontier AI Development. But Is It Meaningless?",
+  "link": "https://slashdot.org/story/26/12/24/0117208/anthropic-pledges-to-slow-frontier-ai-development-but-is-it-meaningless?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-26T03:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Find Out Who Wants Your App Before You Build It",
+  "link": "https://www.codenameone.com/blog/find-out-who-wants-your-app/",
+  "published": "2026-12-26T00:00:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Former Acorn Bigwig On Taking the BBC Micro to Market",
