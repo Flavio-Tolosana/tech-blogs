@@ -9,6 +9,48 @@
  {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
+  "title": "Thieves are Stealing Chips Worth Millions of Dollars Staight from Delivery Trucks",
+  "link": "https://hardware.slashdot.org/story/26/12/26/2051211/thieves-are-stealing-chips-worth-millions-of-dollars-staight-from-delivery-trucks?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-26T20:52:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
+  "link": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-26T19:49:00"
+ },
+ {
+  "blog_name": "Daniel Lemire",
+  "blog_url": "https://lemire.me/blog/",
+  "title": "A C++ compiler that is 40 times faster than GCC",
+  "link": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/",
+  "published": "2026-12-26T18:54:53"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "FSF Christmas Message: AI Is Changing the Internet and Hurting Small Organizations",
+  "link": "https://news.slashdot.org/story/26/12/26/1749259/fsf-christmas-message-ai-is-changing-the-internet-and-hurting-small-organizations?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-26T17:52:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "NASA's Curiosity Mars Rover Sets Record For Longest-operating Surface Mission",
+  "link": "https://science.slashdot.org/story/26/12/26/1514230/nasas-curiosity-mars-rover-sets-record-for-longest-operating-surface-mission?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-26T15:31:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "How to Compare Two AI Code Fixes with Git Worktrees",
+  "link": "https://www.sitepoint.com/git-worktrees-compare-ai-coding-agents/?utm_source=rss",
+  "published": "2026-12-26T15:04:51"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
   "title": "Pope Leo, UK King Charles Warn AI Threatens Humanity",
   "link": "https://entertainment.slashdot.org/story/26/12/26/1429242/pope-leo-uk-king-charles-warn-ai-threatens-humanity?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-26T14:31:00"
@@ -33,6 +75,13 @@
   "title": "Quiz: 13 Project Ideas for Intermediate Python Developers",
   "link": "https://realpython.com/quizzes/intermediate-python-project-ideas/",
   "published": "2026-12-26T12:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "We Blocked Googlebot by Accident: How Search Traffic Drops to Zero, and How to Find and Fix the Cause",
+  "link": "https://www.sitepoint.com/we-blocked-googlebot-by-accident-how-search-traffic-drops-to-zero-and-how-to-find-and-fix-the-cause/?utm_source=rss",
+  "published": "2026-12-26T09:51:57"
  },
  {
   "blog_name": "Slashdot",
@@ -60,6 +109,13 @@
   "blog_url": "http://www.codenameone.com/blog.html",
   "title": "Find Out Who Wants Your App Before You Build It",
   "link": "https://www.codenameone.com/blog/find-out-who-wants-your-app/",
+  "published": "2026-12-26T00:00:00"
+ },
+ {
+  "blog_name": "Swizec Teller",
+  "blog_url": "https://swizec.com/blog/",
+  "title": "\"impress me\"",
+  "link": "https://swizec.com/blog/impress-me",
   "published": "2026-12-26T00:00:00"
  },
  {
@@ -6675,6 +6731,13 @@
   "blog_url": "https://www.thoughtworks.com/insights",
   "title": "Beyond copilots: what it takes to run agents across the enterprise",
   "link": "https://www.thoughtworks.com/insights/articles/beyond-copilots-what-it-takes-to-run-agents-across-the-enterprise",
+  "published": "2026-12-11T00:00:00"
+ },
+ {
+  "blog_name": "Stanko Tadić",
+  "blog_url": "https://muffinman.io",
+  "title": "SpaceDeck devlog archive",
+  "link": "https://muffinman.io/blog/spacedeck-itch-devlog-archive/",
   "published": "2026-12-11T00:00:00"
  },
  {
