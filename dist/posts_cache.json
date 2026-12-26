@@ -7,6 +7,41 @@
   "published": "2026-12-28T00:00:00"
  },
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Pope Leo, UK King Charles Warn AI Threatens Humanity",
+  "link": "https://entertainment.slashdot.org/story/26/12/26/1429242/pope-leo-uk-king-charles-warn-ai-threatens-humanity?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-26T14:31:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Kimi K3.2 Flash Draws a Python Reading a Book",
+  "link": "https://realpython.com/ai-benchmark-kimi-k3-2-flash/",
+  "published": "2026-12-26T14:00:00"
+ },
+ {
+  "blog_name": "Thomas Young",
+  "blog_url": "http://upcoder.com",
+  "title": "A Tree of Trees: Signing Without State",
+  "link": "https://upcoder.com/25/a-tree-of-trees-signing-without-state",
+  "published": "2026-12-26T13:55:35"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: 13 Project Ideas for Intermediate Python Developers",
+  "link": "https://realpython.com/quizzes/intermediate-python-project-ideas/",
+  "published": "2026-12-26T12:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "CDC Unveils Plan To Regain US Measles Elimination Status as Cases Hit 35-Year High",
+  "link": "https://science.slashdot.org/story/26/12/24/0650244/cdc-unveils-plan-to-regain-us-measles-elimination-status-as-cases-hit-35-year-high?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-26T08:00:00"
+ },
+ {
   "blog_name": "SitePoint",
   "blog_url": "https://sitepoint.com",
   "title": "7 AI Prompts to Catch JavaScript Date Bugs Before New Year’s Day",
@@ -105,6 +140,20 @@
   "published": "2026-12-25T13:00:00"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "What Is Spam and How to Avoid It: A Developer’s Guide to Spotting, Filtering, and Blocking It",
+  "link": "https://www.sitepoint.com/what-is-spam-and-how-to-avoid-it-a-developer-s-guide-to-spotting-filtering-and-blocking-it/?utm_source=rss",
+  "published": "2026-12-25T12:33:27"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "6 Skills Developers Need to Build AI Agents That Survive Production",
+  "link": "https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/?utm_source=rss",
+  "published": "2026-12-25T12:05:02"
+ },
+ {
   "blog_name": "Real Python",
   "blog_url": "https://realpython.com/blog/",
   "title": "Quiz: Python Bindings: Calling C or C++ From Python",
@@ -124,6 +173,13 @@
   "title": "EFF's New Browser Extension Strips Google and Bing Down To Just the Links",
   "link": "https://news.slashdot.org/story/26/12/23/0526221/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-25T08:00:00"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python decorators: Wrapping a function to modify its output",
+  "link": "https://lernerpython.com/2026/12/25/python-decorators-wrapping-a-function-to-modify-its-output/",
+  "published": "2026-12-25T07:00:00"
  },
  {
   "blog_name": "The Daily WTF",
