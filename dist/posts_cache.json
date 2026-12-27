@@ -7,6 +7,62 @@
   "published": "2026-12-28T00:00:00"
  },
  {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "Alexey's favorite features of 2026",
+  "link": "https://clickhouse.com/blog/alexey-favorite-features-2026",
+  "published": "2026-12-28T00:00:00"
+ },
+ {
+  "blog_name": "Google DeepMind",
+  "blog_url": "https://deepmind.google/discover/blog/",
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "published": "2026-12-27T14:50:31"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "How to Build a Python GUI Application With wxPython",
+  "link": "https://realpython.com/python-gui-with-wxpython/",
+  "published": "2026-12-27T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Plot With pandas: Python Data Visualization for Beginners",
+  "link": "https://realpython.com/pandas-plot-python/",
+  "published": "2026-12-27T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Flask Project Structure: Build a Scalable Web App",
+  "link": "https://realpython.com/flask-project/",
+  "published": "2026-12-27T14:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Will All New Planets Be Discovered With AI?",
+  "link": "https://science.slashdot.org/story/26/12/27/0529242/will-all-new-planets-be-discovered-with-ai?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-27T13:22:00"
+ },
+ {
+  "blog_name": "Wix Engineering",
+  "blog_url": "https://www.wix.engineering/",
+  "title": "Wix Engineering Newsletter: December 2026 | Issue #94",
+  "link": "https://www.wix.engineering/post/wix-engineering-newsletter-december-2026-issue-94",
+  "published": "2026-12-27T11:34:12"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Debian Anacron Backdoor Discovered In Recent Security Audit",
+  "link": "https://it.slashdot.org/story/26/12/27/0626242/debian-anacron-backdoor-discovered-in-recent-security-audit?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-27T08:52:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "How Flock Pushed Its Cameras To 40% of America's Law Enforcement Agencies",
@@ -26,6 +82,20 @@
   "title": "China Eliminates Thousands of Higher Education Majors to Focus on AI",
   "link": "https://news.slashdot.org/story/26/12/27/0018234/china-eliminates-thousands-of-higher-education-majors-to-focus-on-ai?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-27T00:52:00"
+ },
+ {
+  "blog_name": "Armin Ronacher",
+  "blog_url": "http://lucumr.pocoo.org/",
+  "title": "Endings and Beginnings",
+  "link": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+  "published": "2026-12-27T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Why Nobody Installs Your App, and What to Fix",
+  "link": "https://www.codenameone.com/blog/why-nobody-installs-your-app/",
+  "published": "2026-12-27T00:00:00"
  },
  {
   "blog_name": "Vercel",
@@ -75,6 +145,13 @@
   "title": "How to Compare Two AI Code Fixes with Git Worktrees",
   "link": "https://www.sitepoint.com/git-worktrees-compare-ai-coding-agents/?utm_source=rss",
   "published": "2026-12-26T15:04:51"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "How to Audit a TikTok Profile in Python: A Developer's Checklist for Bio, Username, Link, and Posting Cadence",
+  "link": "https://www.sitepoint.com/how-to-audit-a-tiktok-profile-in-python-a-developer-s-checklist-for-bio-username-link-and-posting-cadence/?utm_source=rss",
+  "published": "2026-12-26T14:59:32"
  },
  {
   "blog_name": "Slashdot",
