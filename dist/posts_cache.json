@@ -14,6 +14,69 @@
   "published": "2026-12-28T00:00:00"
  },
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Tonga Bets on New Electricity Source: Underwater Volcano Power",
+  "link": "https://hardware.slashdot.org/story/26/12/27/2115238/tonga-bets-on-new-electricity-source-underwater-volcano-power?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-27T21:36:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Windows 3.1 Source Code Leaks - Including Strange Comments From the 1990s",
+  "link": "https://tech.slashdot.org/story/26/12/27/2035204/windows-31-source-code-leaks---including-strange-comments-from-the-1990s?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-27T20:36:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Free Developer Tools for HTML, CSS, Python, APIs and Cron",
+  "link": "https://www.sitepoint.com/free-developer-tools/?utm_source=rss",
+  "published": "2026-12-27T19:17:46"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Cron Next Run Calculator for Two Time Zones",
+  "link": "https://www.sitepoint.com/cron-next-runs/?utm_source=rss",
+  "published": "2026-12-27T19:12:27"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "HTML Entity and Emoji Lookup with Unicode Code Points",
+  "link": "https://www.sitepoint.com/html-entity-emoji-lookup/?utm_source=rss",
+  "published": "2026-12-27T19:12:22"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Favicon Checker for HTML Tags and Relative Paths",
+  "link": "https://www.sitepoint.com/favicon-checker/?utm_source=rss",
+  "published": "2026-12-27T19:12:22"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Python List Removal Stepper for remove(), pop(), del and Filters",
+  "link": "https://www.sitepoint.com/python-list-removal/?utm_source=rss",
+  "published": "2026-12-27T19:12:18"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Marvel's 'Avengers: Doomsday' Earns $118M More, But Drops 68% From Last Weekend",
+  "link": "https://entertainment.slashdot.org/story/26/12/27/191217/marvels-avengers-doomsday-earns-118m-more-but-drops-68-from-last-weekend?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-27T19:03:00"
+ },
+ {
+  "blog_name": "Hayden James",
+  "blog_url": "https://haydenjames.io/",
+  "title": "8 Linux checks to run before 2027",
+  "link": "https://linuxblog.io/linux-new-year-checklist/",
+  "published": "2026-12-27T16:28:57"
+ },
+ {
   "blog_name": "Google DeepMind",
   "blog_url": "https://deepmind.google/discover/blog/",
   "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -95,6 +158,13 @@
   "blog_url": "http://www.codenameone.com/blog.html",
   "title": "Why Nobody Installs Your App, and What to Fix",
   "link": "https://www.codenameone.com/blog/why-nobody-installs-your-app/",
+  "published": "2026-12-27T00:00:00"
+ },
+ {
+  "blog_name": "Josh Sherman",
+  "blog_url": "https://joshtronic.com/",
+  "title": "What a Fucking Year",
+  "link": "https://joshtronic.com/2026/12/27/what-a-fucking-year/",
   "published": "2026-12-27T00:00:00"
  },
  {
