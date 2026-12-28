@@ -1,5 +1,110 @@
 [
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Microsoft CEO Admits He's Not Convinced AI Is Improving People's Lives",
+  "link": "https://slashdot.org/story/26/12/28/1941217/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-28T22:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Seagate Apologizes For Destroying YouTuber's Rare Cyberpunk SSD",
+  "link": "https://hardware.slashdot.org/story/26/12/28/1933208/seagate-apologizes-for-destroying-youtubers-rare-cyberpunk-ssd?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-28T21:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Slashdot Asks: What Everyday Task Has Been Needlessly Complicated by Technology?",
+  "link": "https://ask.slashdot.org/story/26/12/28/1852215/slashdot-asks-what-everyday-task-has-been-needlessly-complicated-by-technology?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-28T20:00:00"
+ },
+ {
+  "blog_name": "Jeffrey Zeldman",
+  "blog_url": "https://zeldman.com/",
+  "title": "Gratitude in the Time of Private Equity",
+  "link": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+  "published": "2026-12-28T19:48:42"
+ },
+ {
+  "blog_name": "Postmark",
+  "blog_url": "https://postmarkapp.com/blog",
+  "title": "Debug email with webhooks and AI",
+  "link": "https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai",
+  "published": "2026-12-28T19:12:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Singapore Charges Megaspeed Over Alleged Illegal Transfers of Nvidia AI Chips",
+  "link": "https://yro.slashdot.org/story/26/12/28/1837237/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-28T19:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "Inside WalListener: Open sourcing and technical deep-dive",
+  "link": "https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive",
+  "published": "2026-12-28T18:42:51"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+  "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+  "published": "2026-12-28T18:05:17"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "AI Agents Complicate the Lives of Human Customer Support Staff",
+  "link": "https://slashdot.org/story/26/12/28/1758224/ai-agents-complicate-the-lives-of-human-customer-support-staff?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-28T18:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Why position: sticky Stops Working With overflow-x: hidden",
+  "link": "https://www.sitepoint.com/css-position-sticky-overflow-x-hidden/?utm_source=rss",
+  "published": "2026-12-28T17:34:30"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+  "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+  "published": "2026-12-28T17:08:11"
+ },
+ {
+  "blog_name": "Facebook",
+  "blog_url": "https://code.facebook.com/posts/",
+  "title": "Astryx: Building a Design System With the Community",
+  "link": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+  "published": "2026-12-28T17:00:17"
+ },
+ {
+  "blog_name": "Netflix",
+  "blog_url": "https://medium.com/netflix-techblog",
+  "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+  "link": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+  "published": "2026-12-28T16:47:45"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+  "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+  "published": "2026-12-28T16:30:45"
+ },
+ {
+  "blog_name": "GitHub",
+  "blog_url": "https://githubengineering.com/",
+  "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+  "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+  "published": "2026-12-28T16:00:00"
+ },
+ {
   "blog_name": "Stack Overflow",
   "blog_url": "https://stackoverflow.blog/",
   "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
@@ -103,6 +208,13 @@
   "title": "Best of…: Best of 2026: We Get Spam",
   "link": "https://thedailywtf.com/articles/best-of-2026-we-get-spam",
   "published": "2026-12-28T06:30:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Beyond Responsive Design: How to Build Mobile Web Experiences That Feel Fast, Reliable, and Intuitive",
+  "link": "https://www.sitepoint.com/beyond-responsive-design-how-to-build-mobile-web-experiences-that-feel-fast-reliable-and-intuitive/?utm_source=rss",
+  "published": "2026-12-28T05:38:59"
  },
  {
   "blog_name": "Slashdot",
@@ -15908,6 +16020,13 @@
   "blog_url": "https://www.pulumi.com/blog/",
   "title": "Trigger Pulumi Agents from Infrastructure Events",
   "link": "https://www.pulumi.com/blog/trigger-pulumi-agents-from-infrastructure-events/",
+  "published": "2026-11-23T00:00:00"
+ },
+ {
+  "blog_name": "Susam Pal",
+  "blog_url": "https://susam.net/",
+  "title": "Nerd Quiz #5",
+  "link": "https://susam.net/nq.html#5",
   "published": "2026-11-23T00:00:00"
  },
  {
@@ -55872,6 +55991,13 @@
   "title": "Production is the New Prototype: Notes from LangChain Interrupt 2026",
   "link": "https://8thlight.com/insights/production-is-the-new-prototype-notes-from-langchain-interrupt-2026",
   "published": "2026-05-17T14:45:00"
+ },
+ {
+  "blog_name": "Marcelo Rinesi",
+  "blog_url": "https://blog.rinesi.com/",
+  "title": "My Soul to Keep",
+  "link": "https://blog.rinesi.com/2026/05/my-soul-to-keep",
+  "published": "2026-05-17T03:00:00"
  },
  {
   "blog_name": "wingolog",
