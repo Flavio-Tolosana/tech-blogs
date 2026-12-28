@@ -1,5 +1,110 @@
 [
  {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/",
+  "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
+  "link": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/",
+  "published": "2026-12-28T15:00:00"
+ },
+ {
+  "blog_name": "OCTO Technology",
+  "blog_url": "https://blog.octo.com/en/",
+  "title": "Pimp my harness",
+  "link": "https://blog.octo.com/pimp-my-harness",
+  "published": "2026-12-28T14:59:10"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python Mappings: A Comprehensive Guide",
+  "link": "https://realpython.com/python-mappings/",
+  "published": "2026-12-28T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "What Is Python's __init__.py For?",
+  "link": "https://realpython.com/python-init-py/",
+  "published": "2026-12-28T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "How to Read User Input From the Keyboard in Python",
+  "link": "https://realpython.com/python-keyboard-input/",
+  "published": "2026-12-28T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Build Conway's Game of Life With Python",
+  "link": "https://realpython.com/conway-game-of-life-python/",
+  "published": "2026-12-28T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python and TOML: Read, Write, and Configure With tomllib",
+  "link": "https://realpython.com/python-toml/",
+  "published": "2026-12-28T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Cache Event and Command Discovery in Laravel PHP Tests",
+  "link": "https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-28T14:00:00"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "Fast Forward: The Extraordinary Story of FFmpeg and the People Behind It",
+  "link": "https://tympanus.net/codrops/2026/12/28/ffmpeg-history/",
+  "published": "2026-12-28T13:23:58"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "Our Secret Power Is Still Our People – Why AI Makes Software Team Culture Matter More",
+  "link": "https://spin.atomicobject.com/software-team-culture-ai/",
+  "published": "2026-12-28T13:00:16"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Cops Used Flock Cameras to Track a Critic, Federal Lawsuit Says",
+  "link": "https://yro.slashdot.org/story/26/12/27/0143209/cops-used-flock-cameras-to-track-a-critic-federal-lawsuit-says?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-28T12:34:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Meta Ordered to Halt Sales of Its Smart Glasses in the Netherlands",
+  "link": "https://yro.slashdot.org/story/26/12/28/038253/meta-ordered-to-halt-sales-of-its-smart-glasses-in-the-netherlands?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-28T08:34:00"
+ },
+ {
+  "blog_name": "Nordic APIs",
+  "blog_url": "https://nordicapis.com/blog/",
+  "title": "3 Types of AI Agents Are Visiting Your API. Here’s How to Serve Each One",
+  "link": "https://nordicapis.com/3-types-of-ai-agents-are-visiting-your-api-heres-how-to-serve-each-one/",
+  "published": "2026-12-28T08:00:00"
+ },
+ {
+  "blog_name": "Vlad Mihalcea",
+  "blog_url": "https://vladmihalcea.com/",
+  "title": "Column-based multitenancy with Spring and Hibernate",
+  "link": "https://vladmihalcea.com/column-based-multitenancy-spring-hibernate/",
+  "published": "2026-12-28T07:41:07"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "Best of…: Best of 2026: We Get Spam",
+  "link": "https://thedailywtf.com/articles/best-of-2026-we-get-spam",
+  "published": "2026-12-28T06:30:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Claude May Have Discovered 1968 Photo Taken from Space of China's Nuclear Weapons Test",
@@ -53,6 +158,20 @@
   "blog_url": "http://www.codenameone.com/blog.html",
   "title": "Be the Only Choice in a Small Store",
   "link": "https://www.codenameone.com/blog/be-the-only-choice-in-a-small-store/",
+  "published": "2026-12-28T00:00:00"
+ },
+ {
+  "blog_name": "Amit Merchant",
+  "blog_url": "https://www.amitmerchant.com/",
+  "title": "PHP Developers Still Reach for `dd()` in big 2027",
+  "link": "https://www.amitmerchant.com/php-developers-still-reach-for-dd-in-big-2027/",
+  "published": "2026-12-28T00:00:00"
+ },
+ {
+  "blog_name": "Tomasz Gągor",
+  "blog_url": "https://gagor.pro/about/",
+  "title": "Mise - One version manager to rule them all",
+  "link": "https://gagor.pro/2026/12/mise-one-version-manager-to-rule-them-all/",
   "published": "2026-12-28T00:00:00"
  },
  {
@@ -180,6 +299,13 @@
   "title": "Debian Anacron Backdoor Discovered In Recent Security Audit",
   "link": "https://it.slashdot.org/story/26/12/27/0626242/debian-anacron-backdoor-discovered-in-recent-security-audit?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-27T08:52:00"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python decorators: Using @ syntax to wrap a function’s output",
+  "link": "https://lernerpython.com/2026/12/27/python-decorators-using-syntax-to-wrap-a-functions-output/",
+  "published": "2026-12-27T07:00:00"
  },
  {
   "blog_name": "Slashdot",
@@ -9678,6 +9804,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "Jensen Huang's Affair With Alice Continued After Nvidia Blacklisted Megaspeed",
   "link": "https://news.slashdot.org/story/26/12/05/1012252/jensen-huangs-affair-with-alice-continued-after-nvidia-blacklisted-megaspeed?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-05T21:00:00"
+ },
+ {
+  "blog_name": "Yegor Bugayenko",
+  "blog_url": "http://www.yegor256.com/",
+  "title": "Evolutionary Monism of Life",
+  "link": "https://www.yegor256.com/2026/12/06/evolutionary-monism.html",
   "published": "2026-12-05T21:00:00"
  },
  {
