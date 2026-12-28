@@ -1,5 +1,33 @@
 [
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Claude May Have Discovered 1968 Photo Taken from Space of China's Nuclear Weapons Test",
+  "link": "https://science.slashdot.org/story/26/12/28/0257225/claude-may-have-discovered-1968-photo-taken-from-space-of-chinas-nuclear-weapons-test?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-28T05:34:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "After 26 Years, Freenet 1.0 Released",
+  "link": "https://tech.slashdot.org/story/26/12/28/0210201/after-26-years-freenet-10-released?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-28T02:57:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Khan Academy Retiring Social Features, Deleting Over a Decade of Content",
+  "link": "https://news.slashdot.org/story/26/12/28/0147258/khan-academy-retiring-social-features-deleting-over-a-decade-of-content?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-28T01:57:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+  "link": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-28T00:57:00"
+ },
+ {
   "blog_name": "Susam Pal",
   "blog_url": "https://susam.net/",
   "title": "Dec '26 Notes",
@@ -12,6 +40,34 @@
   "title": "Alexey's favorite features of 2026",
   "link": "https://clickhouse.com/blog/alexey-favorite-features-2026",
   "published": "2026-12-28T00:00:00"
+ },
+ {
+  "blog_name": "Thoughtbot",
+  "blog_url": "https://robots.thoughtbot.com/",
+  "title": "Gratitude for 2026",
+  "link": "https://feed.thoughtbot.com/link/24077/17577566/gratitude-for-2026",
+  "published": "2026-12-28T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Be the Only Choice in a Small Store",
+  "link": "https://www.codenameone.com/blog/be-the-only-choice-in-a-small-store/",
+  "published": "2026-12-28T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Evidence Against Dark Matter Challenged, as Debate Rages On",
+  "link": "https://science.slashdot.org/story/26/12/27/2347241/evidence-against-dark-matter-challenged-as-debate-rages-on?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-27T23:49:00"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "Three of the best: RPKI",
+  "link": "https://blog.apnic.net/2026/12/28/three-of-the-best-rpki-7/",
+  "published": "2026-12-27T22:45:00"
  },
  {
   "blog_name": "Slashdot",
@@ -165,6 +221,13 @@
   "blog_url": "https://joshtronic.com/",
   "title": "What a Fucking Year",
   "link": "https://joshtronic.com/2026/12/27/what-a-fucking-year/",
+  "published": "2026-12-27T00:00:00"
+ },
+ {
+  "blog_name": "Susam Pal",
+  "blog_url": "https://susam.net/",
+  "title": "Happy Holidays!",
+  "link": "https://susam.net/fc.html",
   "published": "2026-12-27T00:00:00"
  },
  {
@@ -42021,6 +42084,13 @@
   "published": "2026-09-29T13:25:10"
  },
  {
+  "blog_name": "Etsy",
+  "blog_url": "https://codeascraft.com/",
+  "title": "That Which We CAN Do: Sustainability in a World of AI",
+  "link": "https://www.etsy.com/codeascraft/that-which-we-can-do-sustainability-in-a-world-of-ai?paged=16&utm_source=OpenGraph&utm_medium=PageTools&utm_campaign=Share",
+  "published": "2026-09-29T13:25:10"
+ },
+ {
   "blog_name": "Erlang Solutions",
   "blog_url": "https://www.erlang-solutions.com/blog.html",
   "title": "A Live Chiptune Synthesizer in Erlang",
@@ -53599,6 +53669,13 @@
   "published": "2026-07-31T17:30:55"
  },
  {
+  "blog_name": "Etsy",
+  "blog_url": "https://codeascraft.com/",
+  "title": "Kafka App? There’s a Skill for That",
+  "link": "https://www.etsy.com/codeascraft/kafka-app-thereas-a-skill-for-that?paged=16&utm_source=OpenGraph&utm_medium=PageTools&utm_campaign=Share",
+  "published": "2026-07-31T17:30:55"
+ },
+ {
   "blog_name": "Netflix",
   "blog_url": "https://medium.com/netflix-techblog",
   "title": "Modeling Device Capabilities for Analytics",
@@ -55412,6 +55489,13 @@
   "published": "2026-05-26T18:13:10"
  },
  {
+  "blog_name": "Etsy",
+  "blog_url": "https://codeascraft.com/",
+  "title": "Shaping Product Understanding with Contrastive Reinforcement Learning",
+  "link": "https://www.etsy.com/codeascraft/shaping-product-understanding-with-contrastive-reinforcement-learning?paged=16&utm_source=OpenGraph&utm_medium=PageTools&utm_campaign=Share",
+  "published": "2026-05-26T18:13:10"
+ },
+ {
   "blog_name": "Medium",
   "blog_url": "https://medium.com/medium-eng",
   "title": "Outcomes we want to see from AI at Medium Engineering",
@@ -56630,6 +56714,13 @@
   "published": "2026-03-20T18:31:56"
  },
  {
+  "blog_name": "Etsy",
+  "blog_url": "https://codeascraft.com/",
+  "title": "Making Ads Count: Using MMoE and Auxiliary Tasks to Better Connect Buyers & Sellers",
+  "link": "https://www.etsy.com/codeascraft/making-ads-count-using-mmoe-and-auxiliary-tasks-to-better-connect-buyers--sellers?paged=16&utm_source=OpenGraph&utm_medium=PageTools&utm_campaign=Share",
+  "published": "2026-03-20T18:31:56"
+ },
+ {
   "blog_name": "HubSpot",
   "blog_url": "http://product.hubspot.com/blog/topic/engineering",
   "title": "HubSpot Incident Report: February 25, 2026",
@@ -56669,6 +56760,13 @@
   "blog_url": "https://codeascraft.com/",
   "title": "Migrating Etsy’s database sharding to Vitess",
   "link": "https://www.etsy.com/codeascraft/migrating-etsyas-database-sharding-to-vitess?utm_source=OpenGraph&utm_medium=PageTools&utm_campaign=Share",
+  "published": "2026-03-19T21:03:54"
+ },
+ {
+  "blog_name": "Etsy",
+  "blog_url": "https://codeascraft.com/",
+  "title": "Migrating Etsy’s database sharding to Vitess",
+  "link": "https://www.etsy.com/codeascraft/migrating-etsyas-database-sharding-to-vitess?paged=16&utm_source=OpenGraph&utm_medium=PageTools&utm_campaign=Share",
   "published": "2026-03-19T21:03:54"
  },
  {
