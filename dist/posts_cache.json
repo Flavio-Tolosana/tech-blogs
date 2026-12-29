@@ -1,5 +1,68 @@
 [
  {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "What about Bob? The coding agent with governance baked in",
+  "link": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
+  "published": "2026-12-29T05:40:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "New functions you might have missed in 2026",
+  "link": "https://clickhouse.com/blog/new-functions-2026",
+  "published": "2026-12-29T03:34:58"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Big Scientific Publisher Down For Five Days Due To Cybersecurity Incident",
+  "link": "https://it.slashdot.org/story/26/12/28/2230244/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-29T03:30:00"
+ },
+ {
+  "blog_name": "Thoughtbot",
+  "blog_url": "https://robots.thoughtbot.com/",
+  "title": "59 companies using Python, Django, and FastAPI in 2027",
+  "link": "https://feed.thoughtbot.com/link/24077/17578172/59-companies-using-python-django-and-fastapi-in-2027",
+  "published": "2026-12-29T00:00:00"
+ },
+ {
+  "blog_name": "Amit Merchant",
+  "blog_url": "https://www.amitmerchant.com/",
+  "title": "A New HTTP Method for the Queries GET Couldn’t Handle",
+  "link": "https://www.amitmerchant.com/new-http-method-for-the-queries-get-couldnt-handle/",
+  "published": "2026-12-29T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Build a Browser Extension That Runs in Safari Too",
+  "link": "https://www.codenameone.com/blog/build-a-browser-extension/",
+  "published": "2026-12-29T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+  "link": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-29T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Codex Cloud Lets You Preview iPhone Apps Without a Mac",
+  "link": "https://apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-28T23:00:00"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "Three of the best: Post-quantum cryptography",
+  "link": "https://blog.apnic.net/2026/12/29/three-of-the-best-post-quantum-cryptography/",
+  "published": "2026-12-28T22:45:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Microsoft CEO Admits He's Not Convinced AI Is Improving People's Lives",
@@ -284,6 +347,13 @@
   "blog_url": "https://gagor.pro/about/",
   "title": "Mise - One version manager to rule them all",
   "link": "https://gagor.pro/2026/12/mise-one-version-manager-to-rule-them-all/",
+  "published": "2026-12-28T00:00:00"
+ },
+ {
+  "blog_name": "Jonathan Snook",
+  "blog_url": "https://snook.ca/",
+  "title": "2026 By The Numbers",
+  "link": "https://snook.ca/everything/2026-by-the-numbers/",
   "published": "2026-12-28T00:00:00"
  },
  {

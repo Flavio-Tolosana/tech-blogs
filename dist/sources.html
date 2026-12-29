@@ -363,7 +363,7 @@
 <div class="container">
   <header>
     <h1>&#128203; Orígenes de recursos</h1>
-    <p class="meta">Actualizado: 2026-12-29 00:03</p>
+    <p class="meta">Actualizado: 2026-12-29 08:03</p>
     <div class="stats">
       <div class="stat">
         <div class="stat-value">448</div>
@@ -385,8 +385,32 @@
       <div class="sources-grid">
         
             <div class="source-chip">
+              <button type="button" class="source-star" data-name="Stack Overflow" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Stack Overflow como favorito">&#9734;</button>
+              <a href="https://stackoverflow.blog/engineering/" target="_blank" rel="noopener" class="source-name" title="Stack Overflow">Stack Overflow</a>
+            </div>
+            <div class="source-chip">
+              <button type="button" class="source-star" data-name="Clickhouse" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Clickhouse como favorito">&#9734;</button>
+              <a href="https://clickhouse.com/blog" target="_blank" rel="noopener" class="source-name" title="Clickhouse">Clickhouse</a>
+            </div>
+            <div class="source-chip">
               <button type="button" class="source-star" data-name="Slashdot" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Slashdot como favorito">&#9734;</button>
               <a href="https://slashdot.org/" target="_blank" rel="noopener" class="source-name" title="Slashdot">Slashdot</a>
+            </div>
+            <div class="source-chip">
+              <button type="button" class="source-star" data-name="Thoughtbot" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Thoughtbot como favorito">&#9734;</button>
+              <a href="https://robots.thoughtbot.com/" target="_blank" rel="noopener" class="source-name" title="Thoughtbot">Thoughtbot</a>
+            </div>
+            <div class="source-chip">
+              <button type="button" class="source-star" data-name="Amit Merchant" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Amit Merchant como favorito">&#9734;</button>
+              <a href="https://www.amitmerchant.com/" target="_blank" rel="noopener" class="source-name" title="Amit Merchant">Amit Merchant</a>
+            </div>
+            <div class="source-chip">
+              <button type="button" class="source-star" data-name="CodeName One" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar CodeName One como favorito">&#9734;</button>
+              <a href="http://www.codenameone.com/blog.html" target="_blank" rel="noopener" class="source-name" title="CodeName One">CodeName One</a>
+            </div>
+            <div class="source-chip">
+              <button type="button" class="source-star" data-name="APNIC" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar APNIC como favorito">&#9734;</button>
+              <a href="https://blog.apnic.net/" target="_blank" rel="noopener" class="source-name" title="APNIC">APNIC</a>
             </div>
             <div class="source-chip">
               <button type="button" class="source-star" data-name="Jeffrey Zeldman" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Jeffrey Zeldman como favorito">&#9734;</button>
@@ -395,10 +419,6 @@
             <div class="source-chip">
               <button type="button" class="source-star" data-name="Postmark" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Postmark como favorito">&#9734;</button>
               <a href="https://postmarkapp.com/blog" target="_blank" rel="noopener" class="source-name" title="Postmark">Postmark</a>
-            </div>
-            <div class="source-chip">
-              <button type="button" class="source-star" data-name="Clickhouse" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Clickhouse como favorito">&#9734;</button>
-              <a href="https://clickhouse.com/blog" target="_blank" rel="noopener" class="source-name" title="Clickhouse">Clickhouse</a>
             </div>
             <div class="source-chip">
               <button type="button" class="source-star" data-name="AWS Machine Learning" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar AWS Machine Learning como favorito">&#9734;</button>
@@ -419,10 +439,6 @@
             <div class="source-chip">
               <button type="button" class="source-star" data-name="GitHub" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar GitHub como favorito">&#9734;</button>
               <a href="https://githubengineering.com/" target="_blank" rel="noopener" class="source-name" title="GitHub">GitHub</a>
-            </div>
-            <div class="source-chip">
-              <button type="button" class="source-star" data-name="Stack Overflow" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Stack Overflow como favorito">&#9734;</button>
-              <a href="https://stackoverflow.blog/" target="_blank" rel="noopener" class="source-name" title="Stack Overflow">Stack Overflow</a>
             </div>
             <div class="source-chip">
               <button type="button" class="source-star" data-name="OCTO Technology" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar OCTO Technology como favorito">&#9734;</button>
@@ -461,24 +477,12 @@
               <a href="https://susam.net/" target="_blank" rel="noopener" class="source-name" title="Susam Pal">Susam Pal</a>
             </div>
             <div class="source-chip">
-              <button type="button" class="source-star" data-name="Thoughtbot" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Thoughtbot como favorito">&#9734;</button>
-              <a href="https://robots.thoughtbot.com/" target="_blank" rel="noopener" class="source-name" title="Thoughtbot">Thoughtbot</a>
-            </div>
-            <div class="source-chip">
-              <button type="button" class="source-star" data-name="CodeName One" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar CodeName One como favorito">&#9734;</button>
-              <a href="http://www.codenameone.com/blog.html" target="_blank" rel="noopener" class="source-name" title="CodeName One">CodeName One</a>
-            </div>
-            <div class="source-chip">
-              <button type="button" class="source-star" data-name="Amit Merchant" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Amit Merchant como favorito">&#9734;</button>
-              <a href="https://www.amitmerchant.com/" target="_blank" rel="noopener" class="source-name" title="Amit Merchant">Amit Merchant</a>
-            </div>
-            <div class="source-chip">
               <button type="button" class="source-star" data-name="Tomasz Gągor" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Tomasz Gągor como favorito">&#9734;</button>
               <a href="https://gagor.pro/about/" target="_blank" rel="noopener" class="source-name" title="Tomasz Gągor">Tomasz Gągor</a>
             </div>
             <div class="source-chip">
-              <button type="button" class="source-star" data-name="APNIC" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar APNIC como favorito">&#9734;</button>
-              <a href="https://blog.apnic.net/" target="_blank" rel="noopener" class="source-name" title="APNIC">APNIC</a>
+              <button type="button" class="source-star" data-name="Jonathan Snook" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Jonathan Snook como favorito">&#9734;</button>
+              <a href="https://snook.ca/" target="_blank" rel="noopener" class="source-name" title="Jonathan Snook">Jonathan Snook</a>
             </div>
             <div class="source-chip">
               <button type="button" class="source-star" data-name="Hayden James" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Hayden James como favorito">&#9734;</button>
@@ -903,10 +907,6 @@
             <div class="source-chip">
               <button type="button" class="source-star" data-name="Kogan.com" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Kogan.com como favorito">&#9734;</button>
               <a href="https://devblog.kogan.com/" target="_blank" rel="noopener" class="source-name" title="Kogan.com">Kogan.com</a>
-            </div>
-            <div class="source-chip">
-              <button type="button" class="source-star" data-name="Jonathan Snook" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Jonathan Snook como favorito">&#9734;</button>
-              <a href="https://snook.ca/" target="_blank" rel="noopener" class="source-name" title="Jonathan Snook">Jonathan Snook</a>
             </div>
             <div class="source-chip">
               <button type="button" class="source-star" data-name="Dereuromark" onclick="toggleFavorite(this)" title="Marcar como favorito" aria-label="Marcar Dereuromark como favorito">&#9734;</button>
