@@ -1,5 +1,103 @@
 [
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Wyoming Governor Declares State of Emergency, Deploys National Guard After Cyberattacks",
+  "link": "https://yro.slashdot.org/story/26/12/29/2113231/wyoming-governor-declares-state-of-emergency-deploys-national-guard-after-cyberattacks?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-29T22:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Congress Summons Five Tech CEOs To Testify on AI Safety",
+  "link": "https://yro.slashdot.org/story/26/12/29/2058230/congress-summons-five-tech-ceos-to-testify-on-ai-safety?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-29T21:00:00"
+ },
+ {
+  "blog_name": "Simon Willison",
+  "blog_url": "http://simonwillison.net/",
+  "title": "Datasette video advent calendar retrospective",
+  "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+  "published": "2026-12-29T20:24:35"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+  "link": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+  "published": "2026-12-29T20:22:38"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Open-Source Linux Project Nearly Triples Battery Life On M4 Max MacBook Pro",
+  "link": "https://news.slashdot.org/story/26/12/29/1758206/open-source-linux-project-nearly-triples-battery-life-on-m4-max-macbook-pro?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-29T20:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Get Ready For AI In Your Brain",
+  "link": "https://tech.slashdot.org/story/26/12/29/1651236/get-ready-for-ai-in-your-brain?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-29T19:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Anthropic Removes Claude Feature That Silently Scanned Your Devices",
+  "link": "https://slashdot.org/story/26/12/29/1636241/anthropic-removes-claude-feature-that-silently-scanned-your-devices?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-29T18:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Why npm Runs TypeScript 7.1 When You Pinned 7.0",
+  "link": "https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss",
+  "published": "2026-12-29T17:44:47"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Reuse Layer: What compounds when AI engineers leave the room",
+  "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+  "published": "2026-12-29T16:52:04"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+  "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+  "published": "2026-12-29T16:50:05"
+ },
+ {
+  "blog_name": "Android",
+  "blog_url": "https://android-developers.blogspot.com/",
+  "title": "Securing Android's network connections for the quantum era",
+  "link": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
+  "published": "2026-12-29T16:14:07"
+ },
+ {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+  "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+  "published": "2026-12-29T16:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "How to View Markdown Files on Linux in a Terminal, Desktop or Browser",
+  "link": "https://www.sitepoint.com/linux-markdown-viewer/?utm_source=rss",
+  "published": "2026-12-29T15:41:04"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Livewire 4.4.14 Fixes Critical Remote Code Execution Bug",
+  "link": "https://laravel-news.com/livewire-rce-vulnerability?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-29T15:15:00"
+ },
+ {
   "blog_name": "Stack Overflow",
   "blog_url": "https://stackoverflow.blog/",
   "title": "The results of the 2026 Developer Survey are here!",
@@ -175,6 +273,13 @@
   "published": "2026-12-29T00:00:00"
  },
  {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "Deconstructing Lakebase",
+  "link": "https://www.databricks.com/blog/deconstructing-lakebase",
+  "published": "2026-12-28T23:23:59"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Codex Cloud Lets You Preview iPhone Apps Without a Mac",
@@ -280,6 +385,13 @@
   "published": "2026-12-28T16:47:45"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Visily Alternative: 6 Tools for Editable UI Design",
+  "link": "https://www.sitepoint.com/visily-alternative-6-tools-for-editable-ui-design/?utm_source=rss",
+  "published": "2026-12-28T16:39:04"
+ },
+ {
   "blog_name": "AWS Machine Learning",
   "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
@@ -355,6 +467,13 @@
   "title": "Fast Forward: The Extraordinary Story of FFmpeg and the People Behind It",
   "link": "https://tympanus.net/codrops/2026/12/28/ffmpeg-history/",
   "published": "2026-12-28T13:23:58"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "How to Let Non-Developers Edit Document Templates Safely",
+  "link": "https://www.sitepoint.com/how-to-let-non-developers-edit-document-templates-safely/?utm_source=rss",
+  "published": "2026-12-28T13:21:27"
  },
  {
   "blog_name": "SitePoint",
@@ -10147,6 +10266,13 @@
   "blog_url": "http://www.yegor256.com/",
   "title": "Evolutionary Monism of Life",
   "link": "https://www.yegor256.com/2026/12/06/evolutionary-monism.html",
+  "published": "2026-12-05T21:00:00"
+ },
+ {
+  "blog_name": "Yegor Bugayenko",
+  "blog_url": "http://www.yegor256.com/",
+  "title": "Half of Me Is Four Billion Years Old",
+  "link": "https://www.yegor256.com/2026/12/06/singular-spirit.html",
   "published": "2026-12-05T21:00:00"
  },
  {
