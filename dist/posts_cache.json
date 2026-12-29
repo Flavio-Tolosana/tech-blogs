@@ -1,6 +1,132 @@
 [
  {
   "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/",
+  "title": "The results of the 2026 Developer Survey are here!",
+  "link": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+  "published": "2026-12-29T15:00:00"
+ },
+ {
+  "blog_name": "Databricks",
+  "blog_url": "https://databricks.com/blog",
+  "title": "How a global trading firm runs real-time dashboards on 100x more data",
+  "link": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+  "published": "2026-12-29T14:33:44"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Ruff: A Modern Python Linter for Error-Free and Maintainable Code",
+  "link": "https://realpython.com/ruff-python/",
+  "published": "2026-12-29T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "SOLID Design Principles: Improve Object-Oriented Python Code",
+  "link": "https://realpython.com/solid-principles-python/",
+  "published": "2026-12-29T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python's Assignment Operator: Write Robust Assignments",
+  "link": "https://realpython.com/python-assignment-operator/",
+  "published": "2026-12-29T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Hands-On Linear Programming: Optimization With Python",
+  "link": "https://realpython.com/linear-programming-python/",
+  "published": "2026-12-29T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "The Python Standard REPL: Try Out Code and Ideas Quickly",
+  "link": "https://realpython.com/python-repl/",
+  "published": "2026-12-29T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Passkeys for Laravel Go: Add Passwordless WebAuthn Login",
+  "link": "https://laravel-news.com/laravel-go-passkeys?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-29T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Tungsten: An Admin Panel for Laravel for Go",
+  "link": "https://laravel-news.com/tungsten-laravel-go-admin-panel?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-29T14:00:00"
+ },
+ {
+  "blog_name": "Daniel Lemire",
+  "blog_url": "https://lemire.me/blog/",
+  "title": "AI will take us out of the scientific stagnation",
+  "link": "https://lemire.me/blog/2026/12/29/ai-will-take-us-out-of-the-scientific-stagnation/",
+  "published": "2026-12-29T13:34:51"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "Good Software Consulting Starts With Asking Clients Better Questions",
+  "link": "https://spin.atomicobject.com/asking-clients-better-questions/",
+  "published": "2026-12-29T13:00:50"
+ },
+ {
+  "blog_name": "Duolingo Engineering",
+  "blog_url": "https://blog.duolingo.com/",
+  "title": "The most common English color words and how to use them",
+  "link": "https://blog.duolingo.com/words-for-colors/",
+  "published": "2026-12-29T13:00:00"
+ },
+ {
+  "blog_name": "Jeffrey Zeldman",
+  "blog_url": "https://zeldman.com/",
+  "title": "Brushes with Greatness: the Diane Arbus Gig That Almost Was.",
+  "link": "https://zeldman.com/2026/12/29/brushes-with-greatness-the-diane-arbus-gig-that-almost-was/",
+  "published": "2026-12-29T12:18:14"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "PlayStation's Updated Privacy Policy Allows AI Training With No Apparent Opt-Out",
+  "link": "https://yro.slashdot.org/story/26/12/29/0033236/playstations-updated-privacy-policy-allows-ai-training-with-no-apparent-opt-out?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-29T11:00:00"
+ },
+ {
+  "blog_name": "Myntra",
+  "blog_url": "https://medium.com/myntra-engineering",
+  "title": "Decoding Shopper Intent at Scale: Real-Time Query NER & Relation Extraction",
+  "link": "https://medium.com/myntra-engineering/decoding-shopper-intent-at-scale-real-time-query-ner-relation-extraction-e917560a568d?source=rss----7484818e9f88---4",
+  "published": "2026-12-29T09:30:07"
+ },
+ {
+  "blog_name": "Daniel Stenberg",
+  "blog_url": "https://daniel.haxx.se/blog/",
+  "title": "mandatory libcurl examples",
+  "link": "https://daniel.haxx.se/blog/2026/12/29/mandatory-libcurl-examples/",
+  "published": "2026-12-29T08:16:10"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Scientists Discover Cosmic 'Giant Ring' That May Be Too Big To Exist",
+  "link": "https://science.slashdot.org/story/26/12/29/012207/scientists-discover-cosmic-giant-ring-that-may-be-too-big-to-exist?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-29T07:00:00"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "Best of 2026: Corporate Language Compliance",
+  "link": "https://thedailywtf.com/articles/best-of-2026-corporate-language-compliance",
+  "published": "2026-12-29T06:30:00"
+ },
+ {
+  "blog_name": "Stack Overflow",
   "blog_url": "https://stackoverflow.blog/engineering/",
   "title": "What about Bob? The coding agent with governance baked in",
   "link": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
@@ -231,6 +357,20 @@
   "published": "2026-12-28T13:23:58"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Remote, Hybrid or Office: How Small Dev Teams Should Decide",
+  "link": "https://www.sitepoint.com/remote-hybrid-or-office-how-small-dev-teams-should-decide/?utm_source=rss",
+  "published": "2026-12-28T13:13:49"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "How Dev Teams Can Track SLA Promises Hidden in Customer Contracts",
+  "link": "https://www.sitepoint.com/how-dev-teams-can-track-sla-promises-hidden-in-customer-contracts/?utm_source=rss",
+  "published": "2026-12-28T13:02:57"
+ },
+ {
   "blog_name": "Atomic Object",
   "blog_url": "https://spin.atomicobject.com/",
   "title": "Our Secret Power Is Still Our People – Why AI Makes Software Team Culture Matter More",
@@ -243,6 +383,13 @@
   "title": "Cops Used Flock Cameras to Track a Critic, Federal Lawsuit Says",
   "link": "https://yro.slashdot.org/story/26/12/27/0143209/cops-used-flock-cameras-to-track-a-critic-federal-lawsuit-says?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-28T12:34:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Elevating Web Design with AI-Generated Video: A Practical Guide for Developers and Creators",
+  "link": "https://www.sitepoint.com/elevating-web-design-with-ai-generated-video-a-practical-guide-for-developers-and-creators/?utm_source=rss",
+  "published": "2026-12-28T11:11:18"
  },
  {
   "blog_name": "Slashdot",
@@ -264,6 +411,13 @@
   "title": "Column-based multitenancy with Spring and Hibernate",
   "link": "https://vladmihalcea.com/column-based-multitenancy-spring-hibernate/",
   "published": "2026-12-28T07:41:07"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python decorators: What the @ syntax does to your function",
+  "link": "https://lernerpython.com/2026/12/28/python-decorators-what-the-syntax-does-to-your-function/",
+  "published": "2026-12-28T07:00:00"
  },
  {
   "blog_name": "The Daily WTF",
