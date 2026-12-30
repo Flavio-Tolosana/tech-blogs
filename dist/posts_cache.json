@@ -1,5 +1,117 @@
 [
  {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/",
+  "title": "Building shared coding guidelines for AI (and people too)",
+  "link": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
+  "published": "2026-12-30T15:00:00"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "New on the Creative Web: Blender to the Web, a Motion-First Astro Starter and a Font That Highlights Code",
+  "link": "https://tympanus.net/codrops/2026/12/30/new-on-the-creative-web-3/",
+  "published": "2026-12-30T14:44:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "NumPy's max() and maximum(): Find Extreme Values in Arrays",
+  "link": "https://realpython.com/numpy-max-maximum/",
+  "published": "2026-12-30T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python's reduce(): From Functional to Pythonic Style",
+  "link": "https://realpython.com/python-reduce-function/",
+  "published": "2026-12-30T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Learn IP Address Concepts With Python's ipaddress Module",
+  "link": "https://realpython.com/python-ipaddress-module/",
+  "published": "2026-12-30T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python's assert: Debug and Test Your Code Like a Pro",
+  "link": "https://realpython.com/python-assert-statement/",
+  "published": "2026-12-30T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "OPcache Preloading and bootConsole() in Laravel PHP 13.50",
+  "link": "https://laravel-news.com/laravel-13-50-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-30T14:00:00"
+ },
+ {
+  "blog_name": "Daniel Stenberg",
+  "blog_url": "https://daniel.haxx.se/blog/",
+  "title": "are we anacron-attack safe?",
+  "link": "https://daniel.haxx.se/blog/2026/12/30/are-we-anacron-attack-safe/",
+  "published": "2026-12-30T13:50:04"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "Building an Unbuildable Legacy Stack With an AI Collaborator",
+  "link": "https://spin.atomicobject.com/using-ai-legacy-code/",
+  "published": "2026-12-30T13:00:57"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Signal's Meredith Whittaker Warns AI Could End Private Messaging Within Two Years",
+  "link": "https://it.slashdot.org/story/26/12/29/2052204/signals-meredith-whittaker-warns-ai-could-end-private-messaging-within-two-years?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-30T13:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Quiz: Why Is It Important to Close Files in Python?",
+  "link": "https://realpython.com/quizzes/why-close-file-python/",
+  "published": "2026-12-30T12:00:00"
+ },
+ {
+  "blog_name": "Codrops",
+  "blog_url": "https://tympanus.net/codrops/",
+  "title": "Tonami Komuro ’26: A Portfolio You Enter Through a Wall",
+  "link": "https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/",
+  "published": "2026-12-30T08:17:55"
+ },
+ {
+  "blog_name": "Nordic APIs",
+  "blog_url": "https://nordicapis.com/blog/",
+  "title": "How Agentic Drift Impacts API Security",
+  "link": "https://nordicapis.com/how-agentic-drift-impacts-api-security/",
+  "published": "2026-12-30T08:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "SpaceX Plans 'Lunarlink' Satellite Network Around Moon",
+  "link": "https://science.slashdot.org/story/26/12/30/0713256/spacex-plans-lunarlink-satellite-network-around-moon?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-30T08:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Best Press Release Distribution Services for 2027: The Complete Guide to Modern, Legacy and Free Newswires",
+  "link": "https://www.sitepoint.com/best-press-release-distribution-services/?utm_source=rss",
+  "published": "2026-12-30T07:33:30"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "Best of…: Best of 2026: It's all Parts 1 and 2 of the Process",
+  "link": "https://thedailywtf.com/articles/best-of-2026-it-s-all-parts-1-and-2-of-the-process",
+  "published": "2026-12-30T06:30:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Leaked Audio Reveals Meta AI Chief's Stark Predictions About Humanity's Future",
@@ -11,6 +123,20 @@
   "blog_url": "http://www.codenameone.com/blog.html",
   "title": "See Every Screen Your Agent Broke",
   "link": "https://www.codenameone.com/blog/see-every-screen-your-agent-broke/",
+  "published": "2026-12-30T00:00:00"
+ },
+ {
+  "blog_name": "Amit Merchant",
+  "blog_url": "https://www.amitmerchant.com/",
+  "title": "Modernizing Legacy PHP Applications",
+  "link": "https://www.amitmerchant.com/modernizing-legacy-php-applications/",
+  "published": "2026-12-30T00:00:00"
+ },
+ {
+  "blog_name": "Snyk",
+  "blog_url": "https://snyk.io/blog",
+  "title": "The Proof Is in the Pudding: The Best of Snyk Content in 2026",
+  "link": "https://snyk.io/blog/best-of-snyk-content-2026-proof-is-in-the-pudding/",
   "published": "2026-12-30T00:00:00"
  },
  {
@@ -238,10 +364,24 @@
   "published": "2026-12-29T08:16:10"
  },
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Maintaining Dozens of Client WordPress Sites: The Real Cost of Plugin Updates",
+  "link": "https://www.sitepoint.com/maintaining-dozens-of-client-wordpress-sites-the-real-cost-of-plugin-updates/?utm_source=rss",
+  "published": "2026-12-29T07:27:56"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Scientists Discover Cosmic 'Giant Ring' That May Be Too Big To Exist",
   "link": "https://science.slashdot.org/story/26/12/29/012207/scientists-discover-cosmic-giant-ring-that-may-be-too-big-to-exist?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-29T07:00:00"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python decorators: What the @ syntax before a function does",
+  "link": "https://lernerpython.com/2026/12/29/python-decorators-what-the-syntax-before-a-function-does/",
   "published": "2026-12-29T07:00:00"
  },
  {
@@ -369,6 +509,13 @@
   "title": "Inside WalListener: Open sourcing and technical deep-dive",
   "link": "https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive",
   "published": "2026-12-28T18:42:51"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "AI-Powered Web Applications: How to Build Smarter Features Without Sacrificing User Experience",
+  "link": "https://www.sitepoint.com/ai-powered-web-applications-how-to-build-smarter-features-without-sacrificing-user-experience/?utm_source=rss",
+  "published": "2026-12-28T18:18:56"
  },
  {
   "blog_name": "AWS Machine Learning",
@@ -523,6 +670,13 @@
   "title": "Our Secret Power Is Still Our People – Why AI Makes Software Team Culture Matter More",
   "link": "https://spin.atomicobject.com/software-team-culture-ai/",
   "published": "2026-12-28T13:00:16"
+ },
+ {
+  "blog_name": "Brendan Gregg",
+  "blog_url": "http://www.brendangregg.com/blog/",
+  "title": "Performance Prompts",
+  "link": "http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+  "published": "2026-12-28T13:00:00"
  },
  {
   "blog_name": "Slashdot",
