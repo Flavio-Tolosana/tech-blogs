@@ -1,5 +1,96 @@
 [
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "26-Year-Old Linux glibc Flaw Grants Hackers Root Access",
+  "link": "https://it.slashdot.org/story/26/12/30/193202/26-year-old-linux-glibc-flaw-grants-hackers-root-access?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-30T22:00:00"
+ },
+ {
+  "blog_name": "8th Light",
+  "blog_url": "https://8thlight.com/blog/",
+  "title": "The right guardrails for agentic infrastructure work",
+  "link": "https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work",
+  "published": "2026-12-30T21:54:00"
+ },
+ {
+  "blog_name": "Red",
+  "blog_url": "http://www.red-lang.org",
+  "title": "Important Update",
+  "link": "https://www.red-lang.org/2026/12/important-update.html",
+  "published": "2026-12-30T21:33:48"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Snap To Pay Up To $500 Million, Overhaul Platform In US Teen Safety Harm Settlement",
+  "link": "https://yro.slashdot.org/story/26/12/30/1853253/snap-to-pay-up-to-500-million-overhaul-platform-in-us-teen-safety-harm-settlement?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-30T20:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+  "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+  "published": "2026-12-30T19:26:23"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "China Expands Ban On Bitcoin Mining Machines",
+  "link": "https://yro.slashdot.org/story/26/12/30/0254205/china-expands-ban-on-bitcoin-mining-machines?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-30T18:00:00"
+ },
+ {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "A database written in blood",
+  "link": "https://clickhouse.com/blog/a-database-written-in-blood",
+  "published": "2026-12-30T17:27:24"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Dropbox transforms product launch process with AWS Quick",
+  "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+  "published": "2026-12-30T16:32:47"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+  "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+  "published": "2026-12-30T16:30:52"
+ },
+ {
+  "blog_name": "Docker",
+  "blog_url": "https://blog.docker.com/",
+  "title": "6 Best Tools to Pair with Claude Code",
+  "link": "https://www.docker.com/blog/best-tools-claude-code/",
+  "published": "2026-12-30T16:00:00"
+ },
+ {
+  "blog_name": "GitHub Old",
+  "blog_url": "https://github.com/blog/category/engineering",
+  "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+  "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+  "published": "2026-12-30T16:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Math's 'Grand Unified Theory' May Be Partly Solved",
+  "link": "https://science.slashdot.org/story/26/12/30/049225/maths-grand-unified-theory-may-be-partly-solved?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-30T16:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Why Python Puts January 1, 2027 in Week 53 of 2026",
+  "link": "https://www.sitepoint.com/python-iso-week-year-strftime/?utm_source=rss",
+  "published": "2026-12-30T15:12:47"
+ },
+ {
   "blog_name": "Stack Overflow",
   "blog_url": "https://stackoverflow.blog/",
   "title": "Building shared coding guidelines for AI (and people too)",
@@ -77,6 +168,13 @@
   "published": "2026-12-30T12:00:00"
  },
  {
+  "blog_name": "Brandwatch",
+  "blog_url": "http://engineering.brandwatch.com/",
+  "title": "23 Social Media Holidays to Celebrate This January",
+  "link": "https://www.brandwatch.com/blog/social-media-holidays-january/",
+  "published": "2026-12-30T11:00:36"
+ },
+ {
   "blog_name": "Codrops",
   "blog_url": "https://tympanus.net/codrops/",
   "title": "Tonami Komuro ’26: A Portfolio You Enter Through a Wall",
@@ -137,6 +235,13 @@
   "blog_url": "https://snyk.io/blog",
   "title": "The Proof Is in the Pudding: The Best of Snyk Content in 2026",
   "link": "https://snyk.io/blog/best-of-snyk-content-2026-proof-is-in-the-pudding/",
+  "published": "2026-12-30T00:00:00"
+ },
+ {
+  "blog_name": "Datadog Engineering",
+  "blog_url": "https://www.datadoghq.com/blog/engineering/",
+  "title": "Investigate unusual Bedrock activity after a LiteLLM compromise",
+  "link": "https://www.datadoghq.com/blog/investigate-unusual-bedrock-activity/",
   "published": "2026-12-30T00:00:00"
  },
  {
@@ -341,6 +446,13 @@
   "title": "Brushes with Greatness: the Diane Arbus Gig That Almost Was.",
   "link": "https://zeldman.com/2026/12/29/brushes-with-greatness-the-diane-arbus-gig-that-almost-was/",
   "published": "2026-12-29T12:18:14"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "How to Handle a Late Camera Permission in JavaScript",
+  "link": "https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/?utm_source=rss",
+  "published": "2026-12-29T11:11:12"
  },
  {
   "blog_name": "Slashdot",
@@ -1090,6 +1202,13 @@
   "title": "CDC Unveils Plan To Regain US Measles Elimination Status as Cases Hit 35-Year High",
   "link": "https://science.slashdot.org/story/26/12/24/0650244/cdc-unveils-plan-to-regain-us-measles-elimination-status-as-cases-hit-35-year-high?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "published": "2026-12-26T08:00:00"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python decorators: Reassigning a function name to its wrapper",
+  "link": "https://lernerpython.com/2026/12/26/python-decorators-reassigning-a-function-name-to-its-wrapper/",
+  "published": "2026-12-26T07:00:00"
  },
  {
   "blog_name": "SitePoint",
@@ -11933,6 +12052,13 @@
   "title": "How do you build securely when AI is writing more of the code?",
   "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
   "published": "2026-12-02T18:30:34"
+ },
+ {
+  "blog_name": "RoseHosting",
+  "blog_url": "https://www.rosehosting.com/blog/",
+  "title": "How to Install Odoo 20 on Debian 13 with PostgreSQL",
+  "link": "https://www.rosehosting.com/blog/how-to-install-odoo-20-on-debian-13-with-postgresql/",
+  "published": "2026-12-02T18:30:00"
  },
  {
   "blog_name": "Stack Overflow",
