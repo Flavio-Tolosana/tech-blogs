@@ -1,5 +1,103 @@
 [
  {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "How to Integrate Local LLMs With Ollama and Python",
+  "link": "https://realpython.com/ollama-python/",
+  "published": "2026-12-31T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "When Do You Use an Ellipsis in Python?",
+  "link": "https://realpython.com/python-ellipsis/",
+  "published": "2026-12-31T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Create and Modify PDF Files in Python",
+  "link": "https://realpython.com/creating-modifying-pdf/",
+  "published": "2026-12-31T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python's __all__: Packages, Modules, and Wildcard Imports",
+  "link": "https://realpython.com/python-all-attribute/",
+  "published": "2026-12-31T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Bypassing the GIL for Parallel Processing in Python",
+  "link": "https://realpython.com/python-parallel-processing/",
+  "published": "2026-12-31T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "OPcache Preloading in Laravel PHP With preload:cache",
+  "link": "https://laravel-news.com/laravel-opcache-preload?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2026-12-31T14:00:00"
+ },
+ {
+  "blog_name": "Wix Engineering",
+  "blog_url": "https://www.wix.engineering/",
+  "title": "The Wix Engineering 2026 Review: AI-Native Engineering, Building at Scale, and the Lessons Along the Way",
+  "link": "https://www.wix.engineering/post/the-wix-engineering-2026-review",
+  "published": "2026-12-31T13:09:44"
+ },
+ {
+  "blog_name": "Atomic Object",
+  "blog_url": "https://spin.atomicobject.com/",
+  "title": "We Stopped Doing Human Code Reviews. Here’s What We Learned",
+  "link": "https://spin.atomicobject.com/replacing-human-code-review/",
+  "published": "2026-12-31T13:00:21"
+ },
+ {
+  "blog_name": "Duolingo Engineering",
+  "blog_url": "https://blog.duolingo.com/",
+  "title": "Your guide to forks in chess",
+  "link": "https://blog.duolingo.com/chess-forks/",
+  "published": "2026-12-31T13:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Ladybird Brings Its From-Scratch Browser Engine to Windows",
+  "link": "https://tech.slashdot.org/story/26/12/31/0154249/ladybird-brings-its-from-scratch-browser-engine-to-windows?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-31T12:00:00"
+ },
+ {
+  "blog_name": "Thomas Young",
+  "blog_url": "http://upcoder.com",
+  "title": "Surviving Key Reuse with a Forest of Secrets",
+  "link": "https://upcoder.com/26/surviving-key-reuse-with-a-forest-of-secrets",
+  "published": "2026-12-31T11:59:32"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "New US Space Strategy Aims to 'Destroy' Threats to US Space Systems",
+  "link": "https://science.slashdot.org/story/26/12/30/0527255/new-us-space-strategy-aims-to-destroy-threats-to-us-space-systems?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-31T08:00:00"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "My 2026 in review, and what’s changing in 2027",
+  "link": "https://lernerpython.com/2026/12/31/my-2026-in-review/",
+  "published": "2026-12-31T07:33:39"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "Best of 2026: How Not to Get Honey-Trapped",
+  "link": "https://thedailywtf.com/articles/best-of-2026-how-not-to-get-honey-trapped",
+  "published": "2026-12-31T06:30:00"
+ },
+ {
   "blog_name": "Clickhouse",
   "blog_url": "https://clickhouse.com/blog",
   "title": "ClickHouse releases in numbers: 2026",
@@ -32,6 +130,13 @@
   "blog_url": "https://slashdot.org/",
   "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
   "link": "https://tech.slashdot.org/story/26/12/30/1815225/artificial-is-the-true-terrifying-sequel-to-the-social-network?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-31T00:00:00"
+ },
+ {
+  "blog_name": "ThoughtWorks",
+  "blog_url": "https://www.thoughtworks.com/insights",
+  "title": "Open-weight AI models in software delivery",
+  "link": "https://www.thoughtworks.com/insights/articles/open_weight_AI_models_in_software_delivery",
   "published": "2026-12-31T00:00:00"
  },
  {
@@ -264,6 +369,13 @@
   "title": "Best Press Release Distribution Services for 2027: The Complete Guide to Modern, Legacy and Free Newswires",
   "link": "https://www.sitepoint.com/best-press-release-distribution-services/?utm_source=rss",
   "published": "2026-12-30T07:33:30"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python decorators: 8 practical uses, from caching to permissions",
+  "link": "https://lernerpython.com/2026/12/30/python-decorators-8-practical-uses-from-caching-to-permissions/",
+  "published": "2026-12-30T07:00:00"
  },
  {
   "blog_name": "The Daily WTF",
