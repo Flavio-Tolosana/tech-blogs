@@ -1,5 +1,89 @@
 [
  {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Why JavaScript Accepts February 29, 2027 and How to Validate Dates",
+  "link": "https://www.sitepoint.com/javascript-date-validation/?utm_source=rss",
+  "published": "2026-12-31T20:44:53"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Kimi K3.2 Flash vs K3.1 Pro — What Does a Passing Fix Cost?",
+  "link": "https://www.sitepoint.com/kimi-k3-2-flash-vs-k3-1-pro/?utm_source=rss",
+  "published": "2026-12-31T20:44:37"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Ask Slashdot: Was 2026 the Year We Stopped Writing Code?",
+  "link": "https://ask.slashdot.org/story/26/12/31/049207/ask-slashdot-was-2026-the-year-we-stopped-writing-code?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-31T20:00:00"
+ },
+ {
+  "blog_name": "Daniel Lemire",
+  "blog_url": "https://lemire.me/blog/",
+  "title": "My best blog posts of 2026",
+  "link": "https://lemire.me/blog/2026/12/31/my-best-blog-posts-of-2026/",
+  "published": "2026-12-31T19:21:33"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "What Does Your AI Coding Assistant Actually Send Home?",
+  "link": "https://www.sitepoint.com/ai-coding-assistant-privacy/?utm_source=rss",
+  "published": "2026-12-31T18:01:50"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Gemini 3.6 and 3.8 Flash Prices Double January 1. Can Batch Help?",
+  "link": "https://www.sitepoint.com/gemini-flash-api-pricing-calculator/?utm_source=rss",
+  "published": "2026-12-31T18:01:36"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+  "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+  "published": "2026-12-31T17:56:15"
+ },
+ {
+  "blog_name": "Arkency",
+  "blog_url": "http://blog.arkency.com/",
+  "title": "Arkency Wrapped 2026",
+  "link": "https://blog.arkency.com/arkency-wrapped-2026/",
+  "published": "2026-12-31T16:02:14"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "In 2026, Top Asian Automakers Outsold America's 'Big 3' in US Markets for the First Time",
+  "link": "https://tech.slashdot.org/story/26/12/30/047213/in-2026-top-asian-automakers-outsold-americas-big-3-in-us-markets-for-the-first-time?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-31T16:00:00"
+ },
+ {
+  "blog_name": "MIT AI News",
+  "blog_url": "https://news.mit.edu/topic/artificial-intelligence2",
+  "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+  "link": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+  "published": "2026-12-31T16:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Why URLSearchParams Turns Plus Signs Into Spaces",
+  "link": "https://www.sitepoint.com/urlsearchparams-plus-sign-space/?utm_source=rss",
+  "published": "2026-12-31T15:05:09"
+ },
+ {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Why demand for code is infinite: How AI creates more developer jobs",
+  "link": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
+  "published": "2026-12-31T15:00:00"
+ },
+ {
   "blog_name": "Real Python",
   "blog_url": "https://realpython.com/blog/",
   "title": "How to Integrate Local LLMs With Ollama and Python",
@@ -63,6 +147,13 @@
   "published": "2026-12-31T13:00:00"
  },
  {
+  "blog_name": "Rob Allen",
+  "blog_url": "https://akrabat.com/",
+  "title": "2026 in pictures",
+  "link": "https://akrabat.com/2026-in-pictures/",
+  "published": "2026-12-31T12:06:25"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "Ladybird Brings Its From-Scratch Browser Engine to Windows",
@@ -84,6 +175,13 @@
   "published": "2026-12-31T08:00:00"
  },
  {
+  "blog_name": "Honeybadger",
+  "blog_url": "http://blog.honeybadger.io/",
+  "title": "CLIs, anomaly detection, and unfriendly AI: what we did in 2026",
+  "link": "https://www.honeybadger.io/blog/2026-recap/",
+  "published": "2026-12-31T08:00:00"
+ },
+ {
   "blog_name": "Lerner Consulting Blog",
   "blog_url": "http://blog.lerner.co.il/",
   "title": "My 2026 in review, and what’s changing in 2027",
@@ -96,6 +194,13 @@
   "title": "Best of 2026: How Not to Get Honey-Trapped",
   "link": "https://thedailywtf.com/articles/best-of-2026-how-not-to-get-honey-trapped",
   "published": "2026-12-31T06:30:00"
+ },
+ {
+  "blog_name": "Evan Hahn",
+  "blog_url": "http://evanhahn.com/",
+  "title": "Notes from December 2026",
+  "link": "https://evanhahn.com/notes-from-december-2026/",
+  "published": "2026-12-31T06:00:00"
  },
  {
   "blog_name": "Clickhouse",
@@ -137,6 +242,20 @@
   "blog_url": "https://www.thoughtworks.com/insights",
   "title": "Open-weight AI models in software delivery",
   "link": "https://www.thoughtworks.com/insights/articles/open_weight_AI_models_in_software_delivery",
+  "published": "2026-12-31T00:00:00"
+ },
+ {
+  "blog_name": "Amit Merchant",
+  "blog_url": "https://www.amitmerchant.com/",
+  "title": "Good boy goes to Bangkok",
+  "link": "https://www.amitmerchant.com/good-boys-also-goes-to-bangkok/",
+  "published": "2026-12-31T00:00:00"
+ },
+ {
+  "blog_name": "Daniel Doubrovkine (dB.)",
+  "blog_url": "http://code.dblock.org/",
+  "title": "GitHub Merge, Squash, Rebase and Commit Signing",
+  "link": "https://code.dblock.org/2026/12/31/github-merge-squash-rebase-and-commit-signing.html",
   "published": "2026-12-31T00:00:00"
  },
  {
@@ -417,6 +536,13 @@
   "blog_url": "https://www.datadoghq.com/blog/engineering/",
   "title": "Investigate unusual Bedrock activity after a LiteLLM compromise",
   "link": "https://www.datadoghq.com/blog/investigate-unusual-bedrock-activity/",
+  "published": "2026-12-30T00:00:00"
+ },
+ {
+  "blog_name": "Hugging Face",
+  "blog_url": "https://huggingface.co/blog",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "link": "https://huggingface.co/blog/agentic-resource-discovery",
   "published": "2026-12-30T00:00:00"
  },
  {
