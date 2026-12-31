@@ -1,5 +1,61 @@
 [
  {
+  "blog_name": "Clickhouse",
+  "blog_url": "https://clickhouse.com/blog",
+  "title": "ClickHouse releases in numbers: 2026",
+  "link": "https://clickhouse.com/blog/clickhouse-releases-in-numbers-2026",
+  "published": "2026-12-31T04:37:41"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "NIST Issues Guidance On Migrating To Post-Quantum Cryptography",
+  "link": "https://it.slashdot.org/story/26/12/31/0142228/nist-issues-guidance-on-migrating-to-post-quantum-cryptography?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-31T03:30:00"
+ },
+ {
+  "blog_name": "Chris Wellons",
+  "blog_url": "http://nullprogram.com/",
+  "title": "wasmdevkit: a portable WebAssembly development kit for Windows",
+  "link": "https://nullprogram.com/blog/2026/12/31/",
+  "published": "2026-12-31T00:15:56"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "Python on Your iPhone, Kotlin on Your Server",
+  "link": "https://www.codenameone.com/blog/python-on-your-iphone-kotlin-on-your-server/",
+  "published": "2026-12-31T00:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
+  "link": "https://tech.slashdot.org/story/26/12/30/1815225/artificial-is-the-true-terrifying-sequel-to-the-social-network?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2026-12-31T00:00:00"
+ },
+ {
+  "blog_name": "AWS Machine Learning",
+  "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+  "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+  "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+  "published": "2026-12-30T23:30:18"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+  "link": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+  "published": "2026-12-30T23:23:00"
+ },
+ {
+  "blog_name": "APNIC",
+  "blog_url": "https://blog.apnic.net/",
+  "title": "Three of the best: New authors",
+  "link": "https://blog.apnic.net/2026/12/31/three-of-the-best-new-authors/",
+  "published": "2026-12-30T22:45:00"
+ },
+ {
   "blog_name": "Slashdot",
   "blog_url": "https://slashdot.org/",
   "title": "26-Year-Old Linux glibc Flaw Grants Hackers Root Access",
@@ -103,6 +159,13 @@
   "title": "New on the Creative Web: Blender to the Web, a Motion-First Astro Starter and a Font That Highlights Code",
   "link": "https://tympanus.net/codrops/2026/12/30/new-on-the-creative-web-3/",
   "published": "2026-12-30T14:44:00"
+ },
+ {
+  "blog_name": "Node.js",
+  "blog_url": "https://nodejs.org/en/blog/",
+  "title": "Node.js 27.0.0-alpha.0.6.0 (Alpha)",
+  "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0",
+  "published": "2026-12-30T14:00:15"
  },
  {
   "blog_name": "Real Python",
