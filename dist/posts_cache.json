@@ -1,6 +1,97 @@
 [
  {
   "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/",
+  "title": "No Dumb Questions: What is an MCP server and why do I care?",
+  "link": "https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/",
+  "published": "2027-01-01T15:00:00"
+ },
+ {
+  "blog_name": "Jerry Gamblin",
+  "blog_url": "https://jerrygamblin.com/",
+  "title": "2026 CVE Data Review: The Year That Broke My Forecasts",
+  "link": "https://jerrygamblin.com/2027/01/01/2026-cve-data-review/",
+  "published": "2027-01-01T14:54:34"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Python for Data Analysis: A Practical Guide",
+  "link": "https://realpython.com/python-for-data-analysis/",
+  "published": "2027-01-01T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "GitHub Copilot: Fly With Python at the Speed of Thought",
+  "link": "https://realpython.com/github-copilot-python/",
+  "published": "2027-01-01T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Why Is It Important to Close Files in Python?",
+  "link": "https://realpython.com/why-close-file-python/",
+  "published": "2027-01-01T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "Build a Tic-Tac-Toe Game Engine With an AI Player in Python",
+  "link": "https://realpython.com/tic-tac-toe-ai-python/",
+  "published": "2027-01-01T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "PySimpleGUI: The Simple Way to Create a GUI With Python",
+  "link": "https://realpython.com/pysimplegui-python/",
+  "published": "2027-01-01T14:00:00"
+ },
+ {
+  "blog_name": "Laravel",
+  "blog_url": "https://laravel-news.com/blog/",
+  "title": "Laravel Rust and Go v0.7: Two-Factor Auth and API Tokens",
+  "link": "https://laravel-news.com/laravel-rust-go-0-7-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2027-01-01T14:00:00"
+ },
+ {
+  "blog_name": "Hayden James",
+  "blog_url": "https://haydenjames.io/",
+  "title": "How to Enable Unattended Upgrades on Ubuntu/Debian",
+  "link": "https://linuxblog.io/how-to-enable-unattended-upgrades-on-ubuntu-debian/",
+  "published": "2027-01-01T12:32:18"
+ },
+ {
+  "blog_name": "Freek Van der Herten",
+  "blog_url": "https://murze.be/",
+  "title": "Why Developer Meetups Still Matter in the Age of AI",
+  "link": "https://freek.dev/3266-why-developer-meetups-still-matter-in-the-age-of-ai",
+  "published": "2027-01-01T12:30:31"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Japan's Word of the Year Is Slang For 'AI Took My Job'",
+  "link": "https://slashdot.org/story/26/12/30/0726205/japans-word-of-the-year-is-slang-for-ai-took-my-job?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2027-01-01T12:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Scientists Turned Fish Cells Into Lasers",
+  "link": "https://science.slashdot.org/story/26/12/30/0745256/scientists-turned-fish-cells-into-lasers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2027-01-01T08:00:00"
+ },
+ {
+  "blog_name": "The Daily WTF",
+  "blog_url": "http://thedailywtf.com/",
+  "title": "Best of 2026: The Outage",
+  "link": "https://thedailywtf.com/articles/best-of-2026-the-outage",
+  "published": "2027-01-01T06:30:00"
+ },
+ {
+  "blog_name": "Stack Overflow",
   "blog_url": "https://stackoverflow.blog/engineering/",
   "title": "Engineering coffee orders over GraphQL",
   "link": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
@@ -25,6 +116,27 @@
   "blog_url": "https://slashdot.org/",
   "title": "Trump Signs 16-Year Ban On Chinese Vehicles",
   "link": "https://yro.slashdot.org/story/26/12/31/201231/trump-signs-16-year-ban-on-chinese-vehicles?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2027-01-01T00:00:00"
+ },
+ {
+  "blog_name": "Armin Ronacher",
+  "blog_url": "http://lucumr.pocoo.org/",
+  "title": "Agents Don’t Hallucinate",
+  "link": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+  "published": "2027-01-01T00:00:00"
+ },
+ {
+  "blog_name": "CodeName One",
+  "blog_url": "http://www.codenameone.com/blog.html",
+  "title": "How I Learned to Stop Worrying and Love the Vibe Coders",
+  "link": "https://www.codenameone.com/blog/how-i-learned-to-stop-worrying-and-love-the-vibe-coders/",
+  "published": "2027-01-01T00:00:00"
+ },
+ {
+  "blog_name": "Abhinav Sarkar",
+  "blog_url": "https://abhinavsarkar.net/",
+  "title": "Solving Advent of Code “Amplification Circuit” in Co",
+  "link": "https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/?mtm_campaign=feed",
   "published": "2027-01-01T00:00:00"
  },
  {
@@ -229,6 +341,13 @@
   "title": "My 2026 in review, and what’s changing in 2027",
   "link": "https://lernerpython.com/2026/12/31/my-2026-in-review/",
   "published": "2026-12-31T07:33:39"
+ },
+ {
+  "blog_name": "Lerner Consulting Blog",
+  "blog_url": "http://blog.lerner.co.il/",
+  "title": "Python decorators: Preserve function names and docstrings with wraps",
+  "link": "https://lernerpython.com/2026/12/31/python-decorators-preserve-function-names-and-docstrings-with-wraps/",
+  "published": "2026-12-31T07:00:00"
  },
  {
   "blog_name": "The Daily WTF",
