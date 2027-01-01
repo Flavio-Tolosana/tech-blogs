@@ -1,5 +1,40 @@
 [
  {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Microsoft's AI CEO Predicts Major Safety Incident for 2027, Plus a Safety Pause, Robots, and Mass Layoffs",
+  "link": "https://slashdot.org/story/26/12/31/039237/microsofts-ai-ceo-predicts-major-safety-incident-for-2027-plus-a-safety-pause-robots-and-mass-layoffs?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2027-01-01T20:00:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "What Were Slashdot's Ten Most-Read Stories in 2026?",
+  "link": "https://meta.slashdot.org/story/26/12/30/024233/what-were-slashdots-ten-most-read-stories-in-2026?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2027-01-01T16:00:00"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "MiniCPM-o 5.5: What Happens When You Interrupt a Voice Agent?",
+  "link": "https://www.sitepoint.com/minicpm-o-5-5-voice-tool-calls/?utm_source=rss",
+  "published": "2027-01-01T15:13:13"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?",
+  "link": "https://www.sitepoint.com/ruby-4-1-yjit-vs-zjit-rails/?utm_source=rss",
+  "published": "2027-01-01T15:12:59"
+ },
+ {
+  "blog_name": "SitePoint",
+  "blog_url": "https://sitepoint.com",
+  "title": "7 AI Prompts to Find JavaScript Performance Bottlenecks",
+  "link": "https://www.sitepoint.com/javascript-performance-prompts/?utm_source=rss",
+  "published": "2027-01-01T15:12:38"
+ },
+ {
   "blog_name": "Stack Overflow",
   "blog_url": "https://stackoverflow.blog/",
   "title": "No Dumb Questions: What is an MCP server and why do I care?",
@@ -53,6 +88,20 @@
   "blog_url": "https://laravel-news.com/blog/",
   "title": "Laravel Rust and Go v0.7: Two-Factor Auth and API Tokens",
   "link": "https://laravel-news.com/laravel-rust-go-0-7-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+  "published": "2027-01-01T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "What Are Mixin Classes in Python?",
+  "link": "https://realpython.com/python-mixin/",
+  "published": "2027-01-01T14:00:00"
+ },
+ {
+  "blog_name": "Real Python",
+  "blog_url": "https://realpython.com/blog/",
+  "title": "SpaceX's New Grok 5 Model Takes On Anthropic and OpenAI",
+  "link": "https://realpython.com/ai-news-weekly-2027-01-01/",
   "published": "2027-01-01T14:00:00"
  },
  {
@@ -137,6 +186,20 @@
   "blog_url": "https://abhinavsarkar.net/",
   "title": "Solving Advent of Code “Amplification Circuit” in Co",
   "link": "https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/?mtm_campaign=feed",
+  "published": "2027-01-01T00:00:00"
+ },
+ {
+  "blog_name": "Drew DeVault",
+  "blog_url": "https://drewdevault.com/",
+  "title": "Thunderbolt: a runtime for the Bolt scripting language",
+  "link": "https://drewdevault.com/blog/Thunderbolt-runtime/",
+  "published": "2027-01-01T00:00:00"
+ },
+ {
+  "blog_name": "Vercel",
+  "blog_url": "https://vercel.com/blog",
+  "title": "River-1-Base now available on AI Gateway",
+  "link": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
   "published": "2027-01-01T00:00:00"
  },
  {
