@@ -1,5 +1,47 @@
 [
  {
+  "blog_name": "Stack Overflow",
+  "blog_url": "https://stackoverflow.blog/engineering/",
+  "title": "Engineering coffee orders over GraphQL",
+  "link": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
+  "published": "2027-01-01T05:40:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "You'll Need To Update Your Phone More Often Now",
+  "link": "https://tech.slashdot.org/story/26/12/31/027220/youll-need-to-update-your-phone-more-often-now?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2027-01-01T03:30:00"
+ },
+ {
+  "blog_name": "Eli Bendersky",
+  "blog_url": "http://eli.thegreenplace.net/",
+  "title": "Summary of reading: October - December 2026",
+  "link": "https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/",
+  "published": "2027-01-01T01:06:00"
+ },
+ {
+  "blog_name": "Slashdot",
+  "blog_url": "https://slashdot.org/",
+  "title": "Trump Signs 16-Year Ban On Chinese Vehicles",
+  "link": "https://yro.slashdot.org/story/26/12/31/201231/trump-signs-16-year-ban-on-chinese-vehicles?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "published": "2027-01-01T00:00:00"
+ },
+ {
+  "blog_name": "Daniel Stenberg",
+  "blog_url": "https://daniel.haxx.se/blog/",
+  "title": "Cookies refreshed: RFC 10025",
+  "link": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
+  "published": "2026-12-31T23:45:15"
+ },
+ {
+  "blog_name": "Simon Willison",
+  "blog_url": "http://simonwillison.net/",
+  "title": "Grok 5 and River-1-Base",
+  "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+  "published": "2026-12-31T23:33:36"
+ },
+ {
   "blog_name": "SitePoint",
   "blog_url": "https://sitepoint.com",
   "title": "Why JavaScript Accepts February 29, 2027 and How to Validate Dates",
